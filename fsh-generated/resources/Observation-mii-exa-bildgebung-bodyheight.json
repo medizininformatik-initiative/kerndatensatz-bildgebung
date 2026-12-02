@@ -1,0 +1,50 @@
+{
+  "resourceType": "Observation",
+  "id": "mii-exa-bildgebung-bodyheight",
+  "meta": {
+    "profile": [
+      "http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse"
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8302-2",
+        "display": "Body height"
+      }
+    ]
+  },
+  "valueQuantity": {
+    "system": "http://unitsofmeasure.org",
+    "value": 182,
+    "unit": "cm",
+    "code": "cm"
+  },
+  "partOf": [
+    {
+      "reference": "Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur"
+    }
+  ],
+  "status": "final",
+  "subject": {
+    "reference": "Patient/mii-exa-bildgebung-radiologischer-patient"
+  },
+  "effectiveDateTime": "2026-07-19T12:22:45+02:00",
+  "derivedFrom": [
+    {
+      "reference": "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"
+    }
+  ]
+}
