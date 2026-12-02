@@ -3,7 +3,7 @@ Profile: MII_PR_Bildgebung_Radiologische_Messung
 Parent: MII_PR_Bildgebung_Radiologische_Beobachtung
 Id: mii-pr-bildgebung-radiologische-messung
 Title: "MII PR Bildgebung Radiologische Messung"
-Description: "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen."
+Description: "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Radiological_Observation)

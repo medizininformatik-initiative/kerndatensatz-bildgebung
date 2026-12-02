@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-radiologische-beobachtung
 InstanceOf: MII_PR_Bildgebung_Radiologische_Beobachtung
 Usage: #example
 Title: "MII Example Bildgebung Radiologische Beobachtung"
+Description: "Synthetische Beispiel-Ressource für eine Beobachtung"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid].valueId = "example-series-uid"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid].valueId = "example-sop-instance-uid"

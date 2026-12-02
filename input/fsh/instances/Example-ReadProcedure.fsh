@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-radiologische-befundungsprozedur
 InstanceOf: MII_PR_Bildgebung_Radiologische_Befundungsprozedur
 Usage: #example
 Title: "MII Example Bildgebung ReadProcedure"
+Description: "Synthetische Beispiel-Ressource für eine Befundungsprozedur"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur"
 * status = #completed
 * category = $sct#363679005 "Imaging (procedure)"
