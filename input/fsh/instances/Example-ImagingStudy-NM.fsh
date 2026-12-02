@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-bildgebungsstudie-nm
 InstanceOf: MII_PR_Bildgebung_Bildgebungsstudie
 Usage: #example
 Title: "MII Example Bildgebung Imaging Study NM"
+Description: "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität NM"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund].valueString = "Verdacht auf Karzinom"
 * status = #available
