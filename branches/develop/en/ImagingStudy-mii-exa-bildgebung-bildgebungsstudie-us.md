@@ -16,6 +16,10 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf akutes Abdomen
 
+**MII EX Bildgebung Körpergewicht**: [Observation Body weight](Observation-mii-exa-bildgebung-bodyweight.md)
+
+**MII EX Bildgebung Körpergröße**: [Observation Body height](Observation-mii-exa-bildgebung-bodyheight.md)
+
 **status**: Available
 
 **modality**: [DICOM: US](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-US) (Ultrasound)
@@ -77,6 +81,18 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
     "valueString" : "Verdacht auf akutes Abdomen"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+    }
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+    }
   }],
   "status" : "available",
   "modality" : [{

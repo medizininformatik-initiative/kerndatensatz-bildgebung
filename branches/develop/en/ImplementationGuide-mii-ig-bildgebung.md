@@ -48,7 +48,7 @@ This publication includes IP covered under the following statements.
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md)... Show 4 more, [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md) and [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md)... Show 6 more, [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md), [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
 
 
 * These codes are excerpted from Digital Imaging and Communications in Medicine (DICOM) Standard, Part 16: Content Mapping Resource, Copyright © 2011 by the National Electrical Manufacturers Association.
@@ -58,7 +58,7 @@ This publication includes IP covered under the following statements.
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)... Show 8 more, [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
+* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)... Show 10 more, [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md), [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
@@ -69,7 +69,7 @@ This publication includes IP covered under the following statements.
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
 * [Condition Clinical Status Codes](http://terminology.hl7.org/7.3.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-bildgebung-radiologische-diagnose](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
 * [diagnosticServiceSectionId](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0074.html): [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
 * [identifierType](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0203.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)... Show 5 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
 
@@ -1624,6 +1624,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "BodyStructure/mii-exa-bildgebung-koerperstruktur"
       },
       "name" : "MII Example Bildgebung BodyStructure",
+      "description" : "Synthetische Beispiel-Ressource für eine BodyStructure",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-koerperstruktur"
     },
     {
@@ -1639,7 +1640,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "CarePlan/mii-exa-bildgebung-behandlungsempfehlung"
       },
       "name" : "MII Example Bildgebung Care Plan",
-      "description" : "The patient must receive vacuum biopsy",
+      "description" : "Synthetische Beispiel-Ressource für eine Behandlungsempfehlung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-behandlungsempfehlung"
     },
     {
@@ -1655,6 +1656,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Composition/mii-exa-bildgebung-semistrukt-befundbericht"
       },
       "name" : "MII Example Bildgebung Composition",
+      "description" : "Synthetische Beispiel-Ressource für eine Composition (Teil eines semistrukturierten Befundberichts)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht"
     },
     {
@@ -1670,6 +1672,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Condition/mii-exa-bildgebung-radiologische-diagnose"
       },
       "name" : "MII Example Bildgebung Condition",
+      "description" : "Synthetische Beispiel-Ressource für eine Diagnose",
       "exampleBoolean" : true
     },
     {
@@ -1685,6 +1688,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Device/mii-exa-bildgebung-geraet"
       },
       "name" : "MII Example Bildgebung Device",
+      "description" : "Synthetische Beispiel-Ressource für ein Device (z.B. MRT-Gerät)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet"
     },
     {
@@ -1700,6 +1704,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
       },
       "name" : "MII Example Bildgebung Diagnostic Report",
+      "description" : "Synthetische Beispiel-Ressource für einen Befundbericht",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund"
     },
     {
@@ -1715,6 +1720,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Encounter/mii-exa-bildgebung-radiologischer-fall"
       },
       "name" : "MII Example Bildgebung Fall",
+      "description" : "Synthetische Beispiel-Ressource für einen Fall zur Bildgebung",
       "exampleBoolean" : true
     },
     {
@@ -1730,6 +1736,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Procedure/mii-exa-bildgebung-bildgebungsprozedur"
       },
       "name" : "MII Example Bildgebung Imaging Procedure",
+      "description" : "Synthetische Beispiel-Ressource für eine Bildgebungsprozedur",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur"
     },
     {
@@ -1745,7 +1752,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr"
       },
       "name" : "MII Example Bildgebung Imaging Study CR",
-      "description" : "Thorax auf Station;",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CR",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1761,7 +1768,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"
       },
       "name" : "MII Example Bildgebung Imaging Study CT",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CT",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1777,7 +1784,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr"
       },
       "name" : "MII Example Bildgebung Imaging Study MR",
-      "description" : "Knie DOT",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (mit Instanzlevel)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1793,7 +1800,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series"
       },
       "name" : "MII Example Bildgebung Imaging Study MR Serie",
-      "description" : "Knie DOT",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (nur bis Serien-Level)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1809,7 +1816,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm"
       },
       "name" : "MII Example Bildgebung Imaging Study NM",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität NM",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1825,7 +1832,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt"
       },
       "name" : "MII Example Bildgebung Imaging Study PT",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität PT",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1841,7 +1848,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us"
       },
       "name" : "MII Example Bildgebung Imaging Study US",
-      "description" : "Abdomen Ober- und Unterbauch",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität US",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1857,6 +1864,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Medication/mii-exa-bildgebung-kontrastmittel"
       },
       "name" : "MII Example Bildgebung Kontrastmittel",
+      "description" : "Synthetische Beispiel-Ressource für eine Medication (radiologisches Kontrastmittel)",
       "exampleBoolean" : true
     },
     {
@@ -1872,7 +1880,40 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe"
       },
       "name" : "MII Example Bildgebung Kontrastmittelgabe",
+      "description" : "Synthetische Beispiel-Ressource für eine MedicationAdministration (radiologische Kontrastmittelgabe)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-bildgebung-bodyheight.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+      },
+      "name" : "MII Example Bildgebung Körpergewicht",
+      "description" : "Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-bildgebung-bodyweight.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+      },
+      "name" : "MII Example Bildgebung Körpergewicht",
+      "description" : "Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1919,6 +1960,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Observation/mii-exa-bildgebung-radiologische-beobachtung"
       },
       "name" : "MII Example Bildgebung Radiologische Beobachtung",
+      "description" : "Synthetische Beispiel-Ressource für eine Beobachtung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung"
     },
     {
@@ -1934,6 +1976,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Observation/mii-exa-bildgebung-radiologische-messung"
       },
       "name" : "MII Example Bildgebung Radiologische Messung",
+      "description" : "Synthetische Beispiel-Ressource für eine radiologische Messung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"
     },
     {
@@ -1949,6 +1992,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur"
       },
       "name" : "MII Example Bildgebung ReadProcedure",
+      "description" : "Synthetische Beispiel-Ressource für eine Befundungsprozedur",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur"
     },
     {
@@ -1964,6 +2008,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung"
       },
       "name" : "MII Example Bildgebung Service Request",
+      "description" : "Synthetische Beispiel-Ressource für einen ServiceRequest",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung"
     },
     {
@@ -2139,7 +2184,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-pr-bildgebung-radiologische-messung"
       },
       "name" : "MII PR Bildgebung Radiologische Messung",
-      "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen.",
+      "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen.",
       "exampleBoolean" : false
     },
     {

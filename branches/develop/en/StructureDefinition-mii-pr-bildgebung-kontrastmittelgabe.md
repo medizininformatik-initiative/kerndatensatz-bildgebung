@@ -51,9 +51,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-kontrastmittelgabe",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0-ballot.1"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
-    "valueCode" : "shareable"
+    "valueCode" : "publishable"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -79,7 +98,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C459"
+        "code" : "C115715"
       }]
     }
   },
@@ -88,7 +107,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "julian.sass@charite.de"
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
       }]
     }
   },
@@ -110,10 +129,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
-      "name" : "Interoperability Working Group",
+      "name" : "National Steering Committee",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      },
+      {
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
   },
@@ -130,10 +153,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
     "valueContactDetail" : {
-      "name" : "Interoperability Working Group",
+      "name" : "National Steering Committee",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      },
+      {
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
   },
@@ -167,7 +194,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2024-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",

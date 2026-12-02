@@ -1127,6 +1127,7 @@
         <reference value="BodyStructure/mii-exa-bildgebung-koerperstruktur"/>
       </reference>
       <name value="MII Example Bildgebung BodyStructure"/>
+      <description value="Synthetische Beispiel-Ressource für eine BodyStructure"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-koerperstruktur"/>
     </resource>
     <resource>
@@ -1137,7 +1138,7 @@
         <reference value="CarePlan/mii-exa-bildgebung-behandlungsempfehlung"/>
       </reference>
       <name value="MII Example Bildgebung Care Plan"/>
-      <description value="The patient must receive vacuum biopsy"/>
+      <description value="Synthetische Beispiel-Ressource für eine Behandlungsempfehlung"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-behandlungsempfehlung"/>
     </resource>
     <resource>
@@ -1148,6 +1149,7 @@
         <reference value="Composition/mii-exa-bildgebung-semistrukt-befundbericht"/>
       </reference>
       <name value="MII Example Bildgebung Composition"/>
+      <description value="Synthetische Beispiel-Ressource für eine Composition (Teil eines semistrukturierten Befundberichts)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht"/>
     </resource>
     <resource>
@@ -1158,6 +1160,7 @@
         <reference value="Condition/mii-exa-bildgebung-radiologische-diagnose"/>
       </reference>
       <name value="MII Example Bildgebung Condition"/>
+      <description value="Synthetische Beispiel-Ressource für eine Diagnose"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1168,6 +1171,7 @@
         <reference value="Device/mii-exa-bildgebung-geraet"/>
       </reference>
       <name value="MII Example Bildgebung Device"/>
+      <description value="Synthetische Beispiel-Ressource für ein Device (z.B. MRT-Gerät)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet"/>
     </resource>
     <resource>
@@ -1178,6 +1182,7 @@
         <reference value="DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"/>
       </reference>
       <name value="MII Example Bildgebung Diagnostic Report"/>
+      <description value="Synthetische Beispiel-Ressource für einen Befundbericht"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund"/>
     </resource>
     <resource>
@@ -1188,6 +1193,7 @@
         <reference value="Encounter/mii-exa-bildgebung-radiologischer-fall"/>
       </reference>
       <name value="MII Example Bildgebung Fall"/>
+      <description value="Synthetische Beispiel-Ressource für einen Fall zur Bildgebung"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1198,6 +1204,7 @@
         <reference value="Procedure/mii-exa-bildgebung-bildgebungsprozedur"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Procedure"/>
+      <description value="Synthetische Beispiel-Ressource für eine Bildgebungsprozedur"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur"/>
     </resource>
     <resource>
@@ -1208,7 +1215,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study CR"/>
-      <description value="Thorax auf Station;"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CR"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1219,7 +1226,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study CT"/>
-      <description value="whole body aquisition"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CT"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1230,7 +1237,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study MR"/>
-      <description value="Knie DOT"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (mit Instanzlevel)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1241,7 +1248,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study MR Serie"/>
-      <description value="Knie DOT"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (nur bis Serien-Level)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1252,7 +1259,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study NM"/>
-      <description value="whole body aquisition"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität NM"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1263,7 +1270,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study PT"/>
-      <description value="whole body aquisition"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität PT"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1274,7 +1281,7 @@
         <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us"/>
       </reference>
       <name value="MII Example Bildgebung Imaging Study US"/>
-      <description value="Abdomen Ober- und Unterbauch"/>
+      <description value="Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität US"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"/>
     </resource>
     <resource>
@@ -1285,6 +1292,7 @@
         <reference value="Medication/mii-exa-bildgebung-kontrastmittel"/>
       </reference>
       <name value="MII Example Bildgebung Kontrastmittel"/>
+      <description value="Synthetische Beispiel-Ressource für eine Medication (radiologisches Kontrastmittel)"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -1295,7 +1303,30 @@
         <reference value="MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe"/>
       </reference>
       <name value="MII Example Bildgebung Kontrastmittelgabe"/>
+      <description value="Synthetische Beispiel-Ressource für eine MedicationAdministration (radiologische Kontrastmittelgabe)"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-bildgebung-bodyheight"/>
+      </reference>
+      <name value="MII Example Bildgebung Körpergewicht"/>
+      <description value="Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-bildgebung-bodyweight"/>
+      </reference>
+      <name value="MII Example Bildgebung Körpergewicht"/>
+      <description value="Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht"/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1327,6 +1358,7 @@
         <reference value="Observation/mii-exa-bildgebung-radiologische-beobachtung"/>
       </reference>
       <name value="MII Example Bildgebung Radiologische Beobachtung"/>
+      <description value="Synthetische Beispiel-Ressource für eine Beobachtung"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung"/>
     </resource>
     <resource>
@@ -1337,6 +1369,7 @@
         <reference value="Observation/mii-exa-bildgebung-radiologische-messung"/>
       </reference>
       <name value="MII Example Bildgebung Radiologische Messung"/>
+      <description value="Synthetische Beispiel-Ressource für eine radiologische Messung"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"/>
     </resource>
     <resource>
@@ -1347,6 +1380,7 @@
         <reference value="Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur"/>
       </reference>
       <name value="MII Example Bildgebung ReadProcedure"/>
+      <description value="Synthetische Beispiel-Ressource für eine Befundungsprozedur"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur"/>
     </resource>
     <resource>
@@ -1357,6 +1391,7 @@
         <reference value="ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung"/>
       </reference>
       <name value="MII Example Bildgebung Service Request"/>
+      <description value="Synthetische Beispiel-Ressource für einen ServiceRequest"/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung"/>
     </resource>
     <resource>
@@ -1477,7 +1512,7 @@
         <reference value="StructureDefinition/mii-pr-bildgebung-radiologische-messung"/>
       </reference>
       <name value="MII PR Bildgebung Radiologische Messung"/>
-      <description value="Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen."/>
+      <description value="Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
