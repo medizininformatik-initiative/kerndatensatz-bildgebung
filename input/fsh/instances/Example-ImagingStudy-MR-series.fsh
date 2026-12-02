@@ -5,6 +5,8 @@ Title: "MII Example Bildgebung Imaging Study MR Serie"
 Description: "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (nur bis Serien-Level)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund].valueString = "Verdacht auf Kreuzbandruptur"
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht].valueReference = Reference(mii-exa-bildgebung-bodyweight)
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse].valueReference = Reference(mii-exa-bildgebung-bodyheight)
 * status = #available
 * modality = $DCM#MR "Magnetic Resonance"
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)
