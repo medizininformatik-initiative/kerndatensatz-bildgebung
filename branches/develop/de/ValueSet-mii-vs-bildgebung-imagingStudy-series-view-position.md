@@ -1,4 +1,4 @@
-# MII VS Bildgebung ImagingStudy-Series View Position - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII VS Bildgebung ImagingStudy-Series View Position - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-imagingStudy-series-view-position | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_ImagingStudy_Series_View_Position |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-imagingStudy-series-view-position | *Version*:2027.0.0 |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_ImagingStudy_Series_View_Position |
 | **Copyright/Rechtliches**: This value set includes content from DICOM (https://www.dicomstandard.org/). DICOM® is the registered trademark of the National Electrical Manufacturers Association (NEMA) for its Standards publications relating to digital communications of medical information. | |
 
  
@@ -47,7 +47,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -154,12 +154,12 @@ No Expansion for this valueset (Unsupported Code System Version)
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-imagingStudy-series-view-position",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Bildgebung_ImagingStudy_Series_View_Position",
   "title" : "MII VS Bildgebung ImagingStudy-Series View Position",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

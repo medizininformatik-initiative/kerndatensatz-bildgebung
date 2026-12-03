@@ -1,4 +1,4 @@
-# MII EX Bildgebung SOPInstanz - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII EX Bildgebung SOPInstanz - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-12-02 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_SOP_Instanz_UID |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid | *Version*:2027.0.0 |
+| Active Stand: 2026-12-03 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_SOP_Instanz_UID |
 
 Die Extension ermöglicht es, den SOPInstanz aus dem entsprechenden DICOM Tag auf Studien-Ebene anzugeben.
 
@@ -87,7 +87,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -198,7 +198,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Bildgebung_SOP_Instanz_UID",
   "_name" : {
     "extension" : [{
@@ -229,7 +229,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-02T16:33:51+00:00",
+  "date" : "2026-12-03T07:57:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Changelog - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# Changelog - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Changelog**
@@ -38,9 +38,16 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 -------
 
+#### Version 2027.0.0
+
+**Date:** 2026-12-19
+
+* **Fixed**: Slicing-system changed to SNOMED CT without version
+* **Added**: CRMI added to all Ressources
+
 #### Version 2027.0.0-ballot.1
 
-**Date:** 206-09-15
+**Date:** 2026-09-15
 
 * **Changed**: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
 
@@ -54,19 +61,19 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 
 #### Version 2026.0.0
 
-* Changed: renamed to module Bildgebung
-* Changed: SliceThickness usable at series and instance level
-* Changed: repaired slice rules in the Composition and in the PT extension
-* Changed: new ValueSet for LocationQualifier
-* Fixed: restored page content of the NM extension
-* Added: ConvolutionalKernel added to the CT extension
-* Changed: revised module description
-* Added: Conformance page added
-* Changed: search parameters integrated into the Core Dataset module Meta from v2026 on
-* Changed: extension SupportingInfo in DiagnosticReport now taken from the HL7 package
-* Changed: extension BodyStructure in Observation now taken from the HL7 package
-* Fixed: corrected invalid codes
-* Fixed: moved the BodyStructure extension of Observation to Observation.bodySite
+* **Changed:** renamed to module Bildgebung
+* **Changed:** SliceThickness usable at series and instance level
+* **Changed:** repaired slice rules in the Composition and in the PT extension
+* **Changed:** new ValueSet for LocationQualifier
+* **Fixed:** restored page content of the NM extension
+* **Added:** ConvolutionalKernel added to the CT extension
+* **Changed:** revised module description
+* **Added:** Conformance page added
+* **Changed:** search parameters integrated into the Core Dataset module Meta from v2026 on
+* **Changed:** extension SupportingInfo in DiagnosticReport now taken from the HL7 package
+* **Changed:** extension BodyStructure in Observation now taken from the HL7 package
+* **Fixed:** corrected invalid codes
+* **Fixed:** moved the BodyStructure extension of Observation to Observation.bodySite
 
 #### Version 2026.0.0-ballot
 

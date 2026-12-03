@@ -1,4 +1,4 @@
-# Downloads - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# Downloads - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Downloads**

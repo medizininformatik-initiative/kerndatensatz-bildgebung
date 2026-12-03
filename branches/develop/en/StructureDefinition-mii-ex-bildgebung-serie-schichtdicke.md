@@ -1,4 +1,4 @@
-# MII EX Bildgebung Schichtdicke - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII EX Bildgebung Schichtdicke - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-12-02 | *Computable Name*:MII_EX_Bildgebung_Schichtdicke |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke | *Version*:2027.0.0 |
+| Active as of 2026-12-03 | *Computable Name*:MII_EX_Bildgebung_Schichtdicke |
 
 The extension allows specifying the slice thickness at the series level instead of the individual values at instance level.
 
@@ -64,7 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -175,7 +175,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Bildgebung_Schichtdicke",
   "_name" : {
     "extension" : [{
@@ -206,7 +206,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-02T16:33:51+00:00",
+  "date" : "2026-12-03T07:57:09+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

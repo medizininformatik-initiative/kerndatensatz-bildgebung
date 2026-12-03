@@ -1,4 +1,4 @@
-# MII VS Bildgebung Instance Image Type US - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII VS Bildgebung Instance Image Type US - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_Instance_Image_Type_US |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us | *Version*:2027.0.0 |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_Instance_Image_Type_US |
 
  
 Import the ValueSet for Instance Image Type US 
@@ -44,7 +44,7 @@ Import the ValueSet for Instance Image Type US
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -151,12 +151,12 @@ Import the ValueSet for Instance Image Type US
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Bildgebung_Instance_Image_Type_US",
   "title" : "MII VS Bildgebung Instance Image Type US",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

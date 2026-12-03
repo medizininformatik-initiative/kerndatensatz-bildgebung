@@ -1,4 +1,4 @@
-# MII LM Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII LM Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_LM_Bildgebung |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung | *Version*:2027.0.0 |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_LM_Bildgebung |
 
  
 MII LogicalModel Modul Bildgebung 
@@ -96,7 +96,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -207,7 +207,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Bildgebung",
   "_name" : {
     "extension" : [{
@@ -237,7 +237,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

@@ -1,4 +1,4 @@
-# Code Systems - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# Code Systems - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Code Systems**
