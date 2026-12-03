@@ -79,35 +79,42 @@ werden können.</p>
 </div>
 
 ---
+#### Version 2027.0.0
+
+**Datum:** 2026-12-19
+
+- **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
+- **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt
+
 #### Version 2027.0.0-ballot.1
 
-**Datum:** 206-09-15
+**Datum:** 2026-09-15
 
-- **Geändert**: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
+- **Geändert:** Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
 
 #### Version 2027.0.0-ballot
 
-- **Hinzugefügt**: Körpergewicht und Größe auf Studienebene über Extension abbildbar mit DE-Basisprofile
-- **Geändert**: SOP-Class Binding vereinfacht auf extensible
-- **Hinzugefügt**: Spezifikation von Observation.valueQuantity und Observation.valueCodeableConcept
-- **Hinzugefügt**: Spezifische Observation für radiologische Messungen
-- **Hinzugefügt**: Beispielressourcen für Patient, Condition und Encounter
+- **Hinzugefügt:** Körpergewicht und Größe auf Studienebene über Extension abbildbar mit DE-Basisprofile
+- **Geändert:** SOP-Class Binding vereinfacht auf extensible
+- **Hinzugefügt:** Spezifikation von Observation.valueQuantity und Observation.valueCodeableConcept
+- **Hinzugefügt:** Spezifische Observation für radiologische Messungen
+- **Hinzugefügt:** Beispielressourcen für Patient, Condition und Encounter
 
 #### Version 2026.0.0
 
-- Changed: Umbenennung in Modul Bildgebung
-- Changed: SliceThickness auf Serien- und Instanzebene verwendbar
-- Changed: Regeln für Slices in der Composition und Extension PT repariert
-- Changed: Neues ValueSet für LocationQualifier
-- Fixed: Seiteninhalt Extension NM wiederhergestellt
-- Added: ConvolutionalKernel hinzugefügt zu Extension CT
-- Changed: Anpassung der Modulbeschreibung
-- Added: Conformance-Seite hinzugefügt
-- Changed: Suchparameter ab v2026 im Kerndatensatzmodul Meta integriert
-- Changed: Extension SupportingInfo in DiagnosticReport jetzt aus HL7 Package
-- Changed: Extension BodyStructure in Observation jetzt aus HL7 Package
-- Fixed: Ungültige Codes ausgebessert
-- Fixed: Extension BodyStructure von Observation auf Observation.bodySite umgehängt
+- **Geändert:** Umbenennung in Modul Bildgebung
+- **Geändert:** SliceThickness auf Serien- und Instanzebene verwendbar
+- **Geändert:** Regeln für Slices in der Composition und Extension PT repariert
+- **Geändert:** Neues ValueSet für LocationQualifier
+- **Behoben:** Seiteninhalt Extension NM wiederhergestellt
+- **Hinzugefügt:** ConvolutionalKernel hinzugefügt zu Extension CT
+- **Geändert:** Anpassung der Modulbeschreibung
+- **Hinzugefügt:** Conformance-Seite hinzugefügt
+- **Geändert:** Suchparameter ab v2026 im Kerndatensatzmodul Meta integriert
+- **Geändert:** Extension SupportingInfo in DiagnosticReport jetzt aus HL7 Package
+- **Geändert:** Extension BodyStructure in Observation jetzt aus HL7 Package
+- **Behoben:** Ungültige Codes ausgebessert
+- **Behoben:** Extension BodyStructure von Observation auf Observation.bodySite umgehängt
 
 #### Version 2026.0.0-ballot
 
