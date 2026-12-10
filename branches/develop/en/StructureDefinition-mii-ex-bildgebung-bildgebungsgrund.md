@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund | *Version*:2027.0.0 |
-| Active as of 2026-12-03 | *Computable Name*:MII_EX_Bildgebung_Bildgebungsgrund |
+| Active as of 2026-12-10 | *Computable Name*:MII_EX_Bildgebung_Bildgebungsgrund |
 
 The extension allows specifying the reason for the imaging procedure from the corresponding DICOM tag [0040/1002] at the study level.
 
@@ -208,7 +208,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-03T08:11:10+00:00",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

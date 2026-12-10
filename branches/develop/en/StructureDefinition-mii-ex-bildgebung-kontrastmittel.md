@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel | *Version*:2027.0.0 |
-| Active as of 2026-12-03 | *Computable Name*:MII_EX_Bildgebung_Kontrastmittel |
+| Active as of 2026-12-10 | *Computable Name*:MII_EX_Bildgebung_Kontrastmittel |
 
 The extension allows specifying the administration of contrast agents at the series level.
 
@@ -210,7 +210,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-03T08:11:10+00:00",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

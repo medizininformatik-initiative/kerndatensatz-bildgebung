@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-pt | *Version*:2027.0.0 |
-| Active Stand: 2026-12-03 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_PT |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_PT |
 
 Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf PT Daten zu erweitern.
 
@@ -256,7 +256,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-03T08:11:10+00:00",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

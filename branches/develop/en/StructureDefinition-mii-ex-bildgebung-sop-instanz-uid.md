@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid | *Version*:2027.0.0 |
-| Active as of 2026-12-03 | *Computable Name*:MII_EX_Bildgebung_SOP_Instanz_UID |
+| Active as of 2026-12-10 | *Computable Name*:MII_EX_Bildgebung_SOP_Instanz_UID |
 
 The extension allows specifying the reason for the imaging procedure from the corresponding DICOM tag at the study level.
 
@@ -200,7 +200,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-03T08:11:10+00:00",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
