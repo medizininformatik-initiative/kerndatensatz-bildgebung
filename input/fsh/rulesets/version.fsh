@@ -3,13 +3,13 @@ Alias: $version-algorithm = http://hl7.org/fhir/version-algorithm
 
 // switch version of all conformance resources here
 RuleSet: Version
-* version = "2027.0.0-ballot"
+* version = "2027.0.0"
 //* extension[+].url = $artifact-versionAlgorithm
 //* extension[=].valueCoding = $version-algorithm#semver "SemVer"
 * extension[http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm].valueCoding = $version-algorithm#semver "SemVer"
 
 RuleSet: PR_CS_VS_Version
-* ^version = "2027.0.0-ballot"
+* ^version = "2027.0.0"
 //* ^extension[+].url = $artifact-versionAlgorithm
 //* ^extension[=].valueCoding = $version-algorithm#semver "SemVer"
 * ^extension[http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm].valueCoding = $version-algorithm#semver "SemVer"
@@ -20,7 +20,7 @@ RuleSet: CRMIPackageSource
 //* meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "packageId"
 * meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[packageId].valueId = "de.medizininformatikinitiative.kerndatensatz.bildgebung"
 //* meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "version"
-* meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[version].valueString = "2027.0.0-ballot.1"
+* meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[version].valueString = "2027.0.0"
 //* meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "uri"
 * meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[uri].valueUri = "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
 
@@ -29,7 +29,7 @@ RuleSet: CRMIPackageSourceDefinitionalResource
 //* ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "packageId"
 * ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[packageId].valueId = "de.medizininformatikinitiative.kerndatensatz.bildgebung"
 //* ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "version"
-* ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[version].valueString = "2027.0.0-ballot.1"
+* ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[version].valueString = "2027.0.0"
 //* ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[+].url = "uri"
 * ^meta.extension[http://hl7.org/fhir/StructureDefinition/package-source].extension[uri].valueUri = "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
 

@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-radiologische-messung
 InstanceOf: MII_PR_Bildgebung_Radiologische_Messung
 Usage: #example
 Title: "MII Example Bildgebung Radiologische Messung"
+Description: "Synthetische Beispiel-Ressource für eine radiologische Messung"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid].valueId = "example-series-uid"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid].valueId = "example-sop-instance-uid"

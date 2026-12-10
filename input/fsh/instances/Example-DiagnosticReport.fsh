@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-radiologischer-befund
 InstanceOf: MII_PR_Bildgebung_Radiologischer_Befund
 Usage: #example
 Title: "MII Example Bildgebung Diagnostic Report"
+Description: "Synthetische Beispiel-Ressource für einen Befundbericht"
 * basedOn = Reference(ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung)
 * status = #final
 //* category.coding[sct] = $SCT#4201000179104 "Imaging report"

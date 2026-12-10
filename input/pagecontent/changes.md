@@ -70,9 +70,16 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 </div>
 
 ---
+#### Version 2027.0.0
+
+**Date:** 2026-12-19
+
+- **Fixed**: Slicing-system changed to SNOMED CT without version
+- **Added**: CRMI added to all Ressources
+
 #### Version 2027.0.0-ballot.1
 
-**Date:** 206-09-15
+**Date:** 2026-09-15
 
 - **Changed**: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
 
@@ -86,19 +93,19 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 #### Version 2026.0.0
 
-- Changed: renamed to module Bildgebung
-- Changed: SliceThickness usable at series and instance level
-- Changed: repaired slice rules in the Composition and in the PT extension
-- Changed: new ValueSet for LocationQualifier
-- Fixed: restored page content of the NM extension
-- Added: ConvolutionalKernel added to the CT extension
-- Changed: revised module description
-- Added: Conformance page added
-- Changed: search parameters integrated into the Core Dataset module Meta from v2026 on
-- Changed: extension SupportingInfo in DiagnosticReport now taken from the HL7 package
-- Changed: extension BodyStructure in Observation now taken from the HL7 package
-- Fixed: corrected invalid codes
-- Fixed: moved the BodyStructure extension of Observation to Observation.bodySite
+- **Changed:** renamed to module Bildgebung
+- **Changed:** SliceThickness usable at series and instance level
+- **Changed:** repaired slice rules in the Composition and in the PT extension
+- **Changed:** new ValueSet for LocationQualifier
+- **Fixed:** restored page content of the NM extension
+- **Added:** ConvolutionalKernel added to the CT extension
+- **Changed:** revised module description
+- **Added:** Conformance page added
+- **Changed:** search parameters integrated into the Core Dataset module Meta from v2026 on
+- **Changed:** extension SupportingInfo in DiagnosticReport now taken from the HL7 package
+- **Changed:** extension BodyStructure in Observation now taken from the HL7 package
+- **Fixed:** corrected invalid codes
+- **Fixed:** moved the BodyStructure extension of Observation to Observation.bodySite
 
 #### Version 2026.0.0-ballot
 

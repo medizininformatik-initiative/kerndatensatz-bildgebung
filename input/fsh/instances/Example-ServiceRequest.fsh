@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-anforderung-bildgebung
 InstanceOf: MII_PR_Bildgebung_Anforderung_Bildgebung
 Usage: #example
 Title: "MII Example Bildgebung Service Request"
+Description: "Synthetische Beispiel-Ressource für einen ServiceRequest"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung"
 * status = #completed
 * intent = #order
