@@ -131,9 +131,9 @@ RuleSet: CRMIPublishableStructureDefinition
 
 RuleSet: CRMIKnowledgeCapabilitiesStructureDefinition
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIArtifactUsageLogicalModel
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-usage"
@@ -157,9 +157,9 @@ RuleSet: CRMIPublishableCapabilityStatement
 
 RuleSet: CRMIKnowledgeCapabilitiesCapabilityStatement
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIArtifactUsageCapabilityStatement
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-usage"
@@ -175,13 +175,13 @@ RuleSet: CRMIPublishableCodeSystem
 
 RuleSet: CRMIKnowledgeCapabilitiesCodeSystem
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIKnowledgeCapabilitiesCodeSystemPublishable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 // ── ValueSet ─────────────────────────────────────────────────────────────────
 
@@ -196,8 +196,8 @@ RuleSet: CRMIComputableValueSet
 
 RuleSet: CRMIKnowledgeCapabilitiesValueSet
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #computable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #computable

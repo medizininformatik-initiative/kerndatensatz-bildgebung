@@ -9,4 +9,4 @@ Description: "Synthetische Beispiel-Ressource für eine Befundungsprozedur"
 * code = $sct#28191001 "Consultation and report by radiologist (procedure)"
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)
 * performedDateTime = "2024-07-19T12:03:30+02:00"
-* report = Reference(DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+* report = Reference(DiagnosticReport/mii-exa-bildgebung-radiologischer-befund)
