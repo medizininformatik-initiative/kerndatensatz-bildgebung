@@ -5,6 +5,7 @@ Id: mii-pr-bildgebung-radiologische-befundungsprozedur
 Title: "MII PR Bildgebung Radiologische Befundungsprozedur"
 Description: "Diese Profil beschreibt die radiologische Befundungsprozedur. Es legt fest, dass es sich hierbei um eine reine diagnostische Prozedur handelt"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur"
+* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Radiological_Readprocedure)
 * insert Translation(^title, de-DE, radiologische Befundungsprozedur)

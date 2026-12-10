@@ -5,6 +5,7 @@ Id: mii-pr-bildgebung-kontrastmittelgabe
 Title: "MII PR Bildgebung Konstrastmittelgabe"
 Description: "Dieses Profil bietet die Möglichkeit die Kontrastmittelgabe aus dem RIS zu erfassen und ist somit die Alternative zu der Erfassung der Kontrastmittelgabe aus den DICOM-Metadaten."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe"
+* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Contrast_Medication_Administration)
 * insert Translation(^title, de-DE, Kontrastmittelgabe)

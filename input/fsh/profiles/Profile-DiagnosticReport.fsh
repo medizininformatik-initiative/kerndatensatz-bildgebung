@@ -5,6 +5,7 @@ Id: mii-pr-bildgebung-radiologischer-befund
 Title: "MII PR Bildgebung Radiologischer Befund"
 Description: "Diese Ressource beschreibt einen radiologischen Befund"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund"
+* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Diagnostic_Report)
 * insert Translation(^title, de-DE, Befundbericht)

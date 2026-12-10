@@ -4,6 +4,7 @@ Id: mii-ex-bildgebung-kontrastmittel
 Title: "MII EX Bildgebung Kontrastmittel"
 Description: "Die Extension ermöglicht es, die Gabe von Kontrastmitteln auf Serien-Ebene anzugeben."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel"
+* ^date = "2026-12-10"
 //Translation
 * insert Translation(^name, en-US, MII_EX_ImagingStudy)
 * insert Translation(^title, en-US, MII_EX_ImagingStudy)

@@ -4,6 +4,7 @@ Id: mii-ex-bildgebung-instanz-details
 Title: "MII EX Bildgebung Instanzdetails"
 Description: "Die Extension ermöglicht es, Informationen zur ausgewählten Serie auf Instanz-Ebene anzugeben."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details"
+* ^date = "2026-12-10"
 //Translation
 * insert Translation(^name, en-US, MII_EX_Instance_Details)
 * insert Translation(^title, en-US, MII EX Instance Details)

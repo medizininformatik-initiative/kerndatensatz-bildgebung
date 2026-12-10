@@ -4,6 +4,7 @@ Id: mii-ex-bildgebung-gewicht
 Title: "MII EX Bildgebung Körpergewicht"
 Description: "Die Extension ermöglicht es, das Körpergewicht aus dem entsprechenden DICOM Tag [0010,1030] auf Studien-Ebene anzugeben."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht"
+* ^date = "2026-12-10"
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Weight)
 * insert Translation(^title, en-US, MII EX Imaging Weight)

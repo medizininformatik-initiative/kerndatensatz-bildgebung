@@ -4,6 +4,7 @@ Id: mii-ex-bildgebung-modalitaet-ct
 Title: "MII EX Bildgebung Modalität CT"
 Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf CT Daten zu erweitern."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-ct"
+* ^date = "2026-12-10"
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Modality_CT)
 * insert Translation(^title, en-US, MII EX Imaging Modality CT)

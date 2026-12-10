@@ -5,6 +5,7 @@ Id: mii-pr-bildgebung-radiologische-beobachtung
 Title: "MII PR Bildgebung Radiologische Beobachtung"
 Description: "Dieses Profil beschreibt den Befund/eine Beobachtung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Beobachtungen abzubilden und den Befundbericht zu ergänzen."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung"
+* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Radiological_Observation)
 * insert Translation(^title, de-DE, radiologische Beobachtung)
