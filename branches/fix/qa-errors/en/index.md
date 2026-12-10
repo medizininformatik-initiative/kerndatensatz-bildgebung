@@ -69,12 +69,12 @@ If the reading follows a predefined algorithm, this can be stated as a reading p
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance](guidance.md).

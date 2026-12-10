@@ -18,7 +18,7 @@ Each version gets its own section with the release date and the changes grouped 
 
 Leave out the categories with nothing to report. Where a change is driven by an issue or a pull request, link it.
 
-##### Breaking changes MUST be reported and explained
+#### Breaking changes MUST be reported and explained
 
 A version section that contains a breaking change is not complete until it answers, explicitly and in this changelog:
 
