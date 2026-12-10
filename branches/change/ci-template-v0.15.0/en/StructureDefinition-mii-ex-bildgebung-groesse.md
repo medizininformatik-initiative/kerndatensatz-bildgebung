@@ -1,4 +1,4 @@
-# MII EX Bildgebung Körpergröße - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII EX Bildgebung Körpergröße - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-11-30 | *Computable Name*:MII_EX_Bildgebung_Groesse |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse | *Version*:2027.0.0 |
+| Active as of 2026-12-10 | *Computable Name*:MII_EX_Bildgebung_Groesse |
 
 The extension allows specifying the patient height from the corresponding DICOM tag [0010/1020] at the study level.
 
@@ -38,6 +38,7 @@ Example of a PET scan: [ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt](Im
 **Usages:**
 
 * Use this Extension: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
+* Examples for this Extension: [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md)... Show 3 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-ex-bildgebung-groesse.json)
 
@@ -65,7 +66,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -176,7 +177,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Bildgebung_Groesse",
   "_name" : {
     "extension" : [{
@@ -207,7 +208,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T08:54:36+00:00",
+  "date" : "2026-12-10T10:45:34+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

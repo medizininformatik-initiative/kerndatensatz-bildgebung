@@ -1,4 +1,4 @@
-# MII CS Bildgebung Series Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII CS Bildgebung Series Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_CS_Bildgebung_Series_Type |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type | *Version*:2027.0.0 |
+| Active as of 2026-12-19 | *Computable Name*:MII_CS_Bildgebung_Series_Type |
 
  
 Codes for series Type in radiological images 
@@ -39,7 +39,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -147,7 +147,7 @@ This Code system is referenced in the definition of the following value sets:
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Bildgebung_Series_Type",
   "_name" : {
     "extension" : [{
@@ -178,7 +178,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

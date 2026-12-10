@@ -1,4 +1,4 @@
-# MII EX Bildgebung Modalität MG/CR/DX - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII EX Bildgebung Modalität MG/CR/DX - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mg-cr-dx | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_MG_CR_DX |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mg-cr-dx | *Version*:2027.0.0 |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_MG_CR_DX |
 
 Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf MG, CR & DX Daten zu erweitern.
 
@@ -97,7 +97,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -208,7 +208,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mg-cr-dx",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Bildgebung_Modalitaet_MG_CR_DX",
   "_name" : {
     "extension" : [{
@@ -239,7 +239,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T08:54:36+00:00",
+  "date" : "2026-12-10T10:45:34+00:00",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

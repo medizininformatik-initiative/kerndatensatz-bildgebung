@@ -1,4 +1,4 @@
-# MII Example Bildgebung Imaging Study CT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII Example Bildgebung Imaging Study CT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -15,6 +15,10 @@
 Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf Karzinom
+
+**MII EX Bildgebung Körpergewicht**: [Observation Body weight](Observation-mii-exa-bildgebung-bodyweight.md)
+
+**MII EX Bildgebung Körpergröße**: [Observation Body height](Observation-mii-exa-bildgebung-bodyheight.md)
 
 **status**: Available
 
@@ -80,6 +84,18 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
     "valueString" : "Verdacht auf Karzinom"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+    }
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+    }
   }],
   "status" : "available",
   "modality" : [{

@@ -1,4 +1,4 @@
-# MII Example Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII Example Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -38,7 +38,7 @@ Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bil
 
 **hasMember**: [Observation Physical findings of Breast](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
 
-**derivedFrom**: [ImagingStudy: extension = Verdacht auf Karzinom; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)
+**derivedFrom**: [ImagingStudy: extension = Verdacht auf Karzinom,->Observation Body weight,->Observation Body height; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)
 
 
 

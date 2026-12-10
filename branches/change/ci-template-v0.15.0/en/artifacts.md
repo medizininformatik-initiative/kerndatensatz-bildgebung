@@ -1,4 +1,4 @@
-# Artifacts Summary - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# Artifacts Summary - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**
@@ -38,7 +38,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR Bildgebung Körperstruktur  ](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md) | Dieses Profil beschreibt die dargestellte Körperstrukturen nach Morphologie und Lokalisation. |
 | [ MII PR Bildgebung Radiologische Befundungsprozedur  ](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md) | Diese Profil beschreibt die radiologische Befundungsprozedur. Es legt fest, dass es sich hierbei um eine reine diagnostische Prozedur handelt |
 | [ MII PR Bildgebung Radiologische Beobachtung  ](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) | Dieses Profil beschreibt den Befund/eine Beobachtung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Beobachtungen abzubilden und den Befundbericht zu ergänzen. |
-| [ MII PR Bildgebung Radiologische Messung  ](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md) | Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen. |
+| [ MII PR Bildgebung Radiologische Messung  ](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md) | Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen. |
 | [ MII PR Bildgebung Radiologischer Befund  ](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md) | Diese Ressource beschreibt einen radiologischen Befund |
 | [ MII PR Bildgebung Semistrukturierter Befundbericht  ](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md) | Dieses Profil bietet die Möglichkeit, den Befundbericht in einer semi-strukturierten Weise abzubilden. Es dient damit als Ergänzung zum eigentlichen Befundbericht |
 
@@ -109,29 +109,31 @@ These are example instances that show what data produced and consumed by systems
 
 | | |
 | :--- | :--- |
-| [ MII Example Bildgebung BodyStructure  ](BodyStructure-mii-exa-bildgebung-koerperstruktur.md) |  |
-| [ MII Example Bildgebung Care Plan  ](CarePlan-mii-exa-bildgebung-behandlungsempfehlung.md) | The patient must receive vacuum biopsy |
-| [ MII Example Bildgebung Composition  ](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md) |  |
-| [ MII Example Bildgebung Condition  ](Condition-mii-exa-bildgebung-radiologische-diagnose.md) |  |
-| [ MII Example Bildgebung Device  ](Device-mii-exa-bildgebung-geraet.md) |  |
-| [ MII Example Bildgebung Diagnostic Report  ](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md) |  |
-| [ MII Example Bildgebung Fall  ](Encounter-mii-exa-bildgebung-radiologischer-fall.md) |  |
-| [ MII Example Bildgebung Imaging Procedure  ](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md) |  |
-| [ MII Example Bildgebung Imaging Study CR  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md) | Thorax auf Station; |
-| [ MII Example Bildgebung Imaging Study CT  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md) | whole body aquisition |
-| [ MII Example Bildgebung Imaging Study MR  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md) | Knie DOT |
-| [ MII Example Bildgebung Imaging Study MR Serie  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md) | Knie DOT |
-| [ MII Example Bildgebung Imaging Study NM  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md) | whole body aquisition |
-| [ MII Example Bildgebung Imaging Study PT  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) | whole body aquisition |
-| [ MII Example Bildgebung Imaging Study US  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md) | Abdomen Ober- und Unterbauch |
-| [ MII Example Bildgebung Kontrastmittel  ](Medication-mii-exa-bildgebung-kontrastmittel.md) |  |
-| [ MII Example Bildgebung Kontrastmittelgabe  ](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md) |  |
+| [ MII Example Bildgebung BodyStructure  ](BodyStructure-mii-exa-bildgebung-koerperstruktur.md) | Synthetische Beispiel-Ressource für eine BodyStructure |
+| [ MII Example Bildgebung Care Plan  ](CarePlan-mii-exa-bildgebung-behandlungsempfehlung.md) | Synthetische Beispiel-Ressource für eine Behandlungsempfehlung |
+| [ MII Example Bildgebung Composition  ](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md) | Synthetische Beispiel-Ressource für eine Composition (Teil eines semistrukturierten Befundberichts) |
+| [ MII Example Bildgebung Condition  ](Condition-mii-exa-bildgebung-radiologische-diagnose.md) | Synthetische Beispiel-Ressource für eine Diagnose |
+| [ MII Example Bildgebung Device  ](Device-mii-exa-bildgebung-geraet.md) | Synthetische Beispiel-Ressource für ein Device (z.B. MRT-Gerät) |
+| [ MII Example Bildgebung Diagnostic Report  ](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md) | Synthetische Beispiel-Ressource für einen Befundbericht |
+| [ MII Example Bildgebung Fall  ](Encounter-mii-exa-bildgebung-radiologischer-fall.md) | Synthetische Beispiel-Ressource für einen Fall zur Bildgebung |
+| [ MII Example Bildgebung Imaging Procedure  ](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md) | Synthetische Beispiel-Ressource für eine Bildgebungsprozedur |
+| [ MII Example Bildgebung Imaging Study CR  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CR |
+| [ MII Example Bildgebung Imaging Study CT  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CT |
+| [ MII Example Bildgebung Imaging Study MR  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (mit Instanzlevel) |
+| [ MII Example Bildgebung Imaging Study MR Serie  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (nur bis Serien-Level) |
+| [ MII Example Bildgebung Imaging Study NM  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität NM |
+| [ MII Example Bildgebung Imaging Study PT  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität PT |
+| [ MII Example Bildgebung Imaging Study US  ](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md) | Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität US |
+| [ MII Example Bildgebung Kontrastmittel  ](Medication-mii-exa-bildgebung-kontrastmittel.md) | Synthetische Beispiel-Ressource für eine Medication (radiologisches Kontrastmittel) |
+| [ MII Example Bildgebung Kontrastmittelgabe  ](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md) | Synthetische Beispiel-Ressource für eine MedicationAdministration (radiologische Kontrastmittelgabe) |
+| [ MII Example Bildgebung Körpergewicht  ](Observation-mii-exa-bildgebung-bodyheight.md) | Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht |
+| [ MII Example Bildgebung Körpergewicht  ](Observation-mii-exa-bildgebung-bodyweight.md) | Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht |
 | [ MII Example Bildgebung Patient  ](Patient-mii-exa-bildgebung-radiologischer-patient.md) | Synthetischer Beispiel-Patient als Ziel der Patient-Referenzen der Beispielinstanzen dieses Moduls. Kein Bestandteil der Spezifikation — dient ausschließlich der Auflösbarkeit der Beispiel-Referenzen im gerenderten Leitfaden. |
 | [ MII Example Bildgebung Practitioner  ](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md) | Synthetischer Beispiel-Practitioner als Ziel der Practitioner-Referenzen der Beispielinstanzen dieses Moduls. Kein Bestandteil der Spezifikation — dient ausschließlich der Auflösbarkeit der Beispiel-Referenzen im gerenderten Leitfaden. |
-| [ MII Example Bildgebung Radiologische Beobachtung  ](Observation-mii-exa-bildgebung-radiologische-beobachtung.md) |  |
-| [ MII Example Bildgebung Radiologische Messung  ](Observation-mii-exa-bildgebung-radiologische-messung.md) |  |
-| [ MII Example Bildgebung ReadProcedure  ](Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.md) |  |
-| [ MII Example Bildgebung Service Request  ](ServiceRequest-mii-exa-bildgebung-anforderung-bildgebung.md) |  |
+| [ MII Example Bildgebung Radiologische Beobachtung  ](Observation-mii-exa-bildgebung-radiologische-beobachtung.md) | Synthetische Beispiel-Ressource für eine Beobachtung |
+| [ MII Example Bildgebung Radiologische Messung  ](Observation-mii-exa-bildgebung-radiologische-messung.md) | Synthetische Beispiel-Ressource für eine radiologische Messung |
+| [ MII Example Bildgebung ReadProcedure  ](Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.md) | Synthetische Beispiel-Ressource für eine Befundungsprozedur |
+| [ MII Example Bildgebung Service Request  ](ServiceRequest-mii-exa-bildgebung-anforderung-bildgebung.md) | Synthetische Beispiel-Ressource für einen ServiceRequest |
 
 ### Other 
 

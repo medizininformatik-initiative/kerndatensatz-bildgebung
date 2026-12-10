@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-bildgebung-bodyheight"/>
+  <meta>
+    <profile value="http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-bildgebung-bodyheight</b></p><a name="mii-exa-bildgebung-bodyheight"> </a><a name="hcmii-exa-bildgebung-bodyheight"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse">Observation-Profil Körpergröße</a></p></div><p><b>partOf</b>: <a href="Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.html">Procedure Consultation and report by radiologist (procedure)</a></p><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 8302-2}">Body height</span></p><p><b>subject</b>: <a href="Patient-mii-exa-bildgebung-radiologischer-patient.html">Erika Beispielpatientin  Female, DoB: 1970-01-01</a></p><p><b>effective</b>: 2026-07-19 12:22:45+0200</p><p><b>value</b>: 182 cm<span style="background: LightGoldenRodYellow"> (Details: UCUM  codecm = 'cm')</span></p><p><b>derivedFrom</b>: <a href="ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.html">ImagingStudy: extension = Verdacht auf Karzinom,-&gt;Observation Body weight,-&gt;Observation Body height; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition</a></p></div>
+  </text>
+  <partOf>
+    <reference value="Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur"/>
+  </partOf>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+      <code value="vital-signs"/>
+      <display value="Vital Signs"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://loinc.org"/>
+      <code value="8302-2"/>
+      <display value="Body height"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/mii-exa-bildgebung-radiologischer-patient"/>
+  </subject>
+  <effectiveDateTime value="2026-07-19T12:22:45+02:00"/>
+  <valueQuantity>
+    <value value="182"/>
+    <unit value="cm"/>
+    <system value="http://unitsofmeasure.org"/>
+    <code value="cm"/>
+  </valueQuantity>
+  <derivedFrom>
+    <reference value="ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"/>
+  </derivedFrom>
+</Observation>

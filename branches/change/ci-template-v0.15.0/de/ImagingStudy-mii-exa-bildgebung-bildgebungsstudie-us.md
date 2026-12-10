@@ -1,4 +1,4 @@
-# MII Example Bildgebung Imaging Study US - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
+# MII Example Bildgebung Imaging Study US - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -15,6 +15,10 @@
 Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf akutes Abdomen
+
+**MII EX Bildgebung Körpergewicht**: [Observation Body weight](Observation-mii-exa-bildgebung-bodyweight.md)
+
+**MII EX Bildgebung Körpergröße**: [Observation Body height](Observation-mii-exa-bildgebung-bodyheight.md)
 
 **status**: Available
 
@@ -77,6 +81,18 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
     "valueString" : "Verdacht auf akutes Abdomen"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+    }
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+    }
   }],
   "status" : "available",
   "modality" : [{
