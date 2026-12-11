@@ -1,5 +1,17 @@
 {
   "codeSystems" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-ImagingObservable-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Bildgebung_ImagingObservable_SCT",
+    "title" : "MII VS Bildgebung Imaging observable SCT",
+    "description" : "Import the ValueSet for Diagnostic Reports and Service Request",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-bildgebung-radiologische-messung.html" : "MII PR Bildgebung Radiologische Messung"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc",
     "version" : "2027.0.0",
     "status" : "active",
@@ -43,7 +55,6 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.html" : "MII PR Bildgebung Anforderung Bildgebung",
-    "StructureDefinition-mii-pr-bildgebung-radiologische-messung.html" : "MII PR Bildgebung Radiologische Messung",
     "StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.html" : "MII PR Bildgebung Radiologische Beobachtung",
     "StructureDefinition-mii-pr-bildgebung-radiologischer-befund.html" : "MII PR Bildgebung Radiologischer Befund"
   },
@@ -156,12 +167,12 @@
     "StructureDefinition-mii-ex-bildgebung-instanz-details.html" : "MII EX Bildgebung Instanzdetails"
   },
   {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implemantation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation",
     "version" : "2027.0.0",
     "status" : "active",
-    "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation",
-    "title" : "MII VS Bildgebung Instance Image Type US Implemantation",
-    "description" : "Import the ValueSet for Instance Image Type US Implemantation",
+    "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implementation",
+    "title" : "MII VS Bildgebung Instance Image Type US Implementation",
+    "description" : "Import the ValueSet for Instance Image Type US Implementation",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type"],
     "uses" : {
     },
@@ -201,8 +212,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-bildgebung-radiologische-messung.html" : "MII PR Bildgebung Radiologische Messung",
-    "StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.html" : "MII PR Bildgebung Radiologische Beobachtung"
+    "StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.html" : "MII PR Bildgebung Radiologische Beobachtung",
+    "StructureDefinition-mii-pr-bildgebung-radiologische-messung.html" : "MII PR Bildgebung Radiologische Messung"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-pt-series-type-spacial",

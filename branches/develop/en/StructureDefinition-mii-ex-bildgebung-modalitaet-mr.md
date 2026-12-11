@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mr | *Version*:2027.0.0 |
-| Active as of 2026-12-10 | *Computable Name*:MII_EX_Bildgebung_Modalitaet_MR |
+| Active as of 2026-12-19 | *Computable Name*:MII_EX_Bildgebung_Modalitaet_MR |
 
 The extension allows to extend the resources and feasibility analysis to MR data.
 
@@ -228,7 +228,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

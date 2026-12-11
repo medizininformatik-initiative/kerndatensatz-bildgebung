@@ -50,7 +50,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 > **MII EX Bildgebung Kontrastmittel**
 * contrastBolus: false
 
-**uid**: series-example-uid**number**: 1**modality**: [DICOM: US](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-US) (Ultrasound)**description**: Abdomen Oberbauch**numberOfInstances**: 28**bodySite**: [SNOMED CT: 80581009](http://snomed.info/id/80581009) (Upper abdomen structure (body structure)) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**laterality**: [SNOMED CT: 51440002](http://snomed.info/id/51440002) (Bilateral) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**started**: 2025-07-07 12:03:30+0200
+**uid**: series-example-uid**number**: 1**modality**: [DICOM: US](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-US) (Ultrasound)**description**: Abdomen Oberbauch**numberOfInstances**: 28**bodySite**: [SNOMED CT: 80581009](http://snomed.info/id/80581009) (Upper abdomen structure (body structure)) (version = http://snomed.info/sct/11000274103/version/20261115 )**laterality**: [SNOMED CT: 51440002](http://snomed.info/id/51440002) (Bilateral) (version = http://snomed.info/sct/11000274103/version/20261115 )**started**: 2025-07-07 12:03:30+0200
 
 ### Performers
 
@@ -178,13 +178,13 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
     "numberOfInstances" : 28,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "80581009",
       "display" : "Upper abdomen structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "51440002",
       "display" : "Bilateral"
     },

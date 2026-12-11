@@ -13,7 +13,7 @@ Die Arbeiten der Kerndatensatzspezifikationen basieren, wo möglich, auf interna
 
 Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen für die Use Cases der Medizininformatik-Initiative, werden in Form von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile erläutert.
 
-**Verpflichtende / must-support Elemente:** Für verpflichtende oder als must-support markierte Elemente sei an dieser Stelle auf die entsprechenden [Regeln der IPS](http://hl7.org/fhir/uv/ips/STU1/design.html#must-support) verwiesen, die auch für diesen ImplementationGuide gelten.
+**Verpflichtende / must-support Elemente:** Für verpflichtende oder als must-support markierte Elemente sei an dieser Stelle auf die entsprechenden [Regeln der IPS](https://hl7.org/fhir/uv/ips/STU1/design.html#must-support) verwiesen, die auch für diesen ImplementationGuide gelten.
 
 Die MII-weiten Namenskonventionen für FHIR-Ressourcen (Modul-Bezeichnungen, Präfixe der Ressourcentypen, Regeln für `title`, `name`, `id` und `url`) werden zentral im [Kerndatensatz-Wiki](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki) gepflegt und hier nicht wiederholt.
 

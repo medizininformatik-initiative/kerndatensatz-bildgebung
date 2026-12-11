@@ -31,7 +31,7 @@ Beispiel einer CarePlan-Ressource mit Angaben zur passenden radiologischen Behan
 **Usages:**
 
 * Examples for this Profile: [CarePlan/mii-exa-bildgebung-behandlungsempfehlung](CarePlan-mii-exa-bildgebung-behandlungsempfehlung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.json)
 

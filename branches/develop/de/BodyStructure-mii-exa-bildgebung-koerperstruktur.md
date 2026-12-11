@@ -36,7 +36,7 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "morphology" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "12747003",
       "display" : "Microcalcification, calcified structure (morphologic abnormality)"
     }]
@@ -44,7 +44,7 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "location" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]
@@ -52,7 +52,7 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "locationQualifier" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "7771000",
       "display" : "Left (qualifier value)"
     }]

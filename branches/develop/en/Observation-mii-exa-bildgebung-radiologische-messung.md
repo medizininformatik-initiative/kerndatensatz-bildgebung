@@ -66,7 +66,7 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "122869004",
       "display" : "Measurement procedure (procedure)"
     }]
@@ -74,7 +74,7 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "439984002",
       "display" : "Diameter of structure by imaging measurement (observable entity)"
     }]
@@ -98,14 +98,14 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
     }],
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]
   },
   "method" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701",
+      "system" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115",
       "code" : "272391002",
       "display" : "Measurement technique (qualifier value)"
     }]

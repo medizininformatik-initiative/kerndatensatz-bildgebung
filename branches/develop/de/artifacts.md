@@ -15,7 +15,7 @@ Die folgenden Artefakte definieren die spezifischen Fähigkeiten, die verschiede
 
 | | |
 | :--- | :--- |
-| [ MII CPS Bildgebung CapabilityStatement  ](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md) | Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Bildgebung der Medizininformatik Initiative zu implementieren. |
+| [ MII CPS Bildgebung CapabilityStatement  ](CapabilityStatement-metadata.md) | Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Bildgebung der Medizininformatik Initiative zu implementieren. |
 
 ### Strukturen: Logische Modelle 
 
@@ -51,7 +51,7 @@ Diese definieren Einschränkungen für FHIR-Datentypen für Systeme, die mit die
 | | |
 | :--- | :--- |
 | [ MII EX Bildgebung Bildgebungsgrund  ](StructureDefinition-mii-ex-bildgebung-bildgebungsgrund.md) | Die Extension ermöglicht es, den Bildgebungsgrund aus dem entsprechenden DICOM Tag [0040,1002] auf Studien-Ebene anzugeben. |
-| [ MII EX Bildgebung Bildnummer  ](StructureDefinition-mii-ex-bildgebung-serie-uid.md) | Die Extension ermöglicht es, den Bildnummer aus dem entsprechenden DICOM Tag auf Studien-Ebene anzugeben. |
+| [ MII EX Bildgebung Bildnummer  ](StructureDefinition-mii-ex-bildgebung-series-uid.md) | Die Extension ermöglicht es, den Bildnummer aus dem entsprechenden DICOM Tag auf Studien-Ebene anzugeben. |
 | [ MII EX Bildgebung Instanzdetails  ](StructureDefinition-mii-ex-bildgebung-instanz-details.md) | Die Extension ermöglicht es, Informationen zur ausgewählten Serie auf Instanz-Ebene anzugeben. |
 | [ MII EX Bildgebung Kontrastmittel  ](StructureDefinition-mii-ex-bildgebung-kontrastmittel.md) | Die Extension ermöglicht es, die Gabe von Kontrastmitteln auf Serien-Ebene anzugeben. |
 | [ MII EX Bildgebung Körpergewicht  ](StructureDefinition-mii-ex-bildgebung-gewicht.md) | Die Extension ermöglicht es, das Körpergewicht aus dem entsprechenden DICOM Tag [0010,1030] auf Studien-Ebene anzugeben. |
@@ -80,6 +80,7 @@ Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Imp
 | [ MII VS Bildgebung Imaging Study PT Series Type Spacial  ](ValueSet-mii-vs-bildgebung-pt-series-type-spacial.md) | Import the ValueSet for PT Series Type Spacial |
 | [ MII VS Bildgebung Imaging Study PT Series Type Volumetric  ](ValueSet-mii-vs-bildgebung-pt-series-type-volumetric.md) | Import the ValueSet for PT Series Type Volumetric |
 | [ MII VS Bildgebung Imaging Study US Transducer Type  ](ValueSet-mii-vs-bildgebung-us-transducer-type.md) | Import the ValueSet for US Transducer Type |
+| [ MII VS Bildgebung Imaging observable SCT  ](ValueSet-mii-vs-bildgebung-ImagingObservable-sct.md) | Import the ValueSet for Diagnostic Reports and Service Request |
 | [ MII VS Bildgebung ImagingProcedure Code SCT  ](ValueSet-mii-vs-bildgebung-imaging-procedure-code-sct.md) | Import the ValueSet for Imaging Procedures |
 | [ MII VS Bildgebung ImagingStudy-Series View Position  ](ValueSet-mii-vs-bildgebung-imagingStudy-series-view-position.md) | Import the ValueSets for view position in MG and DX/CR series |
 | [ MII VS Bildgebung Instance Image Type CT  ](ValueSet-mii-vs-bildgebung-instance-image-type-ct.md) | Import the ValueSet for Instance Image Type CT |
@@ -89,7 +90,7 @@ Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Imp
 | [ MII VS Bildgebung Instance Image Type Patient Examination  ](ValueSet-mii-vs-bildgebung-instance-image-type-patient-examination.md) | Import the ValueSet for Instance Image Type Examination |
 | [ MII VS Bildgebung Instance Image Type Pixel Data  ](ValueSet-mii-vs-bildgebung-instance-image-type-pixel-data.md) | Import the ValueSet for Instance Image Type Pixel Data |
 | [ MII VS Bildgebung Instance Image Type US  ](ValueSet-mii-vs-bildgebung-instance-image-type-us.md) | Import the ValueSet for Instance Image Type US |
-| [ MII VS Bildgebung Instance Image Type US Implemantation  ](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md) | Import the ValueSet for Instance Image Type US Implemantation |
+| [ MII VS Bildgebung Instance Image Type US Implementation  ](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md) | Import the ValueSet for Instance Image Type US Implementation |
 | [ MII VS Bildgebung Observation Body Site SCT  ](ValueSet-mii-vs-bildgebung-observation-body-site-sct.md) | Import the ValueSet for Observation |
 | [ MII VS Bildgebung ServiceRequest Code SCT  ](ValueSet-mii-vs-bildgebung-service-request-code-sct.md) | Import the ValueSet for ServiceRequest |
 

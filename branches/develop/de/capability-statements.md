@@ -11,5 +11,5 @@ Nachfolgend wird aufgelistet, welche Inhalte verpflichtend im CapabilityStatemen
 
 Canonical: `https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata`
 
-Artefakt-Seite: [CapabilityStatement des Moduls Bildgebung](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+Artefakt-Seite: [CapabilityStatement des Moduls Bildgebung](CapabilityStatement-metadata.md)
 

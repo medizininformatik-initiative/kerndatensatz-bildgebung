@@ -53,7 +53,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 * contrastBolus: true
 * contrastBolusDetails: [MedicationAdministration: status = completed; medication[x] = ->Medication Iopromide; effective[x] = 2024-07-19 12:21:45+0200 --> 2024-07-19 12:22:45+0200](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
 
-**uid**: series-example-uid**number**: 1**modality**: [DICOM: CT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CT) (Computed Tomography)**description**: AC LD CT Whole Body 4.0 HD Field of View**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure)) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**laterality**: [SNOMED CT: 7771000](http://snomed.info/id/7771000) (Left) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**started**: 2024-07-19 12:03:30+0200
+**uid**: series-example-uid**number**: 1**modality**: [DICOM: CT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CT) (Computed Tomography)**description**: AC LD CT Whole Body 4.0 HD Field of View**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure)) (version = http://snomed.info/sct/11000274103/version/20261115 )**laterality**: [SNOMED CT: 7771000](http://snomed.info/id/7771000) (Left) (version = http://snomed.info/sct/11000274103/version/20261115 )**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -199,13 +199,13 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
     "numberOfInstances" : 195,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "51185008",
       "display" : "Thoracic structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "7771000",
       "display" : "Left"
     },

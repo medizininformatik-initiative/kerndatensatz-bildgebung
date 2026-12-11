@@ -11,7 +11,7 @@ Where possible, the Core Dataset specifications build on international standards
 
 All elements of the Core Dataset, adapted to the details and requirements of the use cases of the Medical Informatics Initiative, are described as FHIR StructureDefinitions. The rationale for adapting the FHIR profiles is explained textually beneath the respective profiles.
 
-**Mandatory / must-support elements:** For mandatory or must-support-flagged elements, please refer to the corresponding [IPS rules](http://hl7.org/fhir/uv/ips/STU1/design.html#must-support), which also apply to this implementation guide.
+**Mandatory / must-support elements:** For mandatory or must-support-flagged elements, please refer to the corresponding [IPS rules](https://hl7.org/fhir/uv/ips/STU1/design.html#must-support), which also apply to this implementation guide.
 
 The MII-wide naming conventions for FHIR resources (module names, resource type prefixes, rules for `title`, `name`, `id` and `url`) are maintained centrally in the [Core Dataset wiki](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki) and are not repeated here.
 

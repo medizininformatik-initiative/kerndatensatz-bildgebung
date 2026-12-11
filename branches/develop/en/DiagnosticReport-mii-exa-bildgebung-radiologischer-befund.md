@@ -52,7 +52,7 @@ There are suspicious microcalcifications in the upper outer quadrant in the left
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "4201000179104",
       "display" : "Imaging report (record artifact)"
     }]
@@ -60,7 +60,7 @@ There are suspicious microcalcifications in the upper outer quadrant in the left
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "4231000179109",
       "display" : "Mammography report"
     }]
@@ -83,7 +83,7 @@ There are suspicious microcalcifications in the upper outer quadrant in the left
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "44771000",
       "display" : "Microcalcifications of the breast (disorder)"
     }]

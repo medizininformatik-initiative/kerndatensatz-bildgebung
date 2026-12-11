@@ -23,7 +23,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 * [MII VS Bildgebung Instance Image Type Patient Examination](ValueSet-mii-vs-bildgebung-instance-image-type-patient-examination.md)
 * [MII VS Bildgebung Instance Image Type Pixel Data](ValueSet-mii-vs-bildgebung-instance-image-type-pixel-data.md)
 * [MII VS Bildgebung Instance Image Type US](ValueSet-mii-vs-bildgebung-instance-image-type-us.md)
-* [MII VS Bildgebung Instance Image Type US Implemantation](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md)
+* [MII VS Bildgebung Instance Image Type US Implementation](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md)
 
 -------
 

@@ -32,7 +32,7 @@ Beispiel einer Observation-Ressource zur strukturierten Darstellung einer radiol
 
 * Derived from this Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md)
 * Examples for this Profile: [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.json)
 
@@ -75,9 +75,9 @@ This structure refers to these other structures:
 
 This structure refers to these extensions:
 
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-serie-uid.md)
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-series-uid.md)
 * [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
+* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-bodySite.html)
 
 **Slices**
 
@@ -122,9 +122,9 @@ This structure refers to these other structures:
 
 This structure refers to these extensions:
 
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-serie-uid.md)
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-series-uid.md)
 * [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
+* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-bodySite.html)
 
 **Slices**
 

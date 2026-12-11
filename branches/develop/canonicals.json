@@ -1,5 +1,5 @@
 [{
-  "id" : "mii-cps-bildgebung-capabilitystatement",
+  "id" : "metadata",
   "type" : "CapabilityStatement",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata",
   "version" : "2027.0.0",
@@ -46,13 +46,6 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung",
   "version" : "2027.0.0",
   "name" : "MII_IG_Bildgebung"
-},
-{
-  "id" : "mii-lm-bildgebung",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung",
-  "version" : "2027.0.0",
-  "name" : "MII_LM_Bildgebung"
 },
 {
   "id" : "mii-ex-bildgebung-bildgebungsgrund",
@@ -139,7 +132,7 @@
   "name" : "MII_EX_Bildgebung_Schichtdicke"
 },
 {
-  "id" : "mii-ex-bildgebung-serie-uid",
+  "id" : "mii-ex-bildgebung-series-uid",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid",
   "version" : "2027.0.0",
@@ -151,6 +144,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid",
   "version" : "2027.0.0",
   "name" : "MII_EX_Bildgebung_SOP_Instanz_UID"
+},
+{
+  "id" : "mii-lm-bildgebung",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-lm-bildgebung",
+  "version" : "2027.0.0",
+  "name" : "MII_LM_Bildgebung"
 },
 {
   "id" : "mii-pr-bildgebung-anforderung-bildgebung",
@@ -235,6 +235,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht",
   "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Semistrukt_Befundbericht"
+},
+{
+  "id" : "mii-vs-bildgebung-ImagingObservable-sct",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-ImagingObservable-sct",
+  "version" : "2027.0.0",
+  "name" : "MII_VS_Bildgebung_ImagingObservable_SCT"
 },
 {
   "id" : "mii-vs-bildgebung-diagnostic-report-code-lnc",
@@ -330,9 +337,9 @@
 {
   "id" : "mii-vs-bildgebung-instance-image-type-us-implementation",
   "type" : "ValueSet",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implemantation",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation",
   "version" : "2027.0.0",
-  "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation"
+  "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implementation"
 },
 {
   "id" : "mii-vs-bildgebung-mr-scanning-sequence",

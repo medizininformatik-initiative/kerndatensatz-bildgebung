@@ -11,5 +11,5 @@ The following lists the content that MUST be declared in the CapabilityStatement
 
 Canonical: `https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata`
 
-Artifact page: [CapabilityStatement of the Bildgebung module](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+Artifact page: [CapabilityStatement of the Bildgebung module](CapabilityStatement-metadata.md)
 

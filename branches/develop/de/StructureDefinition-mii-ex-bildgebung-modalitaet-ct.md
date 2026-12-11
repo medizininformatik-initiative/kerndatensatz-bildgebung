@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-ct | *Version*:2027.0.0 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_CT |
+| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_EX_Bildgebung_Modalitaet_CT |
 
 Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf CT Daten zu erweitern.
 
@@ -256,7 +256,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10",
+  "date" : "2026-12-19",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

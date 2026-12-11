@@ -51,7 +51,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 > **MII EX Bildgebung Kontrastmittel**
 * contrastBolus: false
 
-**uid**: series-example-uid**number**: 1**modality**: [DICOM: CR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CR) (Computed Radiography)**description**: X Thorax a.p. liegend**numberOfInstances**: 1**bodySite**: [SNOMED CT: 43799004](http://snomed.info/id/43799004) (Thoracic cavity structure (body structure)) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**laterality**: [SNOMED CT: 66459002](http://snomed.info/id/66459002) (Unilateral) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**started**: 2024-07-19 12:03:30+0200
+**uid**: series-example-uid**number**: 1**modality**: [DICOM: CR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CR) (Computed Radiography)**description**: X Thorax a.p. liegend**numberOfInstances**: 1**bodySite**: [SNOMED CT: 43799004](http://snomed.info/id/43799004) (Thoracic cavity structure (body structure)) (version = http://snomed.info/sct/11000274103/version/20261115 )**laterality**: [SNOMED CT: 66459002](http://snomed.info/id/66459002) (Unilateral) (version = http://snomed.info/sct/11000274103/version/20261115 )**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -165,7 +165,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
         "valueCodeableConcept" : {
           "coding" : [{
             "system" : "http://snomed.info/sct",
-            "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "399038007",
             "display" : "Right posterior oblique projection (qualifier value)"
           }]
@@ -191,13 +191,13 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
     "numberOfInstances" : 1,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "43799004",
       "display" : "Thoracic cavity structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "66459002",
       "display" : "Unilateral"
     },

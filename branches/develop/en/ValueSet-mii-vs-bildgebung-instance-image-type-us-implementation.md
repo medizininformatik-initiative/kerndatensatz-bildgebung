@@ -1,18 +1,18 @@
-# MII VS Bildgebung Instance Image Type US Implemantation - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
+# MII VS Bildgebung Instance Image Type US Implementation - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **MII VS Bildgebung Instance Image Type US Implemantation**
+* **MII VS Bildgebung Instance Image Type US Implementation**
 
-## ValueSet: MII VS Bildgebung Instance Image Type US Implemantation 
+## ValueSet: MII VS Bildgebung Instance Image Type US Implementation 
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implemantation | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation | *Version*:2027.0.0 |
+| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Instance_Image_Type_US_Implementation |
 
  
-Import the ValueSet for Instance Image Type US Implemantation 
+Import the ValueSet for Instance Image Type US Implementation 
 
  **References** 
 
@@ -170,10 +170,10 @@ Import the ValueSet for Instance Image Type US Implemantation
       }]
     }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implemantation",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation",
   "version" : "2027.0.0",
-  "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation",
-  "title" : "MII VS Bildgebung Instance Image Type US Implemantation",
+  "name" : "MII_VS_Bildgebung_Instance_Image_Type_US_Implementation",
+  "title" : "MII VS Bildgebung Instance Image Type US Implementation",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-19",
@@ -198,7 +198,7 @@ Import the ValueSet for Instance Image Type US Implemantation
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Import the ValueSet for Instance Image Type US Implemantation",
+  "description" : "Import the ValueSet for Instance Image Type US Implementation",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -31,7 +31,7 @@ Example of a Composition resource representing the report in several sections. T
 **Usages:**
 
 * Examples for this Profile: [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.json)
 
