@@ -18,6 +18,6 @@ Canonical:
 `https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata`
 
 Artifact page:
-[CapabilityStatement of the Bildgebung module](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.html)
+[CapabilityStatement of the Bildgebung module](CapabilityStatement-metadata.html)
 
-{% include CapabilityStatement-mii-cps-bildgebung-capabilitystatement-html.xhtml %}
+{% include CapabilityStatement-metadata-html.xhtml %}
