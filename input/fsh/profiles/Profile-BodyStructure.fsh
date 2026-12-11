@@ -10,13 +10,14 @@ Description: "Dieses Profil beschreibt die dargestellte Körperstrukturen nach M
 * insert Translation(^name, en-US, MII_PR_Imaging_BodyStructure)
 * insert Translation(^title, de-DE, Körperstrukutur)
 * insert Translation(^title, en-US, body structure)
-* insert Translation(^description, de-EN, Beschreibt die befundete Körperstruktur mit Morphologie und Lokalisation)
+* insert Translation(^description, de-DE, Beschreibt die befundete Körperstruktur mit Morphologie und Lokalisation)
 * insert Translation(^description, en-US, The profile describes the examined body structure in morphology and location.)
 //Meta
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIKnowledgeCapabilitiesStructureDefinition

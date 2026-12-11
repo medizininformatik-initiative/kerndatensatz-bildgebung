@@ -82,21 +82,21 @@ RuleSet: CRMIArtifactContributors
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-editor"
 * ^extension[http://hl7.org/fhir/StructureDefinition/artifact-editor].valueContactDetail.name = "Taskforce Core Data Set"
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.name = "Interoperability Working Group"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[+].system = #url
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][+].valueContactDetail.name = "Interoperability Working Group"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[+].system = #url
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.name = "National Steering Committee"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[+].system = #url
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][+].valueContactDetail.name = "National Steering Committee"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[+].system = #url
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.name = "Interoperability Working Group"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[+].system = #url
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][+].valueContactDetail.name = "Interoperability Working Group"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[+].system = #url
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.name = "National Steering Committee"
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[+].system = #url
-* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][+].valueContactDetail.name = "National Steering Committee"
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[+].system = #url
+* ^extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
 
 RuleSet: CRMIArtifactContributorsInstance
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-author"
@@ -105,21 +105,21 @@ RuleSet: CRMIArtifactContributorsInstance
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-editor"
 * extension[http://hl7.org/fhir/StructureDefinition/artifact-editor].valueContactDetail.name = "Taskforce Core Data Set"
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.name = "Interoperability Working Group"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[+].system = #url
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][+].valueContactDetail.name = "Interoperability Working Group"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[+].system = #url
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.name = "National Steering Committee"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[+].system = #url
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][+].valueContactDetail.name = "National Steering Committee"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[+].system = #url
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-reviewer][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.name = "Interoperability Working Group"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[+].system = #url
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][+].valueContactDetail.name = "Interoperability Working Group"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[+].system = #url
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.name = "National Steering Committee"
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[+].system = #url
-* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][+].valueContactDetail.name = "National Steering Committee"
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[+].system = #url
+* extension[http://hl7.org/fhir/StructureDefinition/artifact-endorser][=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
 
 // ── StructureDefinition ──────────────────────────────────────────────────────
 
@@ -131,9 +131,9 @@ RuleSet: CRMIPublishableStructureDefinition
 
 RuleSet: CRMIKnowledgeCapabilitiesStructureDefinition
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIArtifactUsageLogicalModel
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-usage"
@@ -157,9 +157,9 @@ RuleSet: CRMIPublishableCapabilityStatement
 
 RuleSet: CRMIKnowledgeCapabilitiesCapabilityStatement
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIArtifactUsageCapabilityStatement
 //* extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-usage"
@@ -175,13 +175,13 @@ RuleSet: CRMIPublishableCodeSystem
 
 RuleSet: CRMIKnowledgeCapabilitiesCodeSystem
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 RuleSet: CRMIKnowledgeCapabilitiesCodeSystemPublishable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 
 // ── ValueSet ─────────────────────────────────────────────────────────────────
 
@@ -196,8 +196,8 @@ RuleSet: CRMIComputableValueSet
 
 RuleSet: CRMIKnowledgeCapabilitiesValueSet
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #shareable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #shareable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #publishable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #publishable
 //* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
-* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability].valueCode = #computable
+* ^extension[http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability][+].valueCode = #computable

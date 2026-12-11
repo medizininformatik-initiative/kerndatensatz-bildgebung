@@ -30,7 +30,7 @@ Leave out the categories with nothing to report. Where a change is driven by an
 issue or a pull request, link it.
 
 <div class="ig-highlight ig-highlight-red">
-<h5>Breaking changes MUST be reported and explained</h5>
+<h4>Breaking changes MUST be reported and explained</h4>
 <p>A version section that contains a breaking change is not complete until it
 answers, explicitly and in this changelog:</p>
 <ul>

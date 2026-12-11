@@ -15,7 +15,7 @@ Description: "Synthetische Beispiel-Ressource für eine Beobachtung"
 * valueString = "microcalcifications in the upper outer quadrant in the left breast"
 * bodySite = $sct#76752008 "Breast structure (body structure)"
 * bodySite.extension[$bodyStructure].valueReference = Reference(BodyStructure/mii-exa-bildgebung-koerperstruktur)
-* hasMember = Reference(Observation/ObsExample)
+* hasMember = Reference(Observation/mii-exa-bildgebung-radiologische-messung)
 * derivedFrom = Reference(ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct)
 * component.code = $loinc#10157-6 "History of family member diseases note"
 * component.valueBoolean = true

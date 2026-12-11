@@ -13,6 +13,7 @@ Description: "MII LogicalModel Modul Bildgebung"
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date
 * insert LicenseCodeableCCBY40
+* ^experimental = false
 * insert CRMIShareableStructureDefinition
 * insert CRMIPublishableStructureDefinition
 * insert CRMIKnowledgeCapabilitiesStructureDefinition

@@ -23,4 +23,4 @@ The mapping of the dataset elements to this profile is documented in the [Logica
 
 Example of a DiagnosticReport resource:
 
-[DiagnosticReport-mii-exa-bildgebung-radiologischer-Befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-Befund.html)
+[DiagnosticReport-mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.html)

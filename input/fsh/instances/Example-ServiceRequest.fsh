@@ -13,5 +13,5 @@ Description: "Synthetische Beispiel-Ressource für einen ServiceRequest"
 * authoredOn = "2024-07-19T12:03:30+02:00"
 * requester = Reference(Practitioner/mii-exa-bildgebung-radiologischer-practitioner)
 * reasonCode = $sct#53430007 "Pain of breast (finding)"
-* reasonReference = Reference(Condition/CondExample)
-* supportingInfo = Reference(DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+* reasonReference = Reference(Condition/mii-exa-bildgebung-radiologische-diagnose)
+* supportingInfo = Reference(DiagnosticReport/mii-exa-bildgebung-radiologischer-befund)
