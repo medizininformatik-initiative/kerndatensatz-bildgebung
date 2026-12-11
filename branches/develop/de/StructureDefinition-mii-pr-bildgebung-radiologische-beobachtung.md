@@ -30,9 +30,9 @@ Beispiel einer Observation-Ressource zur strukturierten Darstellung einer radiol
 
 **Usages:**
 
-* Derived from this Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md)
-* Examples for this Profile: [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Derived from this Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md)
+* Examples for this Profil: [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.json)
 
@@ -60,33 +60,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 3 elements(12 nested mandatory elements)
- Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologische Befundungsprozedur (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur)](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-series-uid.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-bodySite.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category.coding
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -106,33 +79,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 3 elements(12 nested mandatory elements)
- Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologische Befundungsprozedur (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur)](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid](StructureDefinition-mii-ex-bildgebung-series-uid.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-bodySite.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category.coding
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
 
  
 

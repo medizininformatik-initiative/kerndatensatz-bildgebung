@@ -6,6 +6,8 @@
 
 ## Anleitung für Implementierende
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Technische Hinweise für DIZ-Implementierende zum Modul **Bildgebung**: der Kontext im Gesamtprojekt, die Bezüge zu anderen KDS-Modulen sowie die zugrunde liegenden Standards und Referenzen.
 
 ### Kontext im Gesamtprojekt / Bezüge zu anderen Modulen

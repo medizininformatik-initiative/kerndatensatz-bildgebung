@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
+Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf Kreuzbandruptur
 
@@ -36,7 +36,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 
 **procedureReference**: [Procedure Screening mammography of bilateral breasts (procedure)](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
 
-**reasonReference**: [Condition ](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
+**reasonReference**: [Condition Liver lesion](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
 **description**: Knie DOT
 
@@ -67,7 +67,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Extension** | **Uid** | **SopClass** | **Number** |
-| * |  | instance-example-uid | unknown: urn:oid:1.2.840.10008.5.1.4.1.1.4 (urn:oid:1.2.840.10008.5.1.4.1.1.4) | 28 |
+| * |  | instance-example-uid | IETF RFC 3986: urn:oid:1.2.840.10008.5.1.4.1.1.4 (urn:oid:1.2.840.10008.5.1.4.1.1.4) | 28 |
 
 
 

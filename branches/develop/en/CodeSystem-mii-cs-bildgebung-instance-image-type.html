@@ -269,6 +269,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -281,6 +282,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -417,157 +419,232 @@
 
 
   <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="mii-cs-bildgebung-instance-image-type"> </a><a name="hcmii-cs-bildgebung-instance-image-type"> </a>
-<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type</code> defines the following codes:</p>
-<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
-<tr><td style="white-space:nowrap">PDC<a name="mii-cs-bildgebung-instance-image-type-PDC"> </a></td>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"></p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-shareablecodesystem.html">Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecodesystem.html">CRMI Shareable CodeSystem</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecodesystem.html">CRMI Publishable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type</code> defines the following codes:</p>
+<table class="codes" data-fhir="generated"><tr><td><b>Lvl</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr>
+<tr><td>1</td>
+<td style="white-space:nowrap">PDC<a name="mii-cs-bildgebung-instance-image-type-PDC"> </a></td>
 <td>Pixel Data Characteristics</td></tr>
-<tr><td style="white-space:nowrap">ORIGINAL<a name="mii-cs-bildgebung-instance-image-type-ORIGINAL"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;ORIGINAL<a name="mii-cs-bildgebung-instance-image-type-ORIGINAL"> </a></td>
 <td>identifies an original image</td></tr>
-<tr><td style="white-space:nowrap">DERIVED<a name="mii-cs-bildgebung-instance-image-type-DERIVED"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;DERIVED<a name="mii-cs-bildgebung-instance-image-type-DERIVED"> </a></td>
 <td>identifies an derived image</td></tr>
-<tr><td style="white-space:nowrap">PEC<a name="mii-cs-bildgebung-instance-image-type-PEC"> </a></td>
+<tr><td>1</td>
+<td style="white-space:nowrap">PEC<a name="mii-cs-bildgebung-instance-image-type-PEC"> </a></td>
 <td>Patient Examination Characteristics</td></tr>
-<tr><td style="white-space:nowrap">PRIMARY<a name="mii-cs-bildgebung-instance-image-type-PRIMARY"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;PRIMARY<a name="mii-cs-bildgebung-instance-image-type-PRIMARY"> </a></td>
 <td>identifies a primary image</td></tr>
-<tr><td style="white-space:nowrap">SECONDARY<a name="mii-cs-bildgebung-instance-image-type-SECONDARY"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;SECONDARY<a name="mii-cs-bildgebung-instance-image-type-SECONDARY"> </a></td>
 <td>identifies a secondary image</td></tr>
-<tr><td style="white-space:nowrap">MSC<a name="mii-cs-bildgebung-instance-image-type-MSC"> </a></td>
+<tr><td>1</td>
+<td style="white-space:nowrap">MSC<a name="mii-cs-bildgebung-instance-image-type-MSC"> </a></td>
 <td>Modality Specific Characteristics</td></tr>
-<tr><td style="white-space:nowrap">CT<a name="mii-cs-bildgebung-instance-image-type-CT"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;CT<a name="mii-cs-bildgebung-instance-image-type-CT"> </a></td>
 <td>CT Specific Characteristics</td></tr>
-<tr><td style="white-space:nowrap">AXIAL<a name="mii-cs-bildgebung-instance-image-type-AXIAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;AXIAL<a name="mii-cs-bildgebung-instance-image-type-AXIAL"> </a></td>
 <td>a CT Cross-sectional Image</td></tr>
-<tr><td style="white-space:nowrap">LOCALIZER<a name="mii-cs-bildgebung-instance-image-type-LOCALIZER"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;LOCALIZER<a name="mii-cs-bildgebung-instance-image-type-LOCALIZER"> </a></td>
 <td>a CT Localizer Image</td></tr>
-<tr><td style="white-space:nowrap">MR<a name="mii-cs-bildgebung-instance-image-type-MR"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;MR<a name="mii-cs-bildgebung-instance-image-type-MR"> </a></td>
 <td>MR Specific Characteristics</td></tr>
-<tr><td style="white-space:nowrap">DENSITYMAP<a name="mii-cs-bildgebung-instance-image-type-DENSITYMAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;DENSITYMAP<a name="mii-cs-bildgebung-instance-image-type-DENSITYMAP"> </a></td>
 <td>Density Map</td></tr>
-<tr><td style="white-space:nowrap">DIFFUSIONMAP<a name="mii-cs-bildgebung-instance-image-type-DIFFUSIONMAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;DIFFUSIONMAP<a name="mii-cs-bildgebung-instance-image-type-DIFFUSIONMAP"> </a></td>
 <td>Diffusion Map</td></tr>
-<tr><td style="white-space:nowrap">IMAGEADDITION<a name="mii-cs-bildgebung-instance-image-type-IMAGEADDITION"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;IMAGEADDITION<a name="mii-cs-bildgebung-instance-image-type-IMAGEADDITION"> </a></td>
 <td>Image Addition</td></tr>
-<tr><td style="white-space:nowrap">MODULUSSUBTRACT<a name="mii-cs-bildgebung-instance-image-type-MODULUSSUBTRACT"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;MODULUSSUBTRACT<a name="mii-cs-bildgebung-instance-image-type-MODULUSSUBTRACT"> </a></td>
 <td>Modulus Substract</td></tr>
-<tr><td style="white-space:nowrap">MPR<a name="mii-cs-bildgebung-instance-image-type-MPR"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;MPR<a name="mii-cs-bildgebung-instance-image-type-MPR"> </a></td>
 <td>MPR</td></tr>
-<tr><td style="white-space:nowrap">OTHER<a name="mii-cs-bildgebung-instance-image-type-OTHER"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;OTHER<a name="mii-cs-bildgebung-instance-image-type-OTHER"> </a></td>
 <td>Other</td></tr>
-<tr><td style="white-space:nowrap">PHASEMAP<a name="mii-cs-bildgebung-instance-image-type-PHASEMAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;PHASEMAP<a name="mii-cs-bildgebung-instance-image-type-PHASEMAP"> </a></td>
 <td>Phase Map</td></tr>
-<tr><td style="white-space:nowrap">PHASESUBTRACT<a name="mii-cs-bildgebung-instance-image-type-PHASESUBTRACT"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;PHASESUBTRACT<a name="mii-cs-bildgebung-instance-image-type-PHASESUBTRACT"> </a></td>
 <td>Phase Substract</td></tr>
-<tr><td style="white-space:nowrap">PROJECTIONIMAGE<a name="mii-cs-bildgebung-instance-image-type-PROJECTIONIMAGE"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;PROJECTIONIMAGE<a name="mii-cs-bildgebung-instance-image-type-PROJECTIONIMAGE"> </a></td>
 <td>Projection Image</td></tr>
-<tr><td style="white-space:nowrap">T1MAP<a name="mii-cs-bildgebung-instance-image-type-T1MAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;T1MAP<a name="mii-cs-bildgebung-instance-image-type-T1MAP"> </a></td>
 <td>T1 Map</td></tr>
-<tr><td style="white-space:nowrap">T2MAP<a name="mii-cs-bildgebung-instance-image-type-T2MAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;T2MAP<a name="mii-cs-bildgebung-instance-image-type-T2MAP"> </a></td>
 <td>T2 Map</td></tr>
-<tr><td style="white-space:nowrap">VELOCITYMAP<a name="mii-cs-bildgebung-instance-image-type-VELOCITYMAP"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;VELOCITYMAP<a name="mii-cs-bildgebung-instance-image-type-VELOCITYMAP"> </a></td>
 <td>Velocity Map</td></tr>
-<tr><td style="white-space:nowrap">NM<a name="mii-cs-bildgebung-instance-image-type-NM"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;NM<a name="mii-cs-bildgebung-instance-image-type-NM"> </a></td>
 <td>NM Specific Characteristics</td></tr>
-<tr><td style="white-space:nowrap">STATIC<a name="mii-cs-bildgebung-instance-image-type-STATIC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;STATIC<a name="mii-cs-bildgebung-instance-image-type-STATIC"> </a></td>
 <td>Static</td></tr>
-<tr><td style="white-space:nowrap">DYNAMIC<a name="mii-cs-bildgebung-instance-image-type-DYNAMIC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;DYNAMIC<a name="mii-cs-bildgebung-instance-image-type-DYNAMIC"> </a></td>
 <td>Dynamic</td></tr>
-<tr><td style="white-space:nowrap">GATED<a name="mii-cs-bildgebung-instance-image-type-GATED"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;GATED<a name="mii-cs-bildgebung-instance-image-type-GATED"> </a></td>
 <td>Gated</td></tr>
-<tr><td style="white-space:nowrap">WHOLEBODY<a name="mii-cs-bildgebung-instance-image-type-WHOLEBODY"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;WHOLEBODY<a name="mii-cs-bildgebung-instance-image-type-WHOLEBODY"> </a></td>
 <td>Whole Body</td></tr>
-<tr><td style="white-space:nowrap">TOMO<a name="mii-cs-bildgebung-instance-image-type-TOMO"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;TOMO<a name="mii-cs-bildgebung-instance-image-type-TOMO"> </a></td>
 <td>Tomo</td></tr>
-<tr><td style="white-space:nowrap">GATEDTOMO<a name="mii-cs-bildgebung-instance-image-type-GATEDTOMO"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;GATEDTOMO<a name="mii-cs-bildgebung-instance-image-type-GATEDTOMO"> </a></td>
 <td>Gated Tomo</td></tr>
-<tr><td style="white-space:nowrap">RECONTOMO<a name="mii-cs-bildgebung-instance-image-type-RECONTOMO"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;RECONTOMO<a name="mii-cs-bildgebung-instance-image-type-RECONTOMO"> </a></td>
 <td>Recon Tomo</td></tr>
-<tr><td style="white-space:nowrap">RECONGATEDTOMO<a name="mii-cs-bildgebung-instance-image-type-RECONGATEDTOMO"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;RECONGATEDTOMO<a name="mii-cs-bildgebung-instance-image-type-RECONGATEDTOMO"> </a></td>
 <td>Recon Gated Tomo</td></tr>
-<tr><td style="white-space:nowrap">US<a name="mii-cs-bildgebung-instance-image-type-US"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;US<a name="mii-cs-bildgebung-instance-image-type-US"> </a></td>
 <td>US Specific Characteristics</td></tr>
-<tr><td style="white-space:nowrap">ABDOMINAL<a name="mii-cs-bildgebung-instance-image-type-ABDOMINAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;ABDOMINAL<a name="mii-cs-bildgebung-instance-image-type-ABDOMINAL"> </a></td>
 <td>ABDOMINAL</td></tr>
-<tr><td style="white-space:nowrap">BREAST<a name="mii-cs-bildgebung-instance-image-type-BREAST"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;BREAST<a name="mii-cs-bildgebung-instance-image-type-BREAST"> </a></td>
 <td>BREAST</td></tr>
-<tr><td style="white-space:nowrap">CHEST<a name="mii-cs-bildgebung-instance-image-type-CHEST"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;CHEST<a name="mii-cs-bildgebung-instance-image-type-CHEST"> </a></td>
 <td>CHEST</td></tr>
-<tr><td style="white-space:nowrap">ENDOCAVITARY<a name="mii-cs-bildgebung-instance-image-type-ENDOCAVITARY"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;ENDOCAVITARY<a name="mii-cs-bildgebung-instance-image-type-ENDOCAVITARY"> </a></td>
 <td>ENDOCAVITARY</td></tr>
-<tr><td style="white-space:nowrap">ENDORECTAL<a name="mii-cs-bildgebung-instance-image-type-ENDORECTAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;ENDORECTAL<a name="mii-cs-bildgebung-instance-image-type-ENDORECTAL"> </a></td>
 <td>ENDORECTAL</td></tr>
-<tr><td style="white-space:nowrap">ENDOVAGINAL<a name="mii-cs-bildgebung-instance-image-type-ENDOVAGINAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;ENDOVAGINAL<a name="mii-cs-bildgebung-instance-image-type-ENDOVAGINAL"> </a></td>
 <td>ENDOVAGINAL</td></tr>
-<tr><td style="white-space:nowrap">EPICARDIAL<a name="mii-cs-bildgebung-instance-image-type-EPICARDIAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;EPICARDIAL<a name="mii-cs-bildgebung-instance-image-type-EPICARDIAL"> </a></td>
 <td>EPICARDIAL</td></tr>
-<tr><td style="white-space:nowrap">FETAL_HEART<a name="mii-cs-bildgebung-instance-image-type-FETAL_HEART"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;FETAL_HEART<a name="mii-cs-bildgebung-instance-image-type-FETAL_HEART"> </a></td>
 <td>FETAL HEART</td></tr>
-<tr><td style="white-space:nowrap">GYNECOLOGY<a name="mii-cs-bildgebung-instance-image-type-GYNECOLOGY"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;GYNECOLOGY<a name="mii-cs-bildgebung-instance-image-type-GYNECOLOGY"> </a></td>
 <td>GYNECOLOGY</td></tr>
-<tr><td style="white-space:nowrap">INTRACARDIAC<a name="mii-cs-bildgebung-instance-image-type-INTRACARDIAC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;INTRACARDIAC<a name="mii-cs-bildgebung-instance-image-type-INTRACARDIAC"> </a></td>
 <td>INTRACARDIAC</td></tr>
-<tr><td style="white-space:nowrap">INTRAOPERATIVE<a name="mii-cs-bildgebung-instance-image-type-INTRAOPERATIVE"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;INTRAOPERATIVE<a name="mii-cs-bildgebung-instance-image-type-INTRAOPERATIVE"> </a></td>
 <td>INTRAOPERATIVE</td></tr>
-<tr><td style="white-space:nowrap">INTRAVASCULAR<a name="mii-cs-bildgebung-instance-image-type-INTRAVASCULAR"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;INTRAVASCULAR<a name="mii-cs-bildgebung-instance-image-type-INTRAVASCULAR"> </a></td>
 <td>INTRAVASCULAR</td></tr>
-<tr><td style="white-space:nowrap">MUSCULOSKELETAL<a name="mii-cs-bildgebung-instance-image-type-MUSCULOSKELETAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;MUSCULOSKELETAL<a name="mii-cs-bildgebung-instance-image-type-MUSCULOSKELETAL"> </a></td>
 <td>MUSCULOSKELETAL</td></tr>
-<tr><td style="white-space:nowrap">NEONATAL_HEAD<a name="mii-cs-bildgebung-instance-image-type-NEONATAL_HEAD"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;NEONATAL_HEAD<a name="mii-cs-bildgebung-instance-image-type-NEONATAL_HEAD"> </a></td>
 <td>NEONATAL HEAD</td></tr>
-<tr><td style="white-space:nowrap">OBSTETRICAL<a name="mii-cs-bildgebung-instance-image-type-OBSTETRICAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;OBSTETRICAL<a name="mii-cs-bildgebung-instance-image-type-OBSTETRICAL"> </a></td>
 <td>OBSTETRICAL</td></tr>
-<tr><td style="white-space:nowrap">OPHTHALMIC<a name="mii-cs-bildgebung-instance-image-type-OPHTHALMIC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;OPHTHALMIC<a name="mii-cs-bildgebung-instance-image-type-OPHTHALMIC"> </a></td>
 <td>OPHTHALMIC</td></tr>
-<tr><td style="white-space:nowrap">PEDIATRIC<a name="mii-cs-bildgebung-instance-image-type-PEDIATRIC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;PEDIATRIC<a name="mii-cs-bildgebung-instance-image-type-PEDIATRIC"> </a></td>
 <td>PEDIATRIC</td></tr>
-<tr><td style="white-space:nowrap">PELVIC<a name="mii-cs-bildgebung-instance-image-type-PELVIC"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;PELVIC<a name="mii-cs-bildgebung-instance-image-type-PELVIC"> </a></td>
 <td>PELVIC</td></tr>
-<tr><td style="white-space:nowrap">RETROPERITONEAL<a name="mii-cs-bildgebung-instance-image-type-RETROPERITONEAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;RETROPERITONEAL<a name="mii-cs-bildgebung-instance-image-type-RETROPERITONEAL"> </a></td>
 <td>RETROPERITONEAL</td></tr>
-<tr><td style="white-space:nowrap">SCROTAL<a name="mii-cs-bildgebung-instance-image-type-SCROTAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;SCROTAL<a name="mii-cs-bildgebung-instance-image-type-SCROTAL"> </a></td>
 <td>SCROTAL</td></tr>
-<tr><td style="white-space:nowrap">SMALL_PARTS<a name="mii-cs-bildgebung-instance-image-type-SMALL_PARTS"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;SMALL_PARTS<a name="mii-cs-bildgebung-instance-image-type-SMALL_PARTS"> </a></td>
 <td>SMALL PARTS</td></tr>
-<tr><td style="white-space:nowrap">TEE<a name="mii-cs-bildgebung-instance-image-type-TEE"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;TEE<a name="mii-cs-bildgebung-instance-image-type-TEE"> </a></td>
 <td>TEE</td></tr>
-<tr><td style="white-space:nowrap">THYROID<a name="mii-cs-bildgebung-instance-image-type-THYROID"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;THYROID<a name="mii-cs-bildgebung-instance-image-type-THYROID"> </a></td>
 <td>THYROID</td></tr>
-<tr><td style="white-space:nowrap">TRANSCRANIAL<a name="mii-cs-bildgebung-instance-image-type-TRANSCRANIAL"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;TRANSCRANIAL<a name="mii-cs-bildgebung-instance-image-type-TRANSCRANIAL"> </a></td>
 <td>TRANSCRANIAL</td></tr>
-<tr><td style="white-space:nowrap">TTE<a name="mii-cs-bildgebung-instance-image-type-TTE"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;TTE<a name="mii-cs-bildgebung-instance-image-type-TTE"> </a></td>
 <td>TTE</td></tr>
-<tr><td style="white-space:nowrap">US_BIOPSY<a name="mii-cs-bildgebung-instance-image-type-US_BIOPSY"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;US_BIOPSY<a name="mii-cs-bildgebung-instance-image-type-US_BIOPSY"> </a></td>
 <td>US BIOPSY</td></tr>
-<tr><td style="white-space:nowrap">VASCULAR<a name="mii-cs-bildgebung-instance-image-type-VASCULAR"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;VASCULAR<a name="mii-cs-bildgebung-instance-image-type-VASCULAR"> </a></td>
 <td>VASCULAR</td></tr>
-<tr><td style="white-space:nowrap">ISI<a name="mii-cs-bildgebung-instance-image-type-ISI"> </a></td>
+<tr><td>1</td>
+<td style="white-space:nowrap">ISI<a name="mii-cs-bildgebung-instance-image-type-ISI"> </a></td>
 <td>Implemetation Specific Identifiers</td></tr>
-<tr><td style="white-space:nowrap">NMI<a name="mii-cs-bildgebung-instance-image-type-NMI"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;NMI<a name="mii-cs-bildgebung-instance-image-type-NMI"> </a></td>
 <td>NM Implematation</td></tr>
-<tr><td style="white-space:nowrap">EMISSION<a name="mii-cs-bildgebung-instance-image-type-EMISSION"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;EMISSION<a name="mii-cs-bildgebung-instance-image-type-EMISSION"> </a></td>
 <td>Emission</td></tr>
-<tr><td style="white-space:nowrap">TRANSMISSION<a name="mii-cs-bildgebung-instance-image-type-TRANSMISSION"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;TRANSMISSION<a name="mii-cs-bildgebung-instance-image-type-TRANSMISSION"> </a></td>
 <td>Transmission</td></tr>
-<tr><td style="white-space:nowrap">USI<a name="mii-cs-bildgebung-instance-image-type-USI"> </a></td>
+<tr><td>2</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;USI<a name="mii-cs-bildgebung-instance-image-type-USI"> </a></td>
 <td>US Implemantation</td></tr>
-<tr><td style="white-space:nowrap">0001<a name="mii-cs-bildgebung-instance-image-type-0001"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0001<a name="mii-cs-bildgebung-instance-image-type-0001"> </a></td>
 <td>2D Imaging</td></tr>
-<tr><td style="white-space:nowrap">0002<a name="mii-cs-bildgebung-instance-image-type-0002"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0002<a name="mii-cs-bildgebung-instance-image-type-0002"> </a></td>
 <td>M-Mode</td></tr>
-<tr><td style="white-space:nowrap">0004<a name="mii-cs-bildgebung-instance-image-type-0004"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0004<a name="mii-cs-bildgebung-instance-image-type-0004"> </a></td>
 <td>CW Doppler</td></tr>
-<tr><td style="white-space:nowrap">0008<a name="mii-cs-bildgebung-instance-image-type-0008"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0008<a name="mii-cs-bildgebung-instance-image-type-0008"> </a></td>
 <td>PW Doppler</td></tr>
-<tr><td style="white-space:nowrap">0010<a name="mii-cs-bildgebung-instance-image-type-0010"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0010<a name="mii-cs-bildgebung-instance-image-type-0010"> </a></td>
 <td>Color Doppler</td></tr>
-<tr><td style="white-space:nowrap">0020<a name="mii-cs-bildgebung-instance-image-type-0020"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0020<a name="mii-cs-bildgebung-instance-image-type-0020"> </a></td>
 <td>Color M-Mode</td></tr>
-<tr><td style="white-space:nowrap">0040<a name="mii-cs-bildgebung-instance-image-type-0040"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0040<a name="mii-cs-bildgebung-instance-image-type-0040"> </a></td>
 <td>3D Rendering</td></tr>
-<tr><td style="white-space:nowrap">0100<a name="mii-cs-bildgebung-instance-image-type-0100"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0100<a name="mii-cs-bildgebung-instance-image-type-0100"> </a></td>
 <td>Color Power Mode</td></tr>
-<tr><td style="white-space:nowrap">0200<a name="mii-cs-bildgebung-instance-image-type-0200"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0200<a name="mii-cs-bildgebung-instance-image-type-0200"> </a></td>
 <td>Tissue Characterization</td></tr>
-<tr><td style="white-space:nowrap">0400<a name="mii-cs-bildgebung-instance-image-type-0400"> </a></td>
+<tr><td>3</td>
+<td style="white-space:nowrap">&nbsp;&nbsp;&nbsp;&nbsp;0400<a name="mii-cs-bildgebung-instance-image-type-0400"> </a></td>
 <td>Spatially-related frames</td></tr></table></div>
 
   <hr/>
@@ -605,7 +682,7 @@
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Dec 11, 2026 13:27+0000">2026-12-11</span>
+          Generated <span title="Fri, Dec 11, 2026 14:09+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -628,10 +705,23 @@
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

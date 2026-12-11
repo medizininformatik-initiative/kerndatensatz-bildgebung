@@ -30,8 +30,8 @@ Beispiel einer CarePlan-Ressource mit Angaben zur passenden radiologischen Behan
 
 **Usages:**
 
-* Examples for this Profile: [CarePlan/mii-exa-bildgebung-behandlungsempfehlung](CarePlan-mii-exa-bildgebung-behandlungsempfehlung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [CarePlan/mii-exa-bildgebung-behandlungsempfehlung](CarePlan-mii-exa-bildgebung-behandlungsempfehlung.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.json)
 
@@ -57,16 +57,6 @@ Diese Struktur ist abgeleitet von [CarePlan](http://hl7.org/fhir/R4/careplan.htm
 
 Diese Struktur ist abgeleitet von [CarePlan](http://hl7.org/fhir/R4/careplan.html) 
 
-** Summary **
-
-Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologischer Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund)](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -84,16 +74,6 @@ Diese Struktur ist abgeleitet von [CarePlan](http://hl7.org/fhir/R4/careplan.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [CarePlan](http://hl7.org/fhir/R4/careplan.html) 
-
-** Summary **
-
-Must-Support: 9 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologischer Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund)](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
 
  
 

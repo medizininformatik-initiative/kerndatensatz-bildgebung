@@ -14,7 +14,7 @@
 
 Profile: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
 
-## Mammography report (Imaging report (record artifact)) 
+### Mammography report (Imaging report (record artifact)) 
 
 | | |
 | :--- | :--- |

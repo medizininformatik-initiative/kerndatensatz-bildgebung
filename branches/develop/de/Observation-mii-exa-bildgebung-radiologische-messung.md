@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md)
+Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md)
 
 **MII EX Bildgebung Bildnummer**: example-series-uid
 

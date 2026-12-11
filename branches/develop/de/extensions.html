@@ -10,16 +10,16 @@
 
     <link rel="stylesheet" href="fhir.css"/>
 
-      <!-- Bootstrap core CSS -->
+    <!-- Bootstrap core CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap-fhir.css"/>
 
-      <!-- Project extras -->
+    <!-- Project extras -->
     <link rel="stylesheet" href="assets/css/pygments-manni.css"/>
     <link rel="stylesheet" href="assets/css/jquery-ui.css"/>
   	<link rel="stylesheet" href="assets/css/prism.css"/>
     <link rel="stylesheet" href="assets/css/project.css"/>
   	<link rel="stylesheet" href="assets/css/cqf.css"/>
-      <!-- Branding override for the fhir2.base.template CSS placeholder
+    <!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -46,13 +46,13 @@
     <script src="fhir-table-scripts.js" type="text/javascript"> </script>
     <script src="assets/js/direction-management.js" type="text/javascript"> </script>
 
-      <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-      <!-- [if lt IE 9]>
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- [if lt IE 9]>
     <script src="assets/js/html5shiv.js"></script>
     <script src="assets/js/respond.min.js"></script>
     <![endif] -->
 
-      <!-- Favicons -->
+    <!-- Favicons -->
     <link sizes="144x144" rel="fhir-logo" href="assets/ico/icon-fhir-144.png"/>
     <link sizes="114x114" rel="fhir-logo" href="assets/ico/icon-fhir-114.png"/>
     <link sizes="72x72" rel="fhir-logo" href="assets/ico/icon-fhir-72.png"/>
@@ -66,10 +66,10 @@
     <script src="assets/js/mermaid-init.js" type="text/javascript"></script>
     <style type="text/css">h2{--heading-prefix:"5"}
     h3,h4,h5,h6{--heading-prefix:"5"}</style>
-    <div id="segment-header" class="segment">    <!-- segment-header -->
-      <div class="container">    <!-- container -->
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
 
-          <!-- Branding override for the fhir2.base.template header placeholder
+        <!-- Branding override for the fhir2.base.template header placeholder
      (base ships includes/fragment-header.html as a single comment; it is included
      inside "#segment-header > .container", before the #ig-status block).
      Language handling: only the asset and its descriptive alt text switch on
@@ -99,7 +99,7 @@
   </a>
 
 </div>
-  <!-- Font-size control (A / A+ / A++): three reader-selectable levels; level A
+<!-- Font-size control (A / A+ / A++): three reader-selectable levels; level A
      is the untouched default. Logic in assets/js/font-size-control.js, the
      zoom mapping + button styling in template-base.css ("font-size control"
      block). All three buttons read "A" — the button's own font size shows the level; labels are language-neutral; only the aria texts switch
@@ -112,8 +112,8 @@
   <button type="button" aria-label="Schriftgröße: am größten" data-level="2" aria-pressed="false">A</button>
 </div>
 
-<script defer="null" src="assets/js/font-size-control.js"></script>
-  <!-- PayPal Bootstrap Accessibility Plugin v1.0.7 (vendored + pinned, §8):
+<script src="assets/js/font-size-control.js"></script>
+<!-- PayPal Bootstrap Accessibility Plugin v1.0.7 (vendored + pinned, §8):
      patches the Bootstrap-3 components the publisher renders - navbar
      dropdowns gain ARIA menu semantics + arrow-key navigation, tab panels
      (structure-tabs) the full ARIA tabs pattern, alerts live-region
@@ -123,8 +123,8 @@
      evaluated and rejected: 151 commits behind upstream, its 6 deltas are
      site-specific tab tweaks). REMOVAL: delete this tag, both vendored
      assets and the fragment-css link - guard test pins the hashes. -->
-<script defer="null" src="assets/js/bootstrap-accessibility.min.js"></script>
-  <!-- Back-to-top button: appears after one viewport of scrolling (logic in
+<script src="assets/js/bootstrap-accessibility.min.js"></script>
+<!-- Back-to-top button: appears after one viewport of scrolling (logic in
      assets/js/back-to-top.js, styling in template-base.css "back-to-top"
      block). Rendered here inside #segment-header, which is OUTSIDE the
      data-fontsize zoom regions, so the fixed button never scales. REMOVAL:
@@ -132,7 +132,7 @@
 
 <button type="button" class="ig-back-to-top" aria-label="Zurück zum Seitenanfang">↑</button>
 
-<script defer="null" src="assets/js/back-to-top.js"></script>
+<script src="assets/js/back-to-top.js"></script>
 
 
         <div id="ig-status">
@@ -148,16 +148,16 @@
             </span>
           </p>
         </div>
-      </div>   <!-- /container -->
-    </div>    <!-- /segment-header -->
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">    <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
       <div id="stripe"> </div>
-      <div class="container">    <!-- container -->
-          <!-- HEADER CONTENT -->
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
 
         <nav class="navbar navbar-inverse">
-            <!-- status-bar -->
+          <!-- status-bar -->
           <div class="container">
 
             <button data-target=".navbar-inverse-collapse" data-toggle="collapse" type="button" class="navbar-toggle">
@@ -167,7 +167,7 @@
             </button>
             <a href="http://hl7.org/fhir/R4/index.html" class="navbar-brand hidden">FHIR</a>
             <div class="nav-collapse collapse navbar-inverse-collapse">
-                <!-- German translation of input/includes/menu.xml.
+              <!-- German translation of input/includes/menu.xml.
      Keep the href targets IDENTICAL to the source menu; translate only labels.
      Structure notes (OPTIONAL entries, link-only entries, the interim
      meta-wiki links) are documented in the source menu's header and in
@@ -178,15 +178,15 @@
     <a data-toggle="dropdown" href="guidance.html" class="dropdown-toggle">Anleitung<b class="caret"> </b></a>
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
-        <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
+      <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
     </ul>
   </li>
   <li class="dropdown">
-      <!-- Eltern-Eintrag und die ersten vier Einträge verlinken die KDS-weiten
+    <!-- Eltern-Eintrag und die ersten vier Einträge verlinken die KDS-weiten
          Konformitätsregeln des Meta-Moduls (INTERIM: Meta-Wiki; siehe
          Quell-Menü). -->
     <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Konformität<b class="caret"> </b></a>
@@ -203,15 +203,15 @@
     <ul class="dropdown-menu">
       <li><a href="artifacts.html">Artefakt-Übersicht</a></li>
       <li><a href="profiles.html">Profile</a></li>
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="extensions.html">Extensions (optional)</a></li>
       <li><a href="capability-statements.html">CapabilityStatements</a></li>
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="logical-models.html">Logische Modelle</a></li>
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="value-sets.html">ValueSets (optional)</a></li>
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="code-systems.html">CodeSystems (optional)</a></li>
       <li><a href="examples.html">Beispiele</a></li>
     </ul>
@@ -219,20 +219,21 @@
   <li><a href="downloads.html">Downloads</a></li>
   <li><a href="changes.html">Änderungshistorie</a></li>
   <li class="dropdown">
-      <!-- Der Eltern-Eintrag verlinkt bewusst das PFLICHT-Kind (Versionierung):
+    <!-- Der Eltern-Eintrag verlinkt bewusst das PFLICHT-Kind (Versionierung):
          die Metadaten-Übersicht ist optional. -->
     <a data-toggle="dropdown" href="version-history.html" class="dropdown-toggle">Metadaten<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-        <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
+      <!-- OPTIONAL (0..1) — siehe docs/optional-pages.md -->
       <li><a href="metadata.html">Metadaten-Übersicht (optional)</a></li>
       <li><a href="version-history.html">Versionierung</a></li>
     </ul>
   </li>
 </ul>
 
-            </div>    <!-- /.nav-collapse -->
+            </div>  <!-- /.nav-collapse -->
 
               
+
 
 
 
@@ -252,25 +253,26 @@
 
 
 
-          </div>    <!-- /.container -->
-        </nav>    <!-- /.navbar -->
-        <!-- /HEADER CONTENT -->
-      </div>    <!-- /container -->
-    </div>    <!-- /segment-navbar -->
-      <!-- status-bar -->
 
-    <div id="segment-breadcrumb" class="segment">    <!-- segment-breadcrumb -->
-      <div class="container">    <!-- container -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!-- status-bar -->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href="toc.html"><b>Inhaltsverzeichnis</b></a></li><li><b>Extensions</b></li>
 
         </ul>
-      </div>    <!-- /container -->
-    </div>    <!-- /segment-breadcrumb -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
 
     <a name="top"> </a>
-    <div id="segment-content" class="segment">    <!-- segment-content -->
-      <div class="container">    <!-- container -->
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
         <div class="row">
           <div class="inner-wrapper">
 
@@ -282,7 +284,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-    <!-- ReleaseHeader --><p id="publish-box">MII IG Kerndatensatz-Modul Bildgebung - Local Development build (v2027.0.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/history.html">Directory of published versions</a></p>  <!-- EndReleaseHeader -->
+  <!-- ReleaseHeader --><p id="publish-box">MII IG Kerndatensatz-Modul Bildgebung - Local Development build (v2027.0.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/history.html">Directory of published versions</a></p><!-- EndReleaseHeader -->
   <h2>Extensions</h2>
   
 
@@ -297,18 +299,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p>  <!-- white space is critical inside of capture --></p>
+    <p><!-- white space is critical inside of capture --></p>
 <div>
-  <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown. -->
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown. -->
 </div>
 
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
+<div class="ig-highlight ig-highlight-grey">
 
-Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.
+  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
 
-</p>
+</div>
 
-  <!-- markdownlint-disable MD041 -->
+<!-- markdownlint-disable MD041 -->
 
 <h3 id="extensions">Extensions</h3>
 
@@ -349,7 +351,7 @@ die vollständige generierte Liste in der <a href="artifacts.html">Artefakt-Übe
     <p><strong>Modalitätsübergreifende ImagingStudy-Extensions auf Instanz-Ebene:</strong>
 <a href="StructureDefinition-mii-ex-bildgebung-instanz-details.html">Instanzdetails</a></p>
   </li>
-  <li><a name="l548">​</a><strong>Observation-Extensions</strong>, die eine Beobachtung mit der Serie/dem Bild verknüpfen, auf dem sie beruht:
+  <li><a name="l551">​</a><strong>Observation-Extensions</strong>, die eine Beobachtung mit der Serie/dem Bild verknüpfen, auf dem sie beruht:
 <a href="StructureDefinition-mii-ex-bildgebung-serie-uid.html">Serien-UID</a> und
 <a href="StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.html">SOP-Instanz-UID</a></li>
 </ul>
@@ -358,19 +360,19 @@ die vollständige generierte Liste in der <a href="artifacts.html">Artefakt-Übe
 
 
 </div>
-        </div>    <!-- /inner-wrapper -->
-      </div>    <!-- /row -->
-    </div>    <!-- /container -->
-  </div>    <!-- /segment-content -->
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
 
-  <script src="assets/js/jquery.js" type="text/javascript"> </script>       <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script src="assets/js/jquery.js" type="text/javascript"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
   <script src="assets/js/jquery-ui.min.js" type="text/javascript"> </script>
   <script src="assets/js/flags.js" type="text/javascript"> </script>
 
   <script src="assets/js/window-hash.js" type="text/javascript"> </script>
   <a name="bottom"> </a>
-  <div igtool="footer" id="segment-footer" class="segment">    <!-- segment-footer -->
-    <div class="container">    <!-- container -->
+  <div igtool="footer" id="segment-footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -379,10 +381,10 @@ die vollständige generierte Liste in der <a href="artifacts.html">Artefakt-Übe
 
           IG &copy; 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Dec 11, 2026 13:27+0000">2026-12-11</span>
+          Erstellt <span title="Fri, Dec 11, 2026 14:09+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
-              <!-- Branding override for the fhir2.base.template footer fragment.
+            <!-- Branding override for the fhir2.base.template footer fragment.
      Unlike header/css, the base footer fragment is NOT an empty placeholder: it
      renders "Links: Table of Contents | QA Report [| feedback dashboards]".
      The base uses site.data.stringsBase[include.lang][...] for the labels. The
@@ -402,16 +404,29 @@ die vollständige generierte Liste in der <a href="artifacts.html">Artefakt-Übe
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/impressum" target="_blank">Impressum</a>
                  <br/>
-                   <!-- HL7 trademark attribution (required wherever the FHIR flame
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
                       renders - the header shows it on every page; see HL7's
                       trademark guidelines; permission request tracked in issue #109). The sentence is
                       HL7's prescribed formula and stays in English on every
@@ -420,26 +435,26 @@ die vollständige generierte Liste in der <a href="artifacts.html">Artefakt-Übe
 
           </span>
         </p>
-      </div>    <!-- /inner-wrapper -->
-    </div>    <!-- /container -->
-  </div>    <!-- /segment-footer -->
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
   
-  <div id="segment-post-footer" class="segment hidden">    <!-- segment-post-footer -->
-    <div class="container">    <!-- container -->
-    </div>    <!-- /container -->
-  </div>    <!-- /segment-post-footer -->
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
 
-    <!-- JS and analytics only. -->
-    <!-- Bootstrap core JavaScript
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
   ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
+  <!-- Placed at the end of the document so the pages load faster -->
   <script src="assets/js/bootstrap.min.js" type="text/javascript"> </script>
   <script src="assets/js/respond.min.js" type="text/javascript"> </script>
   <script src="assets/js/anchor.min.js" type="text/javascript"> </script>
   <script src="assets/js/clipboard.min.js" type="text/javascript"> </script>
   <script src="assets/js/clipboard-btn.js" type="text/javascript"> </script>
   <script src="assets/js/anchor-hover.js" type="text/javascript"> </script>
-    <!-- Analytics Below
+  <!-- Analytics Below
   ================================================== -->
   </body>
 </html>

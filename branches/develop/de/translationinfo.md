@@ -5,11 +5,11 @@
 
 ## Hinweise zur Übersetzung
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Dieser Leitfaden ist **englischsprachig** (Standardsprache); **Deutsch** ist die Übersetzung. Englisch ist damit sowohl die Basis-Darstellung des Leitfadens als auch die `/en/`-Darstellung; über den Sprachumschalter oben rechts wechseln Sie zwischen `/en/` und `/de/`. Es wurden Anstrengungen unternommen, um genaue Übersetzungen sicherzustellen. Im Falle von Unstimmigkeiten zwischen den Übersetzungen, geben Sie bitte Feedback und schlagen Verbesserungen vor.
 
-#### Teilweise übersetzte Inhalte
+### Teilweise übersetzte Inhalte
 
 Einige Inhalte sind derzeit nur auf Deutsch verfügbar:
 

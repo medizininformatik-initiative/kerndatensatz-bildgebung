@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md)
+Profil: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md)
 
 **status**: Completed
 

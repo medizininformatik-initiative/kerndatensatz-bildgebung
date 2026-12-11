@@ -30,8 +30,8 @@ Beispiel einer Procedure-Ressource, die sich auf die Bildgebung bezieht:
 
 **Usages:**
 
-* Examples for this Profile: [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.json)
 
@@ -59,17 +59,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -89,17 +78,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
 
  
 

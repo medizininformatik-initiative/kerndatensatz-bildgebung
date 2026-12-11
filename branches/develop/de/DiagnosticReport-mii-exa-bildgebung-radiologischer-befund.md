@@ -12,9 +12,9 @@
 
 -------
 
-Profile: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
+Profil: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
 
-## Mammography report (Imaging report (record artifact)) 
+### Mammography report (Imaging report (record artifact)) 
 
 | | |
 | :--- | :--- |
@@ -25,7 +25,7 @@ Profile: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bi
 **Report Details**
 
 * **Code**: [Physical findings of Breast](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)(Breast structure (body structure))
-  * **Value**: microcalcifications in the upper outer quadrant in the left breast
+  * **Wert**: microcalcifications in the upper outer quadrant in the left breast
   * **Flags**: Final
 
 There are suspicious microcalcifications in the upper outer quadrant in the left breast

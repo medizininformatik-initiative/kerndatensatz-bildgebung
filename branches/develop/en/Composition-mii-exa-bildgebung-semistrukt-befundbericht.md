@@ -20,7 +20,7 @@ Profile: [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinitio
 
 **date**: 2024-07-19 12:03:30+0200
 
-**author**: [Practitioner Max Mustermann ](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
+**author**: [Max Mustermann](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
 
 **title**: Mammographic Report
 

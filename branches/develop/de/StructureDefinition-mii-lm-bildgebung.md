@@ -38,18 +38,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
-** Summary **
-
-Mandatory: 0 element(51 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Observation-Profil Körpergewicht (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)
-* [Observation-Profil Körpergröße (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Constraints
@@ -63,18 +51,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(51 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Observation-Profil Körpergewicht (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)
-* [Observation-Profil Körpergröße (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
 
  
 

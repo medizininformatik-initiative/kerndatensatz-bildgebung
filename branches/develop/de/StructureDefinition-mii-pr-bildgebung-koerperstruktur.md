@@ -30,8 +30,8 @@ Beispiel einer BodyStructure-Ressource mit detaillierten Angaben zur untersuchte
 
 **Usages:**
 
-* Examples for this Profile: [BodyStructure/mii-exa-bildgebung-koerperstruktur](BodyStructure-mii-exa-bildgebung-koerperstruktur.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [BodyStructure/mii-exa-bildgebung-koerperstruktur](BodyStructure-mii-exa-bildgebung-koerperstruktur.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-koerperstruktur.json)
 
@@ -59,10 +59,6 @@ Diese Struktur ist abgeleitet von [BodyStructure](http://hl7.org/fhir/R4/bodystr
 
 Diese Struktur ist abgeleitet von [BodyStructure](http://hl7.org/fhir/R4/bodystructure.html) 
 
-** Summary **
-
-Must-Support: 8 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,10 +78,6 @@ Diese Struktur ist abgeleitet von [BodyStructure](http://hl7.org/fhir/R4/bodystr
 #### Constraints
 
 Diese Struktur ist abgeleitet von [BodyStructure](http://hl7.org/fhir/R4/bodystructure.html) 
-
-** Summary **
-
-Must-Support: 8 elements
 
  
 

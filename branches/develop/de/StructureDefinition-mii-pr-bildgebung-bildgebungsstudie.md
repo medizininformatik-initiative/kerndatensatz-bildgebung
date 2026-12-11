@@ -70,9 +70,9 @@ Beispiel eines PET-Scans: [ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt]
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
-* Examples for this Profile: [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md)... Show 3 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Refer to this Profil: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
+* Examples for this Profil: [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md)... Show 3 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.json)
 
@@ -100,33 +100,6 @@ Diese Struktur ist abgeleitet von [ImagingStudy](http://hl7.org/fhir/R4/imagings
 
 Diese Struktur ist abgeleitet von [ImagingStudy](http://hl7.org/fhir/R4/imagingstudy.html) 
 
-** Summary **
-
-Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet)](StructureDefinition-mii-pr-bildgebung-geraet.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund](StructureDefinition-mii-ex-bildgebung-bildgebungsgrund.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht](StructureDefinition-mii-ex-bildgebung-gewicht.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse](StructureDefinition-mii-ex-bildgebung-groesse.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-ct](StructureDefinition-mii-ex-bildgebung-modalitaet-ct.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mg-cr-dx](StructureDefinition-mii-ex-bildgebung-modalitaet-mg-cr-dx.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mr](StructureDefinition-mii-ex-bildgebung-modalitaet-mr.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-pt](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-nm](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us](StructureDefinition-mii-ex-bildgebung-modalitaet-us.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel](StructureDefinition-mii-ex-bildgebung-kontrastmittel.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke](StructureDefinition-mii-ex-bildgebung-serie-schichtdicke.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details](StructureDefinition-mii-ex-bildgebung-instanz-details.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -146,33 +119,6 @@ Diese Struktur ist abgeleitet von [ImagingStudy](http://hl7.org/fhir/R4/imagings
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ImagingStudy](http://hl7.org/fhir/R4/imagingstudy.html) 
-
-** Summary **
-
-Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet)](StructureDefinition-mii-pr-bildgebung-geraet.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund](StructureDefinition-mii-ex-bildgebung-bildgebungsgrund.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht](StructureDefinition-mii-ex-bildgebung-gewicht.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse](StructureDefinition-mii-ex-bildgebung-groesse.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-ct](StructureDefinition-mii-ex-bildgebung-modalitaet-ct.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mg-cr-dx](StructureDefinition-mii-ex-bildgebung-modalitaet-mg-cr-dx.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mr](StructureDefinition-mii-ex-bildgebung-modalitaet-mr.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-pt](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-nm](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us](StructureDefinition-mii-ex-bildgebung-modalitaet-us.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel](StructureDefinition-mii-ex-bildgebung-kontrastmittel.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke](StructureDefinition-mii-ex-bildgebung-serie-schichtdicke.md)
-* [https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details](StructureDefinition-mii-ex-bildgebung-instanz-details.md)
 
  
 

@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md)
+Profil: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md)
 
 **morphology**: Microcalcification, calcified structure (morphologic abnormality)
 

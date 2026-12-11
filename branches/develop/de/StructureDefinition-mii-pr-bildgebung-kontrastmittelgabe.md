@@ -30,8 +30,8 @@ Beispiel einer MedicationAdministration-Ressource mit der Applikation eines Kont
 
 **Usages:**
 
-* Examples for this Profile: [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.json)
 
@@ -57,10 +57,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 
 Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
-** Summary **
-
-Mandatory: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -78,10 +74,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
-
-** Summary **
-
-Mandatory: 2 elements
 
  
 

@@ -5,6 +5,8 @@
 
 ## CodeSystems
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese Seite beschreibt die im Modul **Bildgebung** verwendeten Terminologien und die vom Modul definierten CodeSysteme. Die vollständige, automatisch generierte Liste aller CodeSysteme findet sich in der [Artefakt-Übersicht](artifacts.md).
 
 ### DICOM

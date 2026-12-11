@@ -30,9 +30,9 @@ Beispiel einer Device-Ressource:
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
-* Examples for this Profile: [Device/mii-exa-bildgebung-geraet](Device-mii-exa-bildgebung-geraet.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Refer to this Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
+* Examples for this Profil: [Device/mii-exa-bildgebung-geraet](Device-mii-exa-bildgebung-geraet.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-geraet.json)
 
@@ -60,10 +60,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Must-Support: 6 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -83,10 +79,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
-
-** Summary **
-
-Must-Support: 6 elements
 
  
 

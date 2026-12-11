@@ -42,9 +42,9 @@ Beispiel einer DiagnosticReport-Ressource
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md) and [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md)
-* Examples for this Profile: [DiagnosticReport/mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Refer to this Profil: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md) and [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologischer-befund.json)
 
@@ -72,33 +72,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 8 elements(5 nested mandatory elements)
- Must-Support: 36 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
-* [MII PR Bildgebung Bildgebungsstudie (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie)](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-supportingInfo.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.category.coding
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-* The element 1 is sliced based on the value of DiagnosticReport.effective[x]
-* The element 1 is sliced based on the value of DiagnosticReport.conclusionCode.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -118,33 +91,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
-
-** Summary **
-
-Mandatory: 8 elements(5 nested mandatory elements)
- Must-Support: 36 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
-* [MII PR Bildgebung Bildgebungsstudie (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie)](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-supportingInfo.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.category.coding
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-* The element 1 is sliced based on the value of DiagnosticReport.effective[x]
-* The element 1 is sliced based on the value of DiagnosticReport.conclusionCode.coding
 
  
 

@@ -12,13 +12,14 @@
 
 -------
 
-**active**: true
+Max Mustermann
 
-**name**: Max Mustermann 
+-------
 
-**gender**: Male
-
-**birthDate**: 1999-01-01
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Gender: | Male |
+| Date of Birth: | 1999-01-01 | | |
 
 
 

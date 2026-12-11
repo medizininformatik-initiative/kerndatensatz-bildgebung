@@ -30,8 +30,8 @@ Beispiel einer Composition-Ressource zur Darstellung des Befunds in verschiedene
 
 **Usages:**
 
-* Examples for this Profile: [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.json)
 
@@ -57,24 +57,6 @@ Diese Struktur ist abgeleitet von [Composition](http://hl7.org/fhir/R4/compositi
 
 Diese Struktur ist abgeleitet von [Composition](http://hl7.org/fhir/R4/composition.html) 
 
-** Summary **
-
-Mandatory: 9 elements(4 nested mandatory elements)
- Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologischer Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund)](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Composition.type.coding
-* The element 1 is sliced based on the value of Composition.section
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -92,24 +74,6 @@ Diese Struktur ist abgeleitet von [Composition](http://hl7.org/fhir/R4/compositi
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Composition](http://hl7.org/fhir/R4/composition.html) 
-
-** Summary **
-
-Mandatory: 9 elements(4 nested mandatory elements)
- Must-Support: 31 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Radiologischer Befund (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund)](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Composition.type.coding
-* The element 1 is sliced based on the value of Composition.section
 
  
 

@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Gerät](StructureDefinition-mii-pr-bildgebung-geraet.md)
+Profil: [MII PR Bildgebung Gerät](StructureDefinition-mii-pr-bildgebung-geraet.md)
 
 **manufacturer**: Siemens
 

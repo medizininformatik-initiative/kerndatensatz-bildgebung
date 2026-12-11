@@ -30,8 +30,8 @@ Beispiel einer Observation-Ressource zur strukturierten Darstellung einer radiol
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
+* Examples for this Profil: [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologische-messung.json)
 
@@ -59,17 +59,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
 
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.method.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -89,17 +78,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
-
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.method.coding
 
  
 

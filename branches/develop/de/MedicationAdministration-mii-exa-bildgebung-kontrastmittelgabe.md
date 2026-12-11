@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Konstrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
+Profil: [MII PR Bildgebung Konstrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
 
 **status**: Completed
 

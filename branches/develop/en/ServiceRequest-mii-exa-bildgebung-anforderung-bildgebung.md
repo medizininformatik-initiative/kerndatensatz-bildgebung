@@ -28,11 +28,11 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
 
 **authoredOn**: 2024-07-19 12:03:30+0200
 
-**requester**: [Practitioner Max Mustermann ](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
+**requester**: [Max Mustermann](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
 
 **reasonCode**: Pain of breast (finding)
 
-**reasonReference**: [Condition ](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
+**reasonReference**: [Condition Liver lesion](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
 **supportingInfo**: [Diagnostic Report for 'Mammography report' for '->Erika Beispielpatientin Female, DoB: 1970-01-01'](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
 
