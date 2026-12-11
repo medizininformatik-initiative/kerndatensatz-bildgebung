@@ -28,6 +28,9 @@ Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue ode
 
 * **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
 * **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt
+* **Breaking Change:** Korrektur der Canonical URL des `ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation` (die vorherige URL enthielt einen Schreibfehler: `implemantation`).
+* **Breaking Change:** Korrektur der Canonical URL des Logical Models von `StructureDefinition/LogicalModel/Bildgebung` zu `StructureDefinition/mii-lm-bildgebung`.
+* **Behoben:** Neues ValueSet für Imaging Observables erstellt und als verpflichtendes Binding für `Observation.code` im `MeasurementObservation`-Profil festgelegt. Durch die Trennung wird sichergestellt, dass die verwendeten Codes für die Messungen dem vorgesehenen ValueSet entsprechen und keine unzulässigen Codes aus dem bisherigen Findings-ValueSet verwendet werden.
 
 ### Version 2027.0.0-ballot.1
 

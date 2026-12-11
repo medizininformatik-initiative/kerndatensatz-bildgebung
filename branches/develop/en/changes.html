@@ -388,6 +388,9 @@ issue or a pull request, link it.</p>
 <ul>
   <li><strong>Fixed</strong>: Slicing-system changed to SNOMED CT without version</li>
   <li><strong>Added</strong>: CRMI added to all Ressources</li>
+  <li><strong>Breaking Change:</strong> Corrected canonical URL of <code class="language-plaintext highlighter-rouge">ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation</code> (previous URL contained a typo: <code class="language-plaintext highlighter-rouge">implemantation</code>).</li>
+  <li><strong>Breaking Change:</strong> Corrected canonical URL of the Logical Model from <code class="language-plaintext highlighter-rouge">StructureDefinition/LogicalModel/Bildgebung</code> to <code class="language-plaintext highlighter-rouge">StructureDefinition/mii-lm-bildgebung</code>.</li>
+  <li><strong>Fixed:</strong> Added a dedicated ValueSet for imaging observables and applied it as a required binding to <code class="language-plaintext highlighter-rouge">Observation.code</code> in <code class="language-plaintext highlighter-rouge">MeasurementObservation</code> profile. This separation ensures that the codes used for the measurements correspond to the intended ValueSet and that no invalid codes from the previous Findings ValueSet are used.</li>
 </ul>
 
 <h3 id="version-202700-ballot1">Version 2027.0.0-ballot.1</h3>
@@ -395,7 +398,7 @@ issue or a pull request, link it.</p>
 <p><strong>Date:</strong> 2026-09-15</p>
 
 <ul>
-  <li><strong>Changed</strong>: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand</li>
+  <li><strong>Changed</strong>: Update dependencies</li>
 </ul>
 
 <h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
@@ -517,7 +520,7 @@ issue or a pull request, link it.</p>
 
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Dec 11, 2026 14:09+0000">2026-12-11</span>
+          Generated <span title="Fri, Dec 11, 2026 14:30+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
