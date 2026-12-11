@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-radiologische-messung
 Title: "MII PR Bildgebung Radiologische Messung"
 Description: "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Radiological_Observation)
 * insert Translation(^title, de-DE, radiologische Messung)
@@ -35,6 +34,7 @@ Description: "Dieses Profil beschreibt eine Messung in der radiologischer Bildge
 * category.coding contains
     sct 0..1 MS
 * category.coding[sct] = $sct#122869004 "Measurement procedure (procedure)"
+* code.coding[sct] from MII_VS_Bildgebung_ImagingObservable_SCT (required)
 * value[x] only Quantity
 * valueQuantity.system = $ucum
 * method MS

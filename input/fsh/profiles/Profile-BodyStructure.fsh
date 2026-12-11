@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-koerperstruktur
 Title: "MII PR Bildgebung Körperstruktur"
 Description: "Dieses Profil beschreibt die dargestellte Körperstrukturen nach Morphologie und Lokalisation."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-koerperstruktur"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_BodyStructure)
 * insert Translation(^title, de-DE, Körperstrukutur)

@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-bildgebungsstudie
 Title: "MII PR Bildgebung Bildgebungsstudie"
 Description: "Dieses Profil beschreibt die Bildgebung anhand der DICOM-Metadaten auf Studien-, Serien- sowie Instanzen-Ebene der jeweiligen DICOM-Studie."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Imaging_Study)
 * insert Translation(^title, de-DE, Bildgebungsstudie)

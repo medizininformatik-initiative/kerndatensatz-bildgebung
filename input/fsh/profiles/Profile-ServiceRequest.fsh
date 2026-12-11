@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-anforderung-bildgebung
 Title: "MII PR Bildgebung Anforderung Bildgebung"
 Description: "Profil zur Anforderung einer Bildgebung."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Service_Request)
 * insert Translation(^title, de-DE, Anforderung Bildgebung)

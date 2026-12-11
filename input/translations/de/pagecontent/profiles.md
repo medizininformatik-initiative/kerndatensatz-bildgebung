@@ -22,7 +22,7 @@ erläutert.
 <div class="ig-highlight" markdown="1">
 **Verpflichtende / must-support Elemente:** Für verpflichtende oder als
 must-support markierte Elemente sei an dieser Stelle auf die entsprechenden
-[Regeln der IPS](http://hl7.org/fhir/uv/ips/STU1/design.html#must-support)
+[Regeln der IPS](https://hl7.org/fhir/uv/ips/STU1/design.html#must-support)
 verwiesen, die auch für diesen ImplementationGuide gelten.
 </div>
 

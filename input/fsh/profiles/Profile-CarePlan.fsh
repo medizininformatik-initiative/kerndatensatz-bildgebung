@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-behandlungsempfehlung
 Title: "MII PR Bildgebung Behandlungsempfehlung"
 Description: "Diese Profil beschreibt die ärztliche Behandlungsempfehlung einer Person. Sie unterstützt den radiologischen Befund mit Zusatzinformation"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-behandlungsempfehlung"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Care_Plan)
 * insert Translation(^title, de-DE, Behandlungsempfehlung)

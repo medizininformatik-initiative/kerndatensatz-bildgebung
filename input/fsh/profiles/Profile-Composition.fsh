@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-semistrukt-befundbericht
 Title: "MII PR Bildgebung Semistrukturierter Befundbericht"
 Description: "Dieses Profil bietet die Möglichkeit, den Befundbericht in einer semi-strukturierten Weise abzubilden. Es dient damit als Ergänzung zum eigentlichen Befundbericht"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Composition)
 * insert Translation(^title, de-DE, Befundbericht semistrukturiert)

@@ -22,7 +22,7 @@ explained textually beneath the respective profiles.
 <div class="ig-highlight" markdown="1">
 **Mandatory / must-support elements:** For mandatory or must-support-flagged
 elements, please refer to the corresponding
-[IPS rules](http://hl7.org/fhir/uv/ips/STU1/design.html#must-support), which
+[IPS rules](https://hl7.org/fhir/uv/ips/STU1/design.html#must-support), which
 also apply to this implementation guide.
 </div>
 

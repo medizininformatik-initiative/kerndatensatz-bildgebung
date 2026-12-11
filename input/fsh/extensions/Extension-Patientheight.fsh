@@ -4,7 +4,7 @@ Id: mii-ex-bildgebung-groesse
 Title: "MII EX Bildgebung Körpergröße"
 Description: "Die Extension ermöglicht es, die Körpergröße aus dem entsprechenden DICOM Tag [0010,1020] auf Studien-Ebene anzugeben."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse"
-* ^date = "2026-12-10"
+* insert PR_CS_VS_Date
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Height)
 * insert Translation(^title, en-US, MII EX Imaging Patient Height)

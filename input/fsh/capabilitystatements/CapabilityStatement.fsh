@@ -1,4 +1,4 @@
-Instance: mii-cps-bildgebung-capabilitystatement
+Instance: metadata
 InstanceOf: CapabilityStatement
 Usage: #definition
 * insert Version

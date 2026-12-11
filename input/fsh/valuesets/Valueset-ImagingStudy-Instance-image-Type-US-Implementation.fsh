@@ -1,8 +1,8 @@
-ValueSet: MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation
+ValueSet: MII_VS_Bildgebung_Instance_Image_Type_US_Implementation
 Id: mii-vs-bildgebung-instance-image-type-us-implementation
-Title: "MII VS Bildgebung Instance Image Type US Implemantation"
-Description: "Import the ValueSet for Instance Image Type US Implemantation"
-* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implemantation"
+Title: "MII VS Bildgebung Instance Image Type US Implementation"
+Description: "Import the ValueSet for Instance Image Type US Implementation"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation"
 * insert Publisher
 * insert PR_CS_VS_Version
 * insert PR_CS_VS_Date

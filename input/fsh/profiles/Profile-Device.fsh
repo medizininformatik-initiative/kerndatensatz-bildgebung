@@ -5,7 +5,6 @@ Id: mii-pr-bildgebung-geraet
 Title: "MII PR Bildgebung Gerät"
 Description: "Dieses Profil beschreibt das genutzte Gerät in der radiologischer Bildgebung. Es bietet die Möglichkeit, Informationen über das Gerät strukturiert abzubilden."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet"
-* ^date = "2026-12-10"
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Imaging_Device)
 * insert Translation(^title, de-DE, Bildgebungsgerät)

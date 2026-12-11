@@ -4,7 +4,7 @@ Id: mii-ex-bildgebung-modalitaet-nm
 Title: "MII EX Bildgebung Modalität PT/NM"
 Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf NM Daten zu erweitern."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-nm"
-* ^date = "2026-12-10"
+* insert PR_CS_VS_Date
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Modality_NM)
 * insert Translation(^title, en-US, MII EX Imaging Modality NM)

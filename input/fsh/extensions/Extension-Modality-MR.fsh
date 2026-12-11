@@ -4,7 +4,7 @@ Id: mii-ex-bildgebung-modalitaet-mr
 Title: "MII EX Bildgebung Modalität MR"
 Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf MR Daten zu erweitern."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-mr"
-* ^date = "2026-12-10"
+* insert PR_CS_VS_Date
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Modality_MR)
 * insert Translation(^title, en-US, MII EX Imaging Modality MR)
