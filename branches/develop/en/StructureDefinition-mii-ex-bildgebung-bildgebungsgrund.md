@@ -97,6 +97,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "publishable"
   },
   {
@@ -151,12 +155,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
@@ -165,12 +175,18 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-bildgebung
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
     "valueContactDetail" : {
-      "name" : "National Steering Committee",
+      "name" : "Interoperability Working Group",
       "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
-      },
-      {
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]

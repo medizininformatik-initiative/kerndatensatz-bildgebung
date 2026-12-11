@@ -24,7 +24,7 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
 
 **performed**: 2024-07-19 12:03:30+0200
 
-**report**: [DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+**report**: [Diagnostic Report for 'Mammography report' for '->Erika Beispielpatientin Female, DoB: 1970-01-01'](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
 
 
 
@@ -59,7 +59,7 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
   },
   "performedDateTime" : "2024-07-19T12:03:30+02:00",
   "report" : [{
-    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund"
+    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
   }]
 }
 

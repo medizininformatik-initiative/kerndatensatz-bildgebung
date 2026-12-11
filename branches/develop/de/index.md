@@ -69,12 +69,12 @@ Wenn die Befundung einem vorgegebenen Algorithmus folgt, kann dies als Befundung
 
 ### Zielgruppen
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickler:innen und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Guidance](guidance.md).

@@ -32,9 +32,9 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
 
 **reasonCode**: Pain of breast (finding)
 
-**reasonReference**: [Condition/CondExample](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Condition/CondExample)
+**reasonReference**: [Condition ](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
-**supportingInfo**: [DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+**supportingInfo**: [Diagnostic Report for 'Mammography report' for '->Erika Beispielpatientin Female, DoB: 1970-01-01'](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
 
 
 
@@ -84,10 +84,10 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
     }]
   }],
   "reasonReference" : [{
-    "reference" : "Condition/CondExample"
+    "reference" : "Condition/mii-exa-bildgebung-radiologische-diagnose"
   }],
   "supportingInfo" : [{
-    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund"
+    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
   }]
 }
 

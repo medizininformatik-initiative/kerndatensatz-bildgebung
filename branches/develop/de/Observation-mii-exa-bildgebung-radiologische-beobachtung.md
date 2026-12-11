@@ -34,7 +34,7 @@ Profile: [MII PR Bildgebung Radiologische Beobachtung](StructureDefinition-mii-p
 
 **bodySite**: Breast structure (body structure)
 
-**hasMember**: [Observation/ObsExample](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Observation/ObsExample)
+**hasMember**: [Observation Diameter of structure by imaging measurement (observable entity)](Observation-mii-exa-bildgebung-radiologische-messung.md)
 
 **derivedFrom**: [ImagingStudy: extension = Verdacht auf Karzinom,->Observation Body weight,->Observation Body height; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)
 
@@ -102,7 +102,7 @@ Profile: [MII PR Bildgebung Radiologische Beobachtung](StructureDefinition-mii-p
     }]
   },
   "hasMember" : [{
-    "reference" : "Observation/ObsExample"
+    "reference" : "Observation/mii-exa-bildgebung-radiologische-messung"
   }],
   "derivedFrom" : [{
     "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"
