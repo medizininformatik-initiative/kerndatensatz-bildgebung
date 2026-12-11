@@ -32,14 +32,14 @@
 //   MII release (CalVer) | SNOMED CT International release | version string
 //   v2025.*              | 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
 //   v2026.*              | 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
-//   v2027.*              | 2026-07-01 | http://snomed.info/sct/900000000000207008/version/20260701
+//   v2027.*              | 2026-11-15 | http://snomed.info/sct/11000274103/version/20261115
 //
 // The value below is the v2027.* pin; input/resources/Parameters-expansion-manifest.json
 // carries the same release. When the module moves to a later CalVer line, look
 // the release up in that wiki table and update BOTH — do not guess.
 // Note the policy applies to ValueSet expansion; MII profiles do not currently
 // require Coding.version for SNOMED CT in instance data.
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────

@@ -249,9 +249,9 @@ dependencies:
   de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
   fhir.dicom: 2025.3.20250714
-  hl7.fhir.uv.extensions.r4: 5.3.0
-  hl7.fhir.uv.crmi: 2.0.0
-  hl7.terminology.r4: 7.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
+  hl7.fhir.uv.crmi: 3.0.0-ballot
+  hl7.terminology.r4: 7.5.0
 #
 #
 # The pages property corresponds to IG.definition.page. SUSHI can
@@ -412,8 +412,8 @@ parameters:
   # a slug-free name so nothing has to be renamed per module.) Keep both in sync
   # with the cqf-expansionParameters extension above and with the file in
   # input/resources/ — see input/resources/README.md.
-  path-expansion-params: '../../input/resources/Parameters-expansion-manifest.json'
-  pin-manifest: 'mii-param-bildgebung-manifest'
+  path-expansion-params: "../../input/resources/Parameters-expansion-manifest.json"
+  pin-manifest: "mii-param-bildgebung-manifest"
   suppress-mappings:
     - http://hl7.org/v3
     - http://hl7.org/v3/cda
@@ -462,6 +462,7 @@ instanceOptions:
   # in an Instance's assignment rule. All slices appear in the order in which they are specified in FSH rules.
   # While SUSHI defaults to false for legacy reasons, manualSliceOrding is recommended for new projects.
   manualSliceOrdering: false # Quelle kompilierte mit SUSHI-Default false — Migration aendert Build-Semantik nicht; Template-Empfehlung true = Folgearbeit (①-Queue, analog Onkologie)
+
 
 # Everything above is what this IG actually sets. SUSHI accepts further
 # properties (contact, global profiles, FSHOnly, the remaining instanceOptions,
