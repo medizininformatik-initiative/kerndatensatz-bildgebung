@@ -376,9 +376,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
       "max" : "1",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
-        "code" : "122869004",
-        "display" : "Measurement procedure (procedure)"
+        "code" : "122869004"
       },
       "mustSupport" : true
     },

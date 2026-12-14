@@ -96,7 +96,6 @@ Profil: [MII PR Bildgebung Radiologische Beobachtung](StructureDefinition-mii-pr
     }],
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]

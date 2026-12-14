@@ -53,7 +53,7 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
 > **MII EX Bildgebung Kontrastmittel**
 * contrastBolus: false
 
-**MII EX Bildgebung Schichtdicke**: 4 millimeter**uid**: series-example-uid**number**: 9**modality**: [DICOM: MR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-MR) (Magnetic Resonance)**description**: pd_tse_sag**numberOfInstances**: 28**bodySite**: [SNOMED CT: 72696002](http://snomed.info/id/72696002) (Knee region structure (body structure)) (version = http://snomed.info/sct/11000274103/version/20261115 )**laterality**: [SNOMED CT: 24028007](http://snomed.info/id/24028007) (Right) (version = http://snomed.info/sct/11000274103/version/20261115 )**started**: 2024-07-19 12:03:30+0200
+**MII EX Bildgebung Schichtdicke**: 4 millimeter**uid**: series-example-uid**number**: 9**modality**: [DICOM: MR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-MR) (Magnetic Resonance)**description**: pd_tse_sag**numberOfInstances**: 28**bodySite**: [SNOMED CT: 72696002](http://snomed.info/id/72696002) (Knee region structure (body structure))**laterality**: [SNOMED CT: 24028007](http://snomed.info/id/24028007) (Right)**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -211,13 +211,11 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
     "numberOfInstances" : 28,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "72696002",
       "display" : "Knee region structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "24028007",
       "display" : "Right"
     },

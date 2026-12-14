@@ -52,7 +52,6 @@ Profil: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-bi
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "363679005",
       "display" : "Imaging (procedure)"
     }]
@@ -60,7 +59,6 @@ Profil: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-bi
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "71651007",
       "display" : "Mammography (procedure)"
     }]
@@ -78,7 +76,6 @@ Profil: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-bi
   "reasonCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "53430007",
       "display" : "Pain of breast (finding)"
     }]

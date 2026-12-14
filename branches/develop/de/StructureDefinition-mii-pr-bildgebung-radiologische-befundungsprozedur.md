@@ -373,9 +373,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
-        "code" : "363679005",
-        "display" : "Imaging (procedure)"
+        "code" : "363679005"
       }
     },
     {
@@ -400,9 +398,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/11000274103/version/20261115",
-        "code" : "28191001",
-        "display" : "Consultation and report by radiologist (procedure)"
+        "code" : "28191001"
       }
     },
     {

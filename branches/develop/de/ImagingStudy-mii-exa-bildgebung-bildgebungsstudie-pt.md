@@ -50,7 +50,7 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
 * radionuclideHalfLife: 6586.2 Seconds
 * seriesType: a group of images at a set of spatial locations (e.g., slices) at varying time slices, with all spatial locations acquired at all time slices
 
-**uid**: series-example-uid**number**: 1**modality**: [DICOM: PT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-PT) (Positron emission tomography)**description**: PET WB**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure)) (version = http://snomed.info/sct/11000274103/version/20261115 )**laterality**: [SNOMED CT: 66459002](http://snomed.info/id/66459002) (Unilateral) (version = http://snomed.info/sct/11000274103/version/20261115 )**started**: 2024-07-19 12:03:30+0200
+**uid**: series-example-uid**number**: 1**modality**: [DICOM: PT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-PT) (Positron emission tomography)**description**: PET WB**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure))**laterality**: [SNOMED CT: 66459002](http://snomed.info/id/66459002) (Unilateral)**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -136,7 +136,6 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
         "valueCodeableConcept" : {
           "coding" : [{
             "system" : "http://snomed.info/sct",
-            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "35321007",
             "display" : "Fluorodeoxyglucose (18-F) (substance)"
           }]
@@ -147,7 +146,6 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
         "valueCodeableConcept" : {
           "coding" : [{
             "system" : "http://snomed.info/sct",
-            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "77004003",
             "display" : "Fluorine-18 (substance)"
           }]
@@ -209,13 +207,11 @@ Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgeb
     "numberOfInstances" : 195,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "51185008",
       "display" : "Thoracic structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "66459002",
       "display" : "Unilateral"
     },

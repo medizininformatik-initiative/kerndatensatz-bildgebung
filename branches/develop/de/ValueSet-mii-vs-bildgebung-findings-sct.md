@@ -219,6 +219,15 @@ Import the ValueSet for Diagnostic Reports and Service Request
         "op" : "=",
         "value" : "< 404684003 | Clinical finding (finding)|"
       }]
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
+      "filter" : [{
+        "property" : "constraint",
+        "op" : "=",
+        "value" : "< 399060005  | Imaging observable (observable entity)|"
+      }]
     }]
   }
 }

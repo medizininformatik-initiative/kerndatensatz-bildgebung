@@ -66,7 +66,6 @@ Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bil
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "122869004",
       "display" : "Measurement procedure (procedure)"
     }]
@@ -74,7 +73,6 @@ Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bil
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "439984002",
       "display" : "Diameter of structure by imaging measurement (observable entity)"
     }]
@@ -98,7 +96,6 @@ Profil: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bil
     }],
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]
