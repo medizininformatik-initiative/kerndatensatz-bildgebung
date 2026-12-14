@@ -18,4 +18,4 @@ Description: "Import the ValueSet for Diagnostic Reports"
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^experimental = false
-* include codes from system $loinc where SCALE_TYP = $loinc#LP32888-7 and CLASS = $loinc#RAD
+* include codes from system $loinc where SCALE_TYP = $loinc#LP32888-7 and CLASS = $loinc#LP29684-5
