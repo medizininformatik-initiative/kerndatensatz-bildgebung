@@ -1,7 +1,7 @@
 MII_IG_Bildgebung : Validation Results
 =========================================
 
-err = 2, warn = 879, info = 3904, broken links = 2
+err = 1, warn = 879, info = 3904, broken links = 2
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.bildgebung#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung)
  Build Errors : 2 / 59 / 0
@@ -65,7 +65,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/StructureDefinition-mii-pr-bildgebung-radiologischer-befund : 0 / 8 / 143
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht : 0 / 4 / 153
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-ImagingObservable-sct : 0 / 3 / 21
- /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc : 1 / 3 / 24
+ /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc : 0 / 3 / 24
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-diagnostic-report-code-sct : 0 / 3 / 21
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-findings-lnc : 0 / 3 / 21
  /home/runner/work/kerndatensatz-bildgebung/kerndatensatz-bildgebung/fsh-generated/resources/ValueSet-mii-vs-bildgebung-findings-sct : 0 / 3 / 24
@@ -4635,7 +4635,6 @@ WARNING: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.meta.ex
 INFORMATION: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.extension[1].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 INFORMATION: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.extension[12].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-ERROR: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.compose.include[0].filter[1]: The value for a filter based on property 'CLASS' must be a valid code from the system 'http://loinc.org', and 'RAD' is not (Unknown code 'RAD' in the CodeSystem 'http://loinc.org' version '2.83'). Note that this is change from the past; terminology servers are expected to still continue to support this filter
 INFORMATION: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc: ValueSet.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)

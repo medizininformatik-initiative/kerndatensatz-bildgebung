@@ -219,7 +219,7 @@ Import the ValueSet for Diagnostic Reports
       {
         "property" : "CLASS",
         "op" : "=",
-        "value" : "RAD"
+        "value" : "LP29684-5"
       }]
     }]
   }
