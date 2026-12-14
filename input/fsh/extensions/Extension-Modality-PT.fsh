@@ -54,7 +54,7 @@ Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalys
 * extension[radionuclideHalfLife].valueQuantity.unit = "Seconds" 
 * extension[radionuclideHalfLife].valueQuantity.system = $ucum
 * extension[radionuclideHalfLife].valueQuantity.code = #s
-* extension[seriesType].valueCodeableConcept
+* extension[seriesType].value[x] only CodeableConcept
 * extension[seriesType].valueCodeableConcept.coding ^slicing.discriminator.type = #value
 * extension[seriesType].valueCodeableConcept.coding ^slicing.discriminator.path = "$this"
 * extension[seriesType].valueCodeableConcept.coding ^slicing.rules = #open
