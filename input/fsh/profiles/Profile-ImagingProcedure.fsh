@@ -43,7 +43,7 @@ Description: "Beschreibt die Tätigkeiten, wie eine Bildgebung ausgeführt wird.
 * category ^short = "Kategorie"
 * category ^definition = "Diagnostische Maßnahmen | Bildgebende Diagnostik | Operationen | Medikamente | Nichtoperative therapeutische Maßnahmen | Ergänzende Maßnahmen"
 * category.coding 1.. MS
-* category.coding[sct] = $sct#363679005 "Imaging (procedure)"
+* category.coding[sct] =  $sct-no-ver#363679005
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code MS

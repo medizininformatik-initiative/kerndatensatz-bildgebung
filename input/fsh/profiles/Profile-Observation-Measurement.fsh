@@ -33,7 +33,7 @@ Description: "Dieses Profil beschreibt eine Messung in der radiologischer Bildge
 * category.coding ^slicing.rules = #open
 * category.coding contains
     sct 0..1 MS
-* category.coding[sct] = $sct#122869004 "Measurement procedure (procedure)"
+* category.coding[sct] =  $sct-no-ver#122869004
 * code.coding[sct] from MII_VS_Bildgebung_ImagingObservable_SCT (required)
 * value[x] only Quantity
 * valueQuantity.system = $ucum

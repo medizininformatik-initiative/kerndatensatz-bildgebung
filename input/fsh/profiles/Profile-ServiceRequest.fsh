@@ -47,7 +47,7 @@ Description: "Profil zur Anforderung einer Bildgebung."
 * category.coding ^slicing.rules = #open
 * category.coding contains
     sct 0..1 MS
-* category.coding[sct] = $sct#363679005 "Imaging (procedure)"
+* category.coding[sct] =  $sct-no-ver#363679005
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code 1.. MS

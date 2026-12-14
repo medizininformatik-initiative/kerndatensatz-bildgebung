@@ -59,7 +59,7 @@ Description: "Diese Ressource beschreibt einen radiologischen Befund"
 * category.coding[loinc] = $loinc#18748-4 "Diagnostic imaging study"
 * category.coding[diagnostic-service-sections] ^patternCoding.system = $v2-0074
 * category.coding[diagnostic-service-sections] = $v2-0074#RAD "Radiology"
-* category.coding[sct] = $sct#4201000179104 "Imaging report (record artifact)"
+* category.coding[sct] =  $sct-no-ver#4201000179104
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code MS
