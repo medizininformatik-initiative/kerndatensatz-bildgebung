@@ -558,27 +558,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
     {
       "id" : "Extension.extension:seriesType.value[x]",
       "path" : "Extension.extension.value[x]",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "type",
-          "path" : "$this"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Extension.extension:seriesType.value[x]:valueCodeableConcept",
-      "path" : "Extension.extension.value[x]",
-      "sliceName" : "valueCodeableConcept",
-      "min" : 0,
-      "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
       }]
     },
     {
-      "id" : "Extension.extension:seriesType.value[x]:valueCodeableConcept.coding",
+      "id" : "Extension.extension:seriesType.value[x].coding",
       "path" : "Extension.extension.value[x].coding",
       "slicing" : {
         "discriminator" : [{
@@ -589,7 +574,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
       }
     },
     {
-      "id" : "Extension.extension:seriesType.value[x]:valueCodeableConcept.coding:spacial",
+      "id" : "Extension.extension:seriesType.value[x].coding:spacial",
       "path" : "Extension.extension.value[x].coding",
       "sliceName" : "spacial",
       "min" : 0,
@@ -600,7 +585,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bildg
       }
     },
     {
-      "id" : "Extension.extension:seriesType.value[x]:valueCodeableConcept.coding:volumetric",
+      "id" : "Extension.extension:seriesType.value[x].coding:volumetric",
       "path" : "Extension.extension.value[x].coding",
       "sliceName" : "volumetric",
       "min" : 0,
