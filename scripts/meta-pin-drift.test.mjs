@@ -81,7 +81,9 @@ test("CLI: fixture meta package.json, markdown out, exit 0", () => {
       join(root, "sushi-config.yaml"),
       [
         "dependencies:",
-        "  de.medizininformatikinitiative.kerndatensatz.meta: 2026.0.0",
+        // long form (#95): must still be found as meta's pin
+        "  de.medizininformatikinitiative.kerndatensatz.meta:",
+        "    version: 2026.0.0",
         "  hl7.terminology.r4: 7.3.0",
         "  hl7.fhir.uv.extensions.r4: 5.3.0",
         "pages:",

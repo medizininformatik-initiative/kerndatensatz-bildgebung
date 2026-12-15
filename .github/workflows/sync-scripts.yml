@@ -1,0 +1,42 @@
+# sync-scripts.yml — keep a module's synced files current with the module template
+#
+# Purpose:   "Use this template" copies everything once and nothing updates it,
+#            so every module's tooling, Dependabot configuration and dev
+#            container drift from mii-kds-module-template. This caller runs the
+#            reusable ci_sync_scripts.yml, which refreshes the files of the class
+#            "synced" (ADR 0016: scripts/, .github/dependabot.yml, .devcontainer/)
+#            from the latest template release and opens a PR when they drift,
+#            and fails a PR whose copy is stale. The steps live in the template,
+#            not here: a workflow cannot be synced, so fixes arrive with the pin.
+#            The first run needs only this caller: it fetches
+#            scripts/sync-scripts.sh itself.
+# Triggers:  weekly schedule (Mondays 05:30 UTC), manual workflow_dispatch, and
+#            pull_request (drift CHECK only — never writes on a PR).
+# Toggle:    vars.ENABLE_SCRIPT_SYNC — ON by default; set the repo variable to
+#            'false' to disable (jobs then skip, which is expected, not an error).
+#            vars.ENABLE_DEPENDABOT_SYNC / vars.ENABLE_DEVCONTAINER_SYNC = 'false'
+#            leave those files alone. The integration branch is the
+#            target-branch in .github/dependabot.yml (docs/workflows.md).
+# Pin:       a commit SHA of mii-kds-module-template, raised by Dependabot
+#            (group mii-kds-module-template*, ADR 0006).
+# Scope:     skipped in the template repository itself (its files ARE the source).
+# Gated:     never auto-merges. Drift always lands as a reviewable PR.
+name: Sync template scripts
+
+on:
+  schedule:
+    - cron: "30 5 * * 1" # Mondays 05:30 UTC
+  workflow_dispatch:
+  pull_request: # every pull request, whatever branch the module integrates on
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-scripts
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_sync_scripts.yml@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
