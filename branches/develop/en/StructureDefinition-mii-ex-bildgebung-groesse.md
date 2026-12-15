@@ -4,13 +4,13 @@
 
 **Context of Use**
 
-This extension records the patient’s height. This attribute is intended to carry the value from the corresponding DICOM tag (Patient’s Size [0010,1020]).
+This extension records the patient's height. This attribute is intended to carry the value from the corresponding DICOM tag (Patient's Size [0010,1020]).
 
 -------
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Examples of ImagingStudy resources with the extension for patient height:
 

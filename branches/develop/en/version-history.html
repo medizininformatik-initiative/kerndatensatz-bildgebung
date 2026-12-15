@@ -407,14 +407,14 @@ changelog explains <em>why</em> and <em>what to do</em>, the comparison shows <e
 changed</em>.</p>
 
 <p><strong>Where it lives.</strong> The report is part of the published site itself:
-<code class="language-plaintext highlighter-rouge">comparison-v&lt;previous&gt;/index.html</code> next to the guide’s pages, linked from the
+<code class="language-plaintext highlighter-rouge">comparison-v&lt;previous&gt;/index.html</code> next to the guide's pages, linked from the
 QA report. The index lists the compared artifact pairs; each pair links a
 detail page with three views — the <strong>difference</strong> analysis (what changed
 element by element), the <strong>union</strong> (everything either version allows) and the
 <strong>intersection</strong> (only what both versions allow).</p>
 
-<p><strong>How it is performed.</strong> The IG Publisher’s previous-version comparator loads
-the previous release’s package, pairs every profile, value set and code
+<p><strong>How it is performed.</strong> The IG Publisher's previous-version comparator loads
+the previous release's package, pairs every profile, value set and code
 system with its counterpart by canonical URL, compares the pairs, and renders
 the report into the build output — so it publishes with the site, with no
 extra deployment step. It is enabled by the <code class="language-plaintext highlighter-rouge">version-comparison</code> parameter — an official IG
@@ -425,12 +425,12 @@ setup and its two prerequisites: a publication history at the canonical, and
 a loadable previous package). Absent, it defaults to <code class="language-plaintext highlighter-rouge">{last}</code>; the value
 <code class="language-plaintext highlighter-rouge">n/a</code> is the documented way to switch the comparison off.</p>
 
-<p><strong>The demonstration below</strong> (this template repository’s preview only) shows
+<p><strong>The demonstration below</strong> (this template repository's preview only) shows
 the same kind of report before any formal publication exists: the build
-compares itself against the previous <code class="language-plaintext highlighter-rouge">dev</code> preview using the FHIR validator’s
+compares itself against the previous <code class="language-plaintext highlighter-rouge">dev</code> preview using the FHIR validator's
 <code class="language-plaintext highlighter-rouge">-compare</code> command and publishes the result at <code class="language-plaintext highlighter-rouge">comparison-demo/index.html</code>.
 The repository variable <code class="language-plaintext highlighter-rouge">ENABLE_VERSION_COMPARISON=false</code> switches the whole
-feature off — the publisher’s comparison in every build workflow and this
+feature off — the publisher's comparison in every build workflow and this
 demonstration alike; a created module never renders the demonstration.</p>
 
 
@@ -461,7 +461,7 @@ demonstration alike; a created module never renders the demonstration.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-15 09:20:00 +0000">
+  <span title="2026-12-15 11:50:00 +0000">
     2026-12-15
   </span>
 

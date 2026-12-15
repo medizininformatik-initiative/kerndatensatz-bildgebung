@@ -2,7 +2,7 @@
 
 ## Profiles
 
-This page lists the FHIR profiles of the **Bildgebung** module. The module’s extensions are listed on the [Extensions](extensions.md) page; the complete, automatically generated list of all artifacts can be found in the [artifact overview](artifacts.md).
+This page lists the FHIR profiles of the **Bildgebung** module. The module's extensions are listed on the [Extensions](extensions.md) page; the complete, automatically generated list of all artifacts can be found in the [artifact overview](artifacts.md).
 
 Where possible, the Core Dataset specifications build on international standards and terminologies — in particular the [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html). Adaptation to the general conditions of the German healthcare system is achieved by using the [German base profiles](https://simplifier.net/basisprofil-de-r4) of HL7 Germany.
 

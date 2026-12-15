@@ -68,14 +68,14 @@ Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue ode
 * Hinzufügen von burnedinAnnotation in der Instanzdetails-Extension
  
 * Anpassungen für eine bessere Abbildung im FDPG: 
-* Kardinalität für Codes in DiagnosticReport.conclusionCode.coding eingeschränkt auf “0..1”
-* Kardinalität für DiagnosticReport.code.coding für Loinc und Diagnostic-Service-Section eingeschränkt auf “0..1”
-* Kardinalität für ContrastBolus in ContrastAdministration-Extension eingeschränkt auf “1..1”
+* Kardinalität für Codes in DiagnosticReport.conclusionCode.coding eingeschränkt auf "0..1"
+* Kardinalität für DiagnosticReport.code.coding für Loinc und Diagnostic-Service-Section eingeschränkt auf "0..1"
+* Kardinalität für ContrastBolus in ContrastAdministration-Extension eingeschränkt auf "1..1"
 * Festlegung von Codes für Kategorien, Codes und BodySite in den Profilen
-* Kardinalität für Value in Observation eingeschränkt auf “1..1”
+* Kardinalität für Value in Observation eingeschränkt auf "1..1"
 * Übersetzungen für Terminologien für FDPG-Darstellung
 * Neue ValueSets für ServiceRequest, DiagnosticReport, Observation
-* ValueSets-Binding für alle ValueSets auf “required” gesetzt
+* ValueSets-Binding für alle ValueSets auf "required" gesetzt
  
 * Fehlerbehebung: 
 * Fehlerbehebung in Slicing-Discriminator in Instanzdetails-Extension

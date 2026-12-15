@@ -19,5 +19,5 @@ Der DICOM-Standard definiert zum Teil für bestimmte Tags eigene Value Sets, wel
 * Radionuklid NM: [https://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_18.html](https://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_18.html)
 * Skalierungseinheit: [http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_84.html](http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_84.html)
 
-Für Tags mit “enumerated values”, für die das DICOM-Package keine Codes definiert, hat das Modul eigene CodeSysteme samt zugehörigen ValueSets angelegt — siehe die [CodeSysteme-Seite](code-systems.md).
+Für Tags mit "enumerated values", für die das DICOM-Package keine Codes definiert, hat das Modul eigene CodeSysteme samt zugehörigen ValueSets angelegt — siehe die [CodeSysteme-Seite](code-systems.md).
 

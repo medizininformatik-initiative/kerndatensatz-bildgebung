@@ -18,7 +18,7 @@ Relevant DICOM tags:
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Example of an ImagingStudy resource with the extension for X-ray metadata, including the modality-independent extensions for contrast media, instance details and device manufacturer:
 

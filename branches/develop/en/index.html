@@ -387,14 +387,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#introduction" id="markdown-toc-introduction">Introduction</a></li>
-  <li><a href="#module-description" id="markdown-toc-module-description">Module description</a>    <ul>
-      <li><a href="#submodules" id="markdown-toc-submodules">Submodules</a>        <ul>
-          <li><a href="#submodule-metadata" id="markdown-toc-submodule-metadata">Submodule “Metadata”</a></li>
-          <li><a href="#submodule-diagnostic-report" id="markdown-toc-submodule-diagnostic-report">Submodule “Diagnostic report”</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
+  <li><a href="#module-description" id="markdown-toc-module-description">Module description</a></li>
   <li><a href="#target-audience" id="markdown-toc-target-audience">Target audience</a></li>
   <li><a href="#contents" id="markdown-toc-contents">Contents</a></li>
   <li><a href="#related-guides" id="markdown-toc-related-guides">Related guides</a></li>
@@ -413,7 +406,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>This specification describes the FHIR representation of the Core Dataset (CDS)
 module <strong>Bildgebung</strong> (Imaging) of the Medical Informatics Initiative (MII).
-It covers the module’s use cases and the associated FHIR profiles, extensions
+It covers the module's use cases and the associated FHIR profiles, extensions
 and terminology resources in their normative form. The MII Core Dataset enables
 the standardized secondary use of routine clinical data for medical research.</p>
 
@@ -469,7 +462,7 @@ available data, both submodules need to be used. In principle, however, the
 submodules can also be implemented independently of each other if only one data
 source (e.g. the RIS) has been connected at a given site so far.</p>
 
-<h5 id="submodule-metadata">Submodule “Metadata”</h5>
+<h5 id="submodule-metadata">Submodule "Metadata"</h5>
 
 <p>For modelling purposes, the ImagingStudy was structured into three levels:</p>
 
@@ -510,7 +503,7 @@ series level are entirely optional, so that only the study-level attributes may
 be filled. However, filling the two lower levels as well is recommended where
 possible, to obtain a comprehensive picture of the represented imaging studies.</p>
 
-<h5 id="submodule-diagnostic-report">Submodule “Diagnostic report”</h5>
+<h5 id="submodule-diagnostic-report">Submodule "Diagnostic report"</h5>
 
 <p>The report submodule considers two perspectives whose common element is the
 diagnostic report:</p>
@@ -543,7 +536,7 @@ growth of a tumour).</p>
 
 <p>If the reading follows a predefined algorithm, this can be stated as a reading
 procedure. Every report contains a reference to the underlying images, which
-are represented as a study (cf. submodule “Metadata”).</p>
+are represented as a study (cf. submodule "Metadata").</p>
 
 <h3 id="target-audience">Target audience</h3>
 
@@ -600,7 +593,7 @@ Interoperability Forum and the Technical Committees of HL7 Germany e. V.</p>
 </ul>
 
 <p>Questions about this publication can be asked at any time on
-<a href="https://chat.fhir.org/">chat.fhir.org</a> in the stream ‘german/mi-initiative’.</p>
+<a href="https://chat.fhir.org/">chat.fhir.org</a> in the stream 'german/mi-initiative'.</p>
 
 <p>Comments and criticism are welcome as issues on
 <a href="https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/issues">GitHub</a>.</p>
@@ -676,7 +669,7 @@ the content of this specification.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-15 09:20:00 +0000">
+  <span title="2026-12-15 11:50:00 +0000">
     2026-12-15
   </span>
 

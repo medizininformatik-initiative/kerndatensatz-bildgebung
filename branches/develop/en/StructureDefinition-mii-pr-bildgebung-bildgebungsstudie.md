@@ -44,7 +44,7 @@ The mapping of the dataset elements to this profile is documented in the [Logica
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Examples of ImagingStudy resources of different modalities:
 
