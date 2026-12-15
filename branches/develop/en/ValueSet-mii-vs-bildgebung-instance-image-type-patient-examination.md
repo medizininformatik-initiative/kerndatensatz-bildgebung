@@ -1,18 +1,6 @@
 # MII VS Bildgebung Instance Image Type Patient Examination - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Bildgebung Instance Image Type Patient Examination**
-
 ## ValueSet: MII VS Bildgebung Instance Image Type Patient Examination 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-patient-examination | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Instance_Image_Type_Patient_Examination |
-
- 
-Import the ValueSet for Instance Image Type Examination 
 
  **References** 
 

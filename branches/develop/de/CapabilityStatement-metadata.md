@@ -1,18 +1,6 @@
 # MII CPS Bildgebung CapabilityStatement - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Bildgebung CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Bildgebung CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_CPS_Bildgebung_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Bildgebung der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../metadata.openapi.json) | [Download](../metadata.openapi.json) 
 

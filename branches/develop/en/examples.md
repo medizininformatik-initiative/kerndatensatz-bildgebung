@@ -1,8 +1,5 @@
 # Examples - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This page lists the example instances of the **Bildgebung** module. The complete, automatically generated list of all examples can be found in the [artifact overview](artifacts.md) (section **Example Instances**).

@@ -1,9 +1,5 @@
 # MII Example Bildgebung Imaging Study PT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Imaging Study PT**
-
 ## Beispiel ImagingStudy: MII Example Bildgebung Imaging Study PT
 
 -------

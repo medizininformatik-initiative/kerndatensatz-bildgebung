@@ -1,18 +1,6 @@
 # MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Konstrastmittelgabe**
-
 ## Ressourcenprofil: MII PR Bildgebung Konstrastmittelgabe 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Kontrastmittelgabe |
-
- 
-Beschreibt die Kontrastmittelgabe 
 
 Diese MedicationAdministration-Ressource wird verwendet, um die Gabe von Kontrastmittel aus dem RIS über die Bildgebungsprozedur zu erfassen. Dies ist eine Alternative zur Darstellung über die ImagingStudy aus den DICOM-Metadaten.
 

@@ -1,9 +1,5 @@
 # MII Example Bildgebung Practitioner - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Practitioner**
-
 ## Beispiel Practitioner: MII Example Bildgebung Practitioner
 
 -------

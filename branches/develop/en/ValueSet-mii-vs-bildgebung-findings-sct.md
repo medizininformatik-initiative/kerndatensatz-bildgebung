@@ -1,19 +1,6 @@
 # MII VS Bildgebung Findings SCT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Bildgebung Findings SCT**
-
 ## ValueSet: MII VS Bildgebung Findings SCT 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-findings-sct | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Findings_SCT |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Import the ValueSet for Diagnostic Reports and Service Request 
 
  **References** 
 

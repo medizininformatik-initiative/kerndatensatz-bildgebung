@@ -1,18 +1,6 @@
 # MII VS Bildgebung Instance Image Type NM - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung Instance Image Type NM**
-
 ## ValueSet: MII VS Bildgebung Instance Image Type NM 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-nm | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_Instance_Image_Type_NM |
-
- 
-Import the ValueSet for Instance Image Type NM 
 
  **References** 
 

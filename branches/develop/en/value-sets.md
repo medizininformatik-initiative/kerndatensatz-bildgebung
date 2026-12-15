@@ -1,8 +1,5 @@
 # Value Sets - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Value Sets**
-
 ## Value Sets
 
 This page describes the ValueSets of the **Bildgebung** module. The complete, automatically generated list of all ValueSets can be found in the [artifact overview](artifacts.md).

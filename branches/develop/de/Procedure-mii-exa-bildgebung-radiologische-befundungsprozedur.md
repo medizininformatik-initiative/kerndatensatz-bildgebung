@@ -1,9 +1,5 @@
 # MII Example Bildgebung ReadProcedure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung ReadProcedure**
-
 ## Beispiel Procedure: MII Example Bildgebung ReadProcedure
 
 -------

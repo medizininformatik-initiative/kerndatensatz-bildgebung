@@ -1,9 +1,5 @@
 # MII Example Bildgebung Service Request - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Service Request**
-
 ## Beispiel ServiceRequest: MII Example Bildgebung Service Request
 
 -------

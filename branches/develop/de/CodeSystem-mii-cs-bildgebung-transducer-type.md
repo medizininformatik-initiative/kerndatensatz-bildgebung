@@ -1,18 +1,6 @@
 # MII CS Bildgebung Transducer Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Bildgebung Transducer Type**
-
 ## CodeSystem: MII CS Bildgebung Transducer Type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-transducer-type | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_CS_Bildgebung_Transducer_Type |
-
- 
-Schallkopftyp für US Untersuchungen 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

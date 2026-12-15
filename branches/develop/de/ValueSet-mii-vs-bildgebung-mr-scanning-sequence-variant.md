@@ -1,18 +1,6 @@
 # MII VS Bildgebung Imaging Study MR Scanning Sequence Variant - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung Imaging Study MR Scanning Sequence Variant**
-
 ## ValueSet: MII VS Bildgebung Imaging Study MR Scanning Sequence Variant 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-mr-scanning-sequence-variant | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_MR_Scanning_Sequence_Variant |
-
- 
-Import the ValueSet for MR Scanning Sequence Variant 
 
  **References** 
 

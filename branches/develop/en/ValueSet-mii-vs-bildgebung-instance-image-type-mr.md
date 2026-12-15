@@ -1,18 +1,6 @@
 # MII VS Bildgebung Instance Image Type MR - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Bildgebung Instance Image Type MR**
-
 ## ValueSet: MII VS Bildgebung Instance Image Type MR 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-mr | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Instance_Image_Type_MR |
-
- 
-Import the ValueSet for Instance Image Type MR 
 
  **References** 
 

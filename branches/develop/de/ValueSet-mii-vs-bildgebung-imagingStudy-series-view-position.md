@@ -1,19 +1,6 @@
 # MII VS Bildgebung ImagingStudy-Series View Position - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung ImagingStudy-Series View Position**
-
 ## ValueSet: MII VS Bildgebung ImagingStudy-Series View Position 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-imagingStudy-series-view-position | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_ImagingStudy_Series_View_Position |
-| **Copyright/Rechtliches**: This value set includes content from DICOM (https://www.dicomstandard.org/). DICOM® is the registered trademark of the National Electrical Manufacturers Association (NEMA) for its Standards publications relating to digital communications of medical information. | |
-
- 
-Import the ValueSets for view position in MG and DX/CR series 
 
  **References** 
 

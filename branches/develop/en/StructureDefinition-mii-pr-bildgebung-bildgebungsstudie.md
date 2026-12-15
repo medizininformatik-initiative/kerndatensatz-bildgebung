@@ -1,18 +1,6 @@
 # MII PR Bildgebung Bildgebungsstudie - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Bildgebungsstudie**
-
 ## Resource Profile: MII PR Bildgebung Bildgebungsstudie 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Bildgebungsstudie |
-
- 
-The profile describes the metadata of an DICOM imaging study. 
 
 The ImagingStudy profile is used to record imaging studies in a structured way and to represent the associated DICOM header data. This profile enables the creation of a study consisting of several DICOM series, which in turn consist of several instances (image slices). When a series is created, extensions can be selected that describe the underlying modality of the series in more detail.
 
@@ -56,7 +44,7 @@ The mapping of the dataset elements to this profile is documented in the [Logica
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Examples of ImagingStudy resources of different modalities:
 
@@ -78,7 +66,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

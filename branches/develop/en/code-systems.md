@@ -1,8 +1,5 @@
 # Code Systems - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 This page describes the terminologies used by the **Bildgebung** module and the code systems the module defines. The complete, automatically generated list of all code systems can be found in the [artifact overview](artifacts.md).

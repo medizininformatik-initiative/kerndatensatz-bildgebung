@@ -1,18 +1,6 @@
 # MII PR Bildgebung Anforderung Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Anforderung Bildgebung**
-
 ## Resource Profile: MII PR Bildgebung Anforderung Bildgebung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Anforderung_Bildgebung |
-
- 
-The profile describes a service request. 
 
 This ServiceRequest resource is used to record a request for an imaging procedure. It serves as the starting point for a diagnostic report and likewise for the acquisition of an imaging study.
 
@@ -38,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

@@ -1,17 +1,6 @@
 # MII EX Bildgebung Schichtdicke - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Bildgebung Schichtdicke**
-
 ## Extension: MII_EX_ImagingStudy 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-schichtdicke | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_EX_Bildgebung_Schichtdicke |
-
-The extension allows specifying the slice thickness at the series level instead of the individual values at instance level.
 
 **Context of Use**
 
@@ -25,7 +14,7 @@ Relevant DICOM tags:
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Examples of ImagingStudy resources with the extension for the slice thickness of a series:
 
@@ -42,7 +31,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

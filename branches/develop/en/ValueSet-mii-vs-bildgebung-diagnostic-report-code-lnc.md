@@ -1,19 +1,6 @@
 # MII VS Bildgebung DiagnosticReport Code Loinc - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Bildgebung DiagnosticReport Code Loinc**
-
 ## ValueSet: MII VS Bildgebung DiagnosticReport Code Loinc 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-diagnostic-report-code-lnc | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_VS_Bildgebung_Diagnostic_Report_Code_LNC |
-| **Copyright/Legal**: This material contains content from LOINC (http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc) | |
-
- 
-Import the ValueSet for Diagnostic Reports 
 
  **References** 
 

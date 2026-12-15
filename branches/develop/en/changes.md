@@ -1,8 +1,5 @@
 # Changelog - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Changelog**
-
 ## Changelog
 
 This page records the changes between the released versions of the **Bildgebung (Imaging)** module, newest version first. It follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the KDS calendar versioning scheme described on the [Versioning](version-history.md) page.
@@ -69,14 +66,14 @@ Leave out the categories with nothing to report. Where a change is driven by an 
 * added burnedInAnnotation to the instance-details extension
  
 * Adjustments for a better representation in the FDPG: 
-* cardinality of codes in DiagnosticReport.conclusionCode.coding restricted to "0..1"
-* cardinality of DiagnosticReport.code.coding for LOINC and Diagnostic Service Section restricted to "0..1"
-* cardinality of ContrastBolus in the ContrastAdministration extension restricted to "1..1"
+* cardinality of codes in DiagnosticReport.conclusionCode.coding restricted to “0..1”
+* cardinality of DiagnosticReport.code.coding for LOINC and Diagnostic Service Section restricted to “0..1”
+* cardinality of ContrastBolus in the ContrastAdministration extension restricted to “1..1”
 * fixed codes for categories, codes and bodySite in the profiles
-* cardinality of value in Observation restricted to "1..1"
+* cardinality of value in Observation restricted to “1..1”
 * translations of terminologies for the FDPG display
 * new ValueSets for ServiceRequest, DiagnosticReport, Observation
-* ValueSet binding set to "required" for all ValueSets
+* ValueSet binding set to “required” for all ValueSets
  
 * Bug fixes: 
 * fixed the slicing discriminator in the instance-details extension

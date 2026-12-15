@@ -1,18 +1,6 @@
 # MII PR Bildgebung Bildgebungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Bildgebungsprozedur**
-
 ## Ressourcenprofil: MII PR Bildgebung Bildgebungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Bildgebungsprozedur |
-
- 
-Darstellung der Befundungsprozedur 
 
 Diese Procedure-Ressource wird verwendet, um die Bildgebungsprozedur zu erfassen. Diese bietet die Möglichkeit die Kontrastmittelgabe sowohl mit dem Befund als auch mit den DICOM-Metadaten zu verwenden.
 

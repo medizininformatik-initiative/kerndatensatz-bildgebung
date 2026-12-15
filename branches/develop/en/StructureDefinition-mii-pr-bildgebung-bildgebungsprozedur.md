@@ -1,18 +1,6 @@
 # MII PR Bildgebung Bildgebungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Bildgebungsprozedur**
-
 ## Resource Profile: MII PR Bildgebung Bildgebungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Bildgebungsprozedur |
-
- 
-The profile describes a advisory for medical care. 
 
 This Procedure resource is used to record the imaging procedure. It offers the possibility to use the contrast administration both with the diagnostic report and with the DICOM metadata.
 
@@ -37,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

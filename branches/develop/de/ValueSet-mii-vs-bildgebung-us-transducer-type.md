@@ -1,18 +1,6 @@
 # MII VS Bildgebung Imaging Study US Transducer Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung Imaging Study US Transducer Type**
-
 ## ValueSet: MII VS Bildgebung Imaging Study US Transducer Type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-us-transducer-type | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_US_Transducer_Type |
-
- 
-Import the ValueSet for US Transducer Type 
 
  **References** 
 

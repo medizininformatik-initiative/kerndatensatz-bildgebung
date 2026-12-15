@@ -1,9 +1,5 @@
 # MII Example Bildgebung Radiologische Beobachtung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Radiologische Beobachtung**
-
 ## Beispiel Observation: MII Example Bildgebung Radiologische Beobachtung
 
 -------

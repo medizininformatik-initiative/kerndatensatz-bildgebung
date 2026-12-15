@@ -1,18 +1,6 @@
 # MII VS Bildgebung Instance Image Type CT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung Instance Image Type CT**
-
 ## ValueSet: MII VS Bildgebung Instance Image Type CT 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-instance-image-type-ct | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_Instance_Image_Type_CT |
-
- 
-Import the ValueSet for Instance Image Type CT 
 
  **References** 
 

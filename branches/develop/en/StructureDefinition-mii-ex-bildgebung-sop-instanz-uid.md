@@ -1,17 +1,6 @@
 # MII EX Bildgebung SOPInstanz - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Bildgebung SOPInstanz**
-
 ## Extension: MII EX Imaging SOPInstance 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-sop-instanz-uid | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_EX_Bildgebung_SOP_Instanz_UID |
-
-The extension allows specifying the reason for the imaging procedure from the corresponding DICOM tag at the study level.
 
 **Context of Use**
 
@@ -36,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

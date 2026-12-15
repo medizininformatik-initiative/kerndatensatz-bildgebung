@@ -1,9 +1,5 @@
 # MII Example Bildgebung Imaging Study MR - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Imaging Study MR**
-
 ## Example ImagingStudy: MII Example Bildgebung Imaging Study MR
 
 -------

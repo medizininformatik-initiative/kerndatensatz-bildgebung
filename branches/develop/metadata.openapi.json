@@ -1419,14 +1419,16 @@
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "Suchparameter für ImagingStudy.Extension.Bodyweight"
           },
           {
             "name": "body-height",
             "in": "query",
             "schema": {
               "type": "string"
-            }
+            },
+            "description": "Suchparameter für ImagingStudy.Extension.Bodyheight"
           },
           {
             "name": "status",
@@ -1723,7 +1725,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "ImagingStudy.series.extension.ultrasoundPresent"
+            "description": "ImagingStudy.series.extension.ultrasoundColor"
           },
           {
             "name": "contrast-bolus",

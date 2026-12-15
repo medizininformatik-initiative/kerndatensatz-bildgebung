@@ -1,18 +1,6 @@
 # MII PR Bildgebung Behandlungsempfehlung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Behandlungsempfehlung**
-
 ## Ressourcenprofil: MII PR Bildgebung Behandlungsempfehlung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-behandlungsempfehlung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Behandlungsempfehlung |
-
- 
-Empfehlung zur Behandlung 
 
 Diese CarePlan-Ressource wird verwendet, um Behandlungsempfehlungen zu erfassen.
 

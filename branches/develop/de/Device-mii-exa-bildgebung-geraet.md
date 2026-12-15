@@ -1,9 +1,5 @@
 # MII Example Bildgebung Device - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Device**
-
 ## Beispiel Device: MII Example Bildgebung Device
 
 -------

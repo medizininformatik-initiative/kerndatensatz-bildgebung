@@ -1,18 +1,6 @@
 # MII PR Bildgebung Gerät - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Gerät**
-
 ## Ressourcenprofil: MII PR Bildgebung Gerät 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Geraet |
-
- 
-Darstellung des Bildgebungsgerät 
 
 Diese Device-Ressource wird verwendet, um das verwendete Gerät der Bildgebungsserie zu erfassen.
 

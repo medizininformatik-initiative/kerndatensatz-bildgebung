@@ -1,14 +1,6 @@
 # Startseite - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
-
 ## Startseite
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_IG_Bildgebung |
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
@@ -33,7 +25,7 @@ Die medizinische Bildgebung spielt eine zentrale Rolle in der klinischen Praxis 
 
 Grob lässt sich das gesamte Kerndatensatzmodul **Bildgebung** in zwei Teilmodule aufteilen: die ImagingStudy mit Informationen aus dem DICOM-Header und die Abbildung des radiologischen Befundberichts über den DiagnosticReport. Beide Teilmodule ergänzen sich in der Abbildung ihrer Datenelemente und wurden kongruent aufeinander abgestimmt. Um einen Gesamtüberblick über die vorliegende Datenlage zu bekommen, ist die Nutzung beider Teilmodule erforderlich. Theoretisch ist es aber auch möglich, die Teilmodule getrennt voneinander zu implementieren, falls am gegebenen Standort bisher nur eine Datenquelle (z.B. RIS) erschlossen wurde.
 
-##### Teilmodul „Metadaten"
+##### Teilmodul „Metadaten”
 
 Zur Modellierung wurde die ImagingStudy analog in drei Teilmodule strukturiert:
 
@@ -54,7 +46,7 @@ Im Moment werden diese acht Modalitäten (MR, CT, DX, CR, MG, US, NM und PT) im 
 
 Die Originalnamen der Elemente aus dem FHIR Profil wurden ins Deutsche übersetzt und ggf. zur besseren Lesbarkeit angepasst. Die Instanzebene sowie auch die Serienebene sind komplett optional, sodass auch nur die Attribute auf Studienebene befüllt werden können. Allerdings wird empfohlen, wenn möglich, auch die beiden unteren Ebenen zu befüllen, um ein umfassendes Bild der abgebildeten Bildgebungsstudien zu erhalten.
 
-##### Teilmodul „Befundbericht"
+##### Teilmodul „Befundbericht”
 
 Das Teilmodul zum Befund berücksichtigt zwei Perspektiven, deren gemeinsames Element der Befundbericht ist:
 
@@ -67,7 +59,7 @@ In der ersten Version des Kerndatensatzmoduls gibt es noch keine festgelegten Vo
 
 Das zentrale Element des Teilmoduls ist der Befundbericht. Dieser bildet den Rahmen für die Informationen des Befundes, die entweder als semistrukturiertes Dokument (in Abschnitte gegliederter Freitext), als strukturierte Beobachtung oder als Kombination aus beidem abgebildet werden können. Die Modellierung einer Körperstruktur (z. B. ein beobachteter Tumor) erlaubt die direkte Beobachtung eines Verlaufs (z. B. Wachstum eines Tumors).
 
-Wenn die Befundung einem vorgegebenen Algorithmus folgt, kann dies als Befundungsprozedur angegeben werden. Jeder Befund enthält eine Referenz auf die zugrunde liegenden Bilder, die als Studie dargestellt werden (vgl. Teilmodul „Metadaten").
+Wenn die Befundung einem vorgegebenen Algorithmus folgt, kann dies als Befundungsprozedur angegeben werden. Jeder Befund enthält eine Referenz auf die zugrunde liegenden Bilder, die als Studie dargestellt werden (vgl. Teilmodul „Metadaten”).
 
 ### Zielgruppen
 
@@ -103,9 +95,9 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
 * Franziska Klepka, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
 
-Fragen zu der vorliegenden Publikation können jederzeit unter [chat.fhir.org](https://chat.fhir.org/) im Stream 'german/mi-initiative' gestellt werden.
+Fragen zu der vorliegenden Publikation können jederzeit unter [chat.fhir.org](https://chat.fhir.org/) im Stream ‘german/mi-initiative’ gestellt werden.
 
-Anmerkungen und Kritik werden in Form von 'Issues' auf [GitHub](https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/issues) gern entgegengenommen.
+Anmerkungen und Kritik werden in Form von ‘Issues’ auf [GitHub](https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/issues) gern entgegengenommen.
 
 ### Autoren (in alphabetischer Reihenfolge)
 

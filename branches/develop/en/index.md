@@ -1,18 +1,10 @@
 # Home - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_IG_Bildgebung |
 
 ### Introduction
 
-This specification describes the FHIR representation of the Core Dataset (CDS) module **Bildgebung** (Imaging) of the Medical Informatics Initiative (MII). It covers the module's use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
+This specification describes the FHIR representation of the Core Dataset (CDS) module **Bildgebung** (Imaging) of the Medical Informatics Initiative (MII). It covers the module’s use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
 
 | | |
 | :--- | :--- |
@@ -31,7 +23,7 @@ Medical imaging plays a central role in clinical practice for the diagnosis, the
 
 Broadly, the entire Core Dataset module **Bildgebung** can be divided into two submodules: the ImagingStudy with information from the DICOM header, and the representation of the radiological diagnostic report via the DiagnosticReport. Both submodules complement each other in the representation of their data elements and were aligned congruently. To obtain a complete picture of the available data, both submodules need to be used. In principle, however, the submodules can also be implemented independently of each other if only one data source (e.g. the RIS) has been connected at a given site so far.
 
-##### Submodule "Metadata"
+##### Submodule “Metadata”
 
 For modelling purposes, the ImagingStudy was structured into three levels:
 
@@ -52,7 +44,7 @@ At present these eight modalities (MR, CT, DX, CR, MG, US, NM and PT) are covere
 
 The original element names from the FHIR profile were translated into German and, where necessary, adapted for readability. The instance level and the series level are entirely optional, so that only the study-level attributes may be filled. However, filling the two lower levels as well is recommended where possible, to obtain a comprehensive picture of the represented imaging studies.
 
-##### Submodule "Diagnostic report"
+##### Submodule “Diagnostic report”
 
 The report submodule considers two perspectives whose common element is the diagnostic report:
 
@@ -65,7 +57,7 @@ In the first version of the Core Dataset module there are no fixed rules yet for
 
 The central element of the submodule is the diagnostic report. It forms the frame for the information of the finding, which can be represented either as a semi-structured document (free text organized into sections), as structured observations, or as a combination of both. Modelling a body structure (e.g. an observed tumour) allows the direct observation of a course over time (e.g. growth of a tumour).
 
-If the reading follows a predefined algorithm, this can be stated as a reading procedure. Every report contains a reference to the underlying images, which are represented as a study (cf. submodule "Metadata").
+If the reading follows a predefined algorithm, this can be stated as a reading procedure. Every report contains a reference to the underlying images, which are represented as a study (cf. submodule “Metadata”).
 
 ### Target audience
 
@@ -101,7 +93,7 @@ This guide was produced within the Medical Informatics Initiative and is, per it
 * Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
 * Franziska Klepka, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
 
-Questions about this publication can be asked at any time on [chat.fhir.org](https://chat.fhir.org/) in the stream 'german/mi-initiative'.
+Questions about this publication can be asked at any time on [chat.fhir.org](https://chat.fhir.org/) in the stream ‘german/mi-initiative’.
 
 Comments and criticism are welcome as issues on [GitHub](https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/issues).
 

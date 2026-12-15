@@ -1,18 +1,6 @@
 # MII PR Bildgebung Radiologische Befundungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Radiologische Befundungsprozedur**
-
 ## Ressourcenprofil: MII PR Bildgebung Radiologische Befundungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Radiologische_Befundungsprozedur |
-
- 
-BEschreibt eine Befundungsprozedur 
 
 Diese Procedure-Ressource wird verwendet, um eine Befundungsprozedur zu erfassen. Hier wird festgelegt, dass es sich um eine rein radiologische Befundungsprozedur handelt.
 

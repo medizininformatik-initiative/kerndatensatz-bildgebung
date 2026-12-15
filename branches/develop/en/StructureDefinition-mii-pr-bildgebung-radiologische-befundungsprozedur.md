@@ -1,18 +1,6 @@
 # MII PR Bildgebung Radiologische Befundungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Radiologische Befundungsprozedur**
-
 ## Resource Profile: MII PR Bildgebung Radiologische Befundungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Radiologische_Befundungsprozedur |
-
- 
-This FHIR resource profile specifically characterizes the radiological reading process. 
 
 This Procedure resource is used to record a reading (reporting) procedure. Here it is specified that this is a purely radiological reading procedure.
 
@@ -38,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

@@ -1,18 +1,6 @@
 # MII PR Bildgebung Körperstruktur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Körperstruktur**
-
 ## Resource Profile: MII PR Bildgebung Körperstruktur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-koerperstruktur | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Koerperstruktur |
-
- 
-The profile describes the examined body structure in morphology and location. 
 
 This BodyStructure resource is used to represent, in coded form, the body structure that is assessed in an Observation resource. It is subdivided into morphology, location and position within the body. However, the code system underlying locationQualifier in R4 is not yet sufficiently granular to express an exact position.
 
@@ -37,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

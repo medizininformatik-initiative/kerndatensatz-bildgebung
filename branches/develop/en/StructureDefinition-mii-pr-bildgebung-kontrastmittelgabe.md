@@ -1,18 +1,6 @@
 # MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Konstrastmittelgabe**
-
 ## Resource Profile: MII PR Bildgebung Konstrastmittelgabe 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Kontrastmittelgabe |
-
- 
-The profile describes medication administration for contrastmedication. 
 
 This MedicationAdministration resource is used to record the administration of contrast media from the RIS via the imaging procedure. This is an alternative to the representation via the ImagingStudy from the DICOM metadata.
 
@@ -37,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

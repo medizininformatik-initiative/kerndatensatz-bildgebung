@@ -1,18 +1,6 @@
 # MII CS Bildgebung Series Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Bildgebung Series Type**
-
 ## CodeSystem: MII CS Bildgebung Series Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_CS_Bildgebung_Series_Type |
-
- 
-Codes for series Type in radiological images 
 
 This Code system is referenced in the definition of the following value sets:
 

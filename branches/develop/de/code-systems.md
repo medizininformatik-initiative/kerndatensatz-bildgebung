@@ -1,8 +1,5 @@
 # CodeSystems - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **CodeSystems**
-
 ## CodeSystems
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -15,7 +12,7 @@ Diese Seite beschreibt die im Modul **Bildgebung** verwendeten Terminologien und
 
 DICOM ist das führende Standardprotokoll für die Verwaltung und Übertragung medizinischer Bilddaten. Es wird zur Identifizierung und Übertragung von Bildstudien verwendet und bildet die Grundlage für die Daten, die in **ImagingStudy**-Profilen referenziert werden.
 
-Für folgende Tags wurden eigene Code-Systeme erstellt, um Tags mit "enumerated-values" abfragbar abbilden zu können:
+Für folgende Tags wurden eigene Code-Systeme erstellt, um Tags mit “enumerated-values” abfragbar abbilden zu können:
 
 ```
 (0018,0020) Scanning Sequence -> ImagingStudy-Extension MR scanningSequence

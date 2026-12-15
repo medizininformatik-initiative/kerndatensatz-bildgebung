@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 Technical guidance for DIC implementers of the **Bildgebung** module: the context within the overall project, the relations to other KDS modules, and the underlying standards and references.

@@ -1,18 +1,6 @@
 # MII PR Bildgebung Radiologischer Befund - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Radiologischer Befund**
-
 ## Resource Profile: MII PR Bildgebung Radiologischer Befund 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Radiologischer_Befund |
-
- 
-The profile describes a diagnostic report for a radiological image. 
 
 The DiagnosticReport for imaging procedures addresses the documentation of radiological reporting results. Different systems (RIS reporting modules, AI integrations, dedicated systems for structured reporting) deliver information at different levels of detail. This profile addresses these different levels of detail and offers modular stages that build on one another. Each stage adds further concepts and thus enables new fields of application, from routine care up to scientific analyses.
 
@@ -50,7 +38,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

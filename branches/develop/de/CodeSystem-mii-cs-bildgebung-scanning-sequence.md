@@ -1,18 +1,6 @@
 # MII CS Bildgebung Scanning Sequence - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Bildgebung Scanning Sequence**
-
 ## CodeSystem: MII CS Bildgebung Scanning Sequence 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_CS_Bildgebung_Scanning_Sequence |
-
- 
-Scanning Sequence für MR Untersuchungen 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

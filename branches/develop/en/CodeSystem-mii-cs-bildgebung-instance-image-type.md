@@ -1,18 +1,6 @@
 # MII CS Bildgebung Instance Image Type - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Bildgebung Instance Image Type**
-
 ## CodeSystem: MII CS Bildgebung Instance Image Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_CS_Bildgebung_Instance_Image_Type |
-
- 
-Codes for Image Type in radiological images 
 
 This Code system is referenced in the definition of the following value sets:
 

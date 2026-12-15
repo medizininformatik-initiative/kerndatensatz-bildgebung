@@ -1,14 +1,10 @@
 # UML Diagrams - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **UML Diagrams**
-
 ## UML Diagrams
 
 As a more abstract version of an information model, and to better illustrate the relationships between the domain concepts, a UML class diagram was created based on the specifications in ART-DECOR. Concepts represented as groups in ART-DECOR are modelled as separate classes with association relationships. This logical model serves only to represent the data elements and their descriptions. The data types and cardinalities used are not to be regarded as mandatory — they are conclusively defined by the FHIR profiles. The mapping of the FHIR elements to the ART-DECOR specification is described in the comment field in ART-DECOR. A deliberately generic representation of radiological reporting was chosen in order to be able to cover a broad spectrum of reporting guidelines and templates. To make the structure easier to follow, there are, in addition to the complete UML, two sections that look separately at the metadata and report parts.
 
-For better readability, the complete UML is also available [as an SVG](UML_Modul_Bildgebung.svg). For clarity, the references to the "Patient" resource were modelled only from the central profiles. Further references to it are described in the texts within the profiles and in the corresponding FHIR profiles.
+For better readability, the complete UML is also available [as an SVG](UML_Modul_Bildgebung.svg). For clarity, the references to the “Patient” resource were modelled only from the central profiles. Further references to it are described in the texts within the profiles and in the corresponding FHIR profiles.
 
 ![](UML_Modul_Bildgebung.svg)
 

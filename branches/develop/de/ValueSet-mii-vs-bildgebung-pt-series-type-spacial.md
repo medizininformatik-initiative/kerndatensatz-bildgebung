@@ -1,18 +1,6 @@
 # MII VS Bildgebung Imaging Study PT Series Type Spacial - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Bildgebung Imaging Study PT Series Type Spacial**
-
 ## ValueSet: MII VS Bildgebung Imaging Study PT Series Type Spacial 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-pt-series-type-spacial | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_VS_Bildgebung_PT_Series_Type_Spacial |
-
- 
-Import the ValueSet for PT Series Type Spacial 
 
  **References** 
 

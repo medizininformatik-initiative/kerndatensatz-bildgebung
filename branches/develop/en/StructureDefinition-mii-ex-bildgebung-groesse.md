@@ -1,27 +1,16 @@
 # MII EX Bildgebung Körpergröße - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Bildgebung Körpergröße**
-
 ## Extension: MII EX Imaging Patient Height 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_EX_Bildgebung_Groesse |
-
-The extension allows specifying the patient height from the corresponding DICOM tag [0010/1020] at the study level.
 
 **Context of Use**
 
-This extension records the patient's height. This attribute is intended to carry the value from the corresponding DICOM tag (Patient's Size [0010,1020]).
+This extension records the patient’s height. This attribute is intended to carry the value from the corresponding DICOM tag (Patient’s Size [0010,1020]).
 
 -------
 
 **Examples**
 
-**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the "series" or "instance" sequence is simply repeated for every series or instance and filled with the corresponding values.
+**Note:** For clarity, this example does not include all of the associated series and instances. In a real implementation, all series and instances belonging to the study are of course expected to be present in the resulting FHIR resource — the “series” or “instance” sequence is simply repeated for every series or instance and filled with the corresponding values.
 
 Examples of ImagingStudy resources with the extension for patient height:
 
@@ -44,7 +33,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

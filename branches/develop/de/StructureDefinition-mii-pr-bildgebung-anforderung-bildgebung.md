@@ -1,18 +1,6 @@
 # MII PR Bildgebung Anforderung Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Anforderung Bildgebung**
-
 ## Ressourcenprofil: MII PR Bildgebung Anforderung Bildgebung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Anforderung_Bildgebung |
-
- 
-Beschreibt die Anforderung einer Bildgebung 
 
 Diese ServiceRequest-Ressource wird verwendet, um eine Anforderung einer Bildgebung zu erfassen. Es dient als Ausgangslage für einen Befund und ebenfalls der Anfertigung einer Bildstudie.
 

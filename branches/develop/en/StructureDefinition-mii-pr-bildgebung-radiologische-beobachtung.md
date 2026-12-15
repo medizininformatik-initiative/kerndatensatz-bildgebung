@@ -1,18 +1,6 @@
 # MII PR Bildgebung Radiologische Beobachtung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Radiologische Beobachtung**
-
 ## Resource Profile: MII PR Bildgebung Radiologische Beobachtung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung | *Version*:2027.0.0 |
-| Active as of 2026-12-19 | *Computable Name*:MII_PR_Bildgebung_Radiologische_Beobachtung |
-
- 
-The profile describes a observation for radiological images. 
 
 This Observation resource is used to record a radiological observation. The resource is designed largely generically so that a wide variety of coded findings can be represented — for example a finding according to TNM. In R4 there is not yet a way to reference the examined body structure through a BodyStructure, which is why this capability was imported from R5. Furthermore, the resource was extended with the series and instance information from the imaging study, so that it can refer directly to the respective image.
 
@@ -38,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

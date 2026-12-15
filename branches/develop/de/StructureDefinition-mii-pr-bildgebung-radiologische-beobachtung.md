@@ -1,18 +1,6 @@
 # MII PR Bildgebung Radiologische Beobachtung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Radiologische Beobachtung**
-
 ## Ressourcenprofil: MII PR Bildgebung Radiologische Beobachtung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-19 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Radiologische_Beobachtung |
-
- 
-Beschreibt eine radiologische Beobachtung 
 
 Diese Observation-Ressource wird verwendet, um eine radiologische Beobachtung zu erfassen. Die Ressource ist weitestgehend generisch ausgeführt, um so eine Vielzahl von codierter Befundung abbilden zu können. Beispiele wären hier eine Befundung nach TNM etc. In R4 gibt es noch nicht die Möglichkeit die untersuchte Körperstruktur durch eine BodyStructure zu referenzieren, weshalb diese Möglichkeit aus R5 importiert wurde. Weiterhin wurde die Ressource um die Serien- und Instanzinformation aus der Bildstudie ergänzt, um sich hier direkt auf das jeweilige Bild beziehen zu können.
 
