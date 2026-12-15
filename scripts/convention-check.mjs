@@ -21,6 +21,7 @@
 
 import { readFileSync, existsSync, appendFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { readSushiDependencies } from "./sushi-dependencies.mjs";
 
 // The machine-readable marker an OPTIONAL (0..1) page carries until the module
 // decides to keep or remove it — see docs/optional-pages.md. Deleting the
@@ -41,29 +42,28 @@ export function readTopLevel(yaml, key) {
   const m = yaml.match(re);
   if (!m) return null;
   let v = m[1].trim();
-  if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) {
-    return v.slice(1, -1);
+  // A quoted value ends at its MATCHING quote, and whatever follows - a
+  // trailing comment included - is not part of it. The earlier order
+  // (quote-strip only when the whole string ends in a quote, comment-strip
+  // after) made `title: "MII X" # comment` keep its quotes and fail M4
+  // spuriously, while a ` #` INSIDE the quotes must survive.
+  const q = v[0];
+  if (q === '"' || q === "'") {
+    const end = v.indexOf(q, 1);
+    if (end > 0) return v.slice(1, end);
   }
   const c = v.search(/\s+#/);
   if (c >= 0) v = v.slice(0, c).trim();
   return v;
 }
 
-/** Read the `dependencies:` block as an array of { name, version }. */
+/**
+ * Read the `dependencies:` block as an array of { name, version }, floating
+ * labels included (M7 has to see them). Short and long form (#95) alike; see
+ * scripts/sushi-dependencies.mjs.
+ */
 export function readDependencies(yaml) {
-  const lines = yaml.split(/\r?\n/);
-  const out = [];
-  let inBlock = false;
-  for (const line of lines) {
-    if (/^dependencies:\s*(#.*)?$/.test(line)) { inBlock = true; continue; }
-    if (!inBlock) continue;
-    if (/^\S/.test(line)) break; // dedent → block ended
-    const m = line.match(/^\s+([A-Za-z0-9._-]+):\s*(.*?)\s*(#.*)?$/);
-    if (!m) continue;
-    let ver = m[2].trim().replace(/^["']|["']$/g, "");
-    out.push({ name: m[1], version: ver });
-  }
-  return out;
+  return readSushiDependencies(yaml);
 }
 
 /** Read `template = ...` from ig.ini. */
@@ -184,7 +184,7 @@ export function evaluate({ sushiConfig = null, igIni = null, packageJson = null,
 
     field("M6 version", readTopLevel(sushiConfig, "version"), (v) => {
       if (isPlaceholder(v)) return { ok: true, parameterized: true };
-      return { ok: /^\d{4}\.\d+\.\d+$/.test(v), parameterized: false, reason: "version must be CalVer YYYY.n.n (modules never use SemVer)" };
+      return { ok: /^\d{4}\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(v), parameterized: false, reason: "version must be CalVer YYYY.n.n with an optional prerelease suffix, e.g. 2027.0.0-draft.1 (modules never use SemVer)" };
     });
 
     // M7 — no floating label anywhere (always hard, both branches).
