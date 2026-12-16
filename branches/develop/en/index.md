@@ -8,7 +8,7 @@ This specification describes the FHIR representation of the Core Dataset (CDS) m
 
 | | |
 | :--- | :--- |
-| Date | 2026-12-19 |
+| Date | 2026-12-16 |
 | Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |

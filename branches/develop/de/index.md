@@ -10,7 +10,7 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 19.12.2026 |
+| Datum | 16.12.2026 |
 | Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |

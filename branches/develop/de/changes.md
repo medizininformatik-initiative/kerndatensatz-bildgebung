@@ -21,7 +21,7 @@ Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue ode
 
 ### Version 2027.0.0
 
-**Datum:** 2026-12-19
+**Datum:** 2026-12-16
 
 * **Behoben:** Slicing-System umgestellt auf SNOMED CT ohne Versionsangabe
 * **Hinzugefügt:** CRMI in allen Ressourcen hinzugefügt
