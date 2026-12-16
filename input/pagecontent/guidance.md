@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page guidance.md (de) -->
 
 This page bundles the domain-oriented introduction to the **Bildgebung**
 module: application scenarios, the [UML diagrams](uml-diagrams.html) of the

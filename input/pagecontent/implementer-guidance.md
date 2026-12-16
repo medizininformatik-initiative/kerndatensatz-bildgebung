@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page implementer-guidance.md (de) -->
 
 Technical guidance for DIC implementers of the **Bildgebung** module: the
 context within the overall project, the relations to other KDS modules, and

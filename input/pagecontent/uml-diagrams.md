@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page uml-diagrams.md (de) -->
 
 As a more abstract version of an information model, and to better illustrate
 the relationships between the domain concepts, a UML class diagram was created
