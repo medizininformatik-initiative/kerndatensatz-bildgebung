@@ -97,7 +97,7 @@ Description: "Dieses Profil bietet die Möglichkeit, den Befundbericht in einer 
 //Translation Profile
 * insert Translation(status ^short, de-DE, Status)
 * insert Translation(status ^short, en-US, status)
-* insert Translation(status ^definition, de-DE, vorläufig | engültig | geändert | fehlerhafte Eingabe)
+* insert Translation(status ^definition, de-DE, vorläufig | endgültig | geändert | fehlerhafte Eingabe)
 * insert Translation(status ^definition, en-US, preliminary | final | amended | entered-in-error)
 * insert Translation(type ^short, de-DE, Kompositionstyp)
 * insert Translation(type ^short, en-US, compositiontype)
