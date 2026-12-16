@@ -269,7 +269,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-19",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
