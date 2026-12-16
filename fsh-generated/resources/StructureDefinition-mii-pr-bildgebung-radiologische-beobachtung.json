@@ -212,7 +212,7 @@
   },
   "status": "active",
   "experimental": false,
-  "date": "2026-12-19",
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -282,20 +282,6 @@
         "id": "Observation.meta.profile",
         "path": "Observation.meta.profile",
         "mustSupport": true
-      },
-      {
-        "id": "Observation.extension",
-        "path": "Observation.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
       },
       {
         "id": "Observation.extension:SeriesUID",

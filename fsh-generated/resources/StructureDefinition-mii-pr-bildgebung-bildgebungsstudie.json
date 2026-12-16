@@ -212,7 +212,7 @@
   },
   "status": "active",
   "experimental": false,
-  "date": "2026-12-19",
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -282,20 +282,6 @@
         "id": "ImagingStudy.meta.profile",
         "path": "ImagingStudy.meta.profile",
         "mustSupport": true
-      },
-      {
-        "id": "ImagingStudy.extension",
-        "path": "ImagingStudy.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
       },
       {
         "id": "ImagingStudy.extension:bildgebungsgrund",
@@ -1290,20 +1276,6 @@
           ]
         },
         "mustSupport": true
-      },
-      {
-        "id": "ImagingStudy.series.extension",
-        "path": "ImagingStudy.series.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
       },
       {
         "id": "ImagingStudy.series.extension:modalitaetCT",
@@ -2615,20 +2587,6 @@
           ]
         },
         "mustSupport": true
-      },
-      {
-        "id": "ImagingStudy.series.instance.extension",
-        "path": "ImagingStudy.series.instance.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
       },
       {
         "id": "ImagingStudy.series.instance.extension:InstanceDetails",
