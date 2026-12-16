@@ -101,6 +101,9 @@ jobs:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
+      # FHIR packages that exist only on the BfArM ZTS; needed transitively via Basis.
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
     secrets: inherit
 
   # The upstream Java-validation workflow has NO terminology fallback: it
@@ -154,6 +157,9 @@ jobs:
       # package-duplication issue, not a profile error.
       VALIDATION_REPORT_FILTERS: |
         ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.json|||
+      # FHIR packages that exist only on the BfArM ZTS; needed transitively via Basis.
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
     # Secret-name reconciliation: the MII reusable workflow declares
     # CDS_DEV_CLIENT_CERT / _KEY / _CERT_PASSWORD (all required), but THIS repo's
     # canonical name for the same SU-TermServ client certificate is
