@@ -1,6 +1,31 @@
 {
   "resourceType": "StructureDefinition",
   "id": "mii-pr-bildgebung-kontrastmittelgabe",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"
+    ],
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/package-source",
+        "extension": [
+          {
+            "url": "packageId",
+            "valueId": "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+          },
+          {
+            "url": "version",
+            "valueString": "2027.0.0"
+          },
+          {
+            "url": "uri",
+            "valueUri": "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+          }
+        ]
+      }
+    ]
+  },
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -33,7 +58,7 @@
         "coding": [
           {
             "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-            "code": "C459"
+            "code": "C115715"
           }
         ]
       }
@@ -44,7 +69,7 @@
         "telecom": [
           {
             "system": "email",
-            "value": "julian.sass@charite.de"
+            "value": "kds-bildgebung@medizininformatik-initiative.de"
           }
         ]
       }
@@ -61,7 +86,7 @@
         "telecom": [
           {
             "system": "email",
-            "value": "thomas.debertshaeuser@charite.de"
+            "value": "julian.sass@charite.de"
           }
         ]
       }
@@ -133,10 +158,20 @@
           }
         ]
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+      "valueDate": "2024-12-19"
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+      "valuePeriod": {
+        "start": "2027"
+      }
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_Bildgebung_Kontrastmittelgabe",
   "_name": {
     "extension": [
@@ -187,7 +222,8 @@
     ]
   },
   "status": "active",
-  "date": "2026-09-15",
+  "experimental": false,
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {

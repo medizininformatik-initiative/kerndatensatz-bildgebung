@@ -10,14 +10,13 @@ A **GitHub template repository** — the scaffold for a new **MII KDS module
 Implementation Guide (IG)**. A user clicks "Use this template" to start a
 module; the scaffold's `sushi-config.yaml`, `ig.ini`, and workflows carry
 `{{PLACEHOLDER}}` values the new module fills in. The scaffold **references**
-the MII IG template package
-[`ig-template-mii-kds`](https://github.com/forschungsgruppe-digital-health/ig-template-mii-kds)
-(`de.medizininformatikinitiative.template`) in `ig.ini` — **today as the
-vendored local folder `template = #ig-template`**, because that package has no
-published release yet; it switches to
-`template = de.medizininformatikinitiative.template#<version>` once it does (see
-[`docs/recipes/switch-template-to-published.md`](docs/recipes/switch-template-to-published.md)
-and [issue #136](../../issues/136)). See [`README.md`](README.md)
+the MII IG template [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds)
+in `ig.ini` **by repository URL**: the IG Publisher fetches the released
+state on its `main` at build time. Once the package
+`de.medizininformatikinitiative.template` has a registry release, the line
+switches to `template = de.medizininformatikinitiative.template#<version>`
+(see [`docs/recipes/switch-template-to-published.md`](docs/recipes/switch-template-to-published.md)).
+See [`README.md`](README.md)
 for the full picture.
 
 **Two layers — do not confuse them:**
@@ -64,12 +63,11 @@ Author identity is the configured human committer.
   version label in anything built (dependencies, the IG template pin, tool
   versions). The convention check (M7) and the publication gate in
   `go-publish.yml` both reject that set; the dependency check proposes bumps.
-- **`ig-template/` is a machine-synced mirror**, maintained by
-  `scripts/sync-ig-template.sh` (`--check` fails on drift; `sync-ig-template.yml`
-  runs it). Never hand-edit it, and never rewrite `template = #ig-template` into
-  a package pin — `scripts/first-run-bootstrap.sh` tells module owners to leave
-  that line alone until the package is published. Fix the source in
-  `ig-template-mii-kds` and re-sync.
+- **The IG template is not vendored here.** `ig.ini` references
+  [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds) by URL; there is no
+  `ig-template/` folder to sync. Template fixes go to that repository, not
+  into this module. Never rewrite the `template =` line into a package pin
+  before the package is published.
 - **The vendored skill folders are machine-synced too** (`skills/fhir-ig-analysis`,
   `skills/fhir-ig-translation`), maintained by `scripts/sync-skills.sh` at the ref
   pinned in `skills-lock.json` (`--check` fails on drift; `sync-skills.yml` runs
@@ -142,8 +140,7 @@ module.
 | Bump the pin | `scripts/sync-skills.sh --ref vX.Y.Z` — one reviewable diff over `skills/` + `skills-lock.json`; the weekly dependency check proposes it |
 
 > **Never hand-edit a vendored skill folder** — the drift check will fail the next pull request.
-> Fix it in the catalog, cut a catalog release, then bump the pin here. Same rule, same reason as
-> `ig-template/`.
+> Fix it in the catalog, cut a catalog release, then bump the pin here.
 
 To install a catalog skill **outside this repository** (globally, or into another checkout) use the
 catalog's own installer:

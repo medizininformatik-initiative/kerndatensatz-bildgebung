@@ -16,6 +16,17 @@ Description: "Dieses Profil bietet die Möglichkeit, den Befundbericht in einer 
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -86,7 +97,7 @@ Description: "Dieses Profil bietet die Möglichkeit, den Befundbericht in einer 
 //Translation Profile
 * insert Translation(status ^short, de-DE, Status)
 * insert Translation(status ^short, en-US, status)
-* insert Translation(status ^definition, de-DE, vorläufig | engültig | geändert | fehlerhafte Eingabe)
+* insert Translation(status ^definition, de-DE, vorläufig | endgültig | geändert | fehlerhafte Eingabe)
 * insert Translation(status ^definition, en-US, preliminary | final | amended | entered-in-error)
 * insert Translation(type ^short, de-DE, Kompositionstyp)
 * insert Translation(type ^short, en-US, compositiontype)

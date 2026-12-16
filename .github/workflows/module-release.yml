@@ -59,6 +59,13 @@
 #   ::notice — the same selection idiom as the preview / go-publish workflows.
 #   The build must not hard-fail without the certificate.
 #
+# ZTS packages: FHIR packages that exist only on the BfArM ZTS (e.g.
+#            kbv.all.terminology.allergyintolerance) are installed into the
+#            package cache by .github/actions/zts-packages before SUSHI runs,
+#            controlled by vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS and
+#            vars.ZTS_PACKAGES. A no-op without ZTS-only dependencies. See
+#            docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
+#
 # Fixed versions: every action is pinned to a commit SHA; the IG
 #   Publisher jar, SUSHI, Jekyll, the nginx image, and the kerndatensatz-meta
 #   ref are pinned by exact version + SHA-256/commit — identical to
@@ -91,9 +98,9 @@ env:
   # Pinned toolchain — identical to go-publish.yml and ig-publisher.yml; a
   # workflow cannot read another workflow's env:, so these are copies and
   # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
-  PUBLISHER_VERSION: "2.3.2"
-  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
-  SUSHI_VERSION: "3.20.1"
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
 
 jobs:
@@ -115,9 +122,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if grep -q '{{' sushi-config.yaml; then
+          # Comment lines are excluded on purpose. The header of sushi-config.yaml
+          # DOCUMENTS the placeholders — first-run-setup.md step 1 points authors at it
+          # ("its header lists every placeholder and what it means"), so a correctly
+          # bootstrapped module still carries {{SPECIAL_URL_1}}, {{CITATION_TEXT}} and
+          # friends inside `#` comments. Matching those made every real module look
+          # like the un-instantiated template and silently skipped its whole release
+          # path: on kerndatensatzmodul-GenetischeTests the v2027.0.0-ballot.rc1 tag
+          # produced no build, no draft release and no announcement, with a ::notice
+          # nobody reads. Only a placeholder in an ACTIVE value counts.
+          if grep -v '^[[:space:]]*#' sushi-config.yaml | grep -q '{{'; then
             echo "is_module=false" >> "${GITHUB_OUTPUT}"
-            echo "::notice::Unreplaced {{...}} placeholders found in sushi-config.yaml. This looks like the un-instantiated module template (or a module whose set-up is unfinished), so the MII CalVer release path is skipped. A real module — placeholders replaced by hand, per the first-run bootstrap's checklist — runs it for real."
+            echo "::notice::Unreplaced {{...}} placeholders found in an ACTIVE VALUE in sushi-config.yaml (comment lines are ignored — the file header documents the placeholders). This looks like the un-instantiated module template (or a module whose set-up is unfinished), so the MII CalVer release path is skipped. A real module — placeholders replaced by hand, per the first-run bootstrap's checklist — runs it for real."
           else
             echo "is_module=true" >> "${GITHUB_OUTPUT}"
             echo "Bootstrapped module detected — the CalVer release path applies."
@@ -198,6 +214,58 @@ jobs:
             printf -- '- SUSHI: `%s`\n' "$(sushi --version)"
           } >> "${GITHUB_STEP_SUMMARY}"
 
+      # FHIR packages that exist only on the BfArM ZTS (e.g.
+      # kbv.all.terminology.allergyintolerance) must be in the package cache
+      # before SUSHI and the IG Publisher need them.
+      # No-op without ZTS-only dependencies.
+      # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ vars.ZTS_PACKAGES }}
+
+      - name: Pre-install FHIR packages the IG Publisher 3.x refuses as published
+        # de.ihe-d.terminology#3.0.1 (a dependency of kerndatensatz medikation
+        # and dokument) ships a packed .git directory, so package/other/HEAD and
+        # package/other/v3.0 appear more than once. IG Publisher 3.0.x refuses
+        # such a tarball ("Refusing to load the package ... it has more than one
+        # file named package/other/HEAD"), which stops every module that depends
+        # on it, also transitively. The cleaned copy in the MII fhir-package-store
+        # (cache-store branch) is placed into the package cache, where the
+        # publisher loads it without the tarball check. The list is the variable
+        # FHIR_PACKAGES_PREINSTALL (name#version, space-separated). Each entry and
+        # its exit condition are recorded in docs/adr/0010; drop an entry once
+        # its upstream fix is in use.
+        shell: bash
+        env:
+          PACKAGES: ${{ vars.FHIR_PACKAGES_PREINSTALL || 'de.ihe-d.terminology#3.0.1' }}
+          STORE: https://github.com/medizininformatik-initiative/fhir-package-store.git
+          STORE_REF: cache-store
+        run: |
+          set -euo pipefail
+          store="${RUNNER_TEMP}/fhir-package-store"
+          missing=()
+          for spec in ${PACKAGES}; do
+            if [[ ! "${spec}" =~ ^[A-Za-z0-9._-]+#[A-Za-z0-9._-]+$ ]]; then
+              echo "::error::FHIR_PACKAGES_PREINSTALL entry '${spec}' is not name#version."; exit 1
+            fi
+            [[ -f "${HOME}/.fhir/packages/${spec}/package/package.json" ]] || missing+=("${spec}")
+          done
+          if [[ ${#missing[@]} -eq 0 ]]; then exit 0; fi
+          patterns=()
+          for spec in "${missing[@]}"; do patterns+=("/packages/${spec}/"); done
+          git clone --quiet --depth 1 --filter=blob:none --sparse --branch "${STORE_REF}" "${STORE}" "${store}"
+          git -C "${store}" sparse-checkout set --no-cone "${patterns[@]}"
+          mkdir -p "${HOME}/.fhir/packages"
+          for spec in "${missing[@]}"; do
+            if [[ ! -f "${store}/packages/${spec}/package/package.json" ]]; then
+              echo "::error::${spec} is not in the fhir-package-store (${STORE_REF}); add it there or remove it from FHIR_PACKAGES_PREINSTALL."; exit 1
+            fi
+            cp -R "${store}/packages/${spec}" "${HOME}/.fhir/packages/${spec}"
+            echo "Pre-installed ${spec} from the fhir-package-store."
+          done
+
       - name: Select terminology server (SU-TermServ if cert present, else HL7)
         id: terminology
         shell: bash
@@ -205,6 +273,7 @@ jobs:
           SU_TERMSERV_CLIENT_CERT: ${{ secrets.SU_TERMSERV_CLIENT_CERT }}
           SU_TERMSERV_CLIENT_KEY: ${{ secrets.SU_TERMSERV_CLIENT_KEY }}
           SU_TERMSERV_CLIENT_PASSWORD: ${{ secrets.SU_TERMSERV_CLIENT_PASSWORD }}
+          SU_TERMSERV_HOST: ${{ vars.SU_TERMSERV_HOST || 'ontoserver.mii-termserv.de' }}
         run: |
           set -euo pipefail
           # Prefer SU-TermServ through the client-certificate nginx proxy;
@@ -222,6 +291,13 @@ jobs:
               -out "${nginx_dir}/certs/client-key.key" \
               -passin env:SU_TERMSERV_CLIENT_PASSWORD
             chmod 600 "${nginx_dir}/certs/"*
+            # Upstream host from vars.SU_TERMSERV_HOST (default production), so the org can
+            # switch every module, e.g. to ontoserver-staging.su-termserv.de (docs/adr/0009).
+            if [[ ! "${SU_TERMSERV_HOST}" =~ ^[A-Za-z0-9.-]+$ ]]; then
+              echo "::error::SU_TERMSERV_HOST '${SU_TERMSERV_HOST}' is not a host name."; exit 1
+            fi
+            sed -i "s#proxy_pass https://ontoserver.mii-termserv.de;#proxy_pass https://${SU_TERMSERV_HOST};#" "${nginx_dir}/nginx.conf"
+            grep -q "proxy_pass https://${SU_TERMSERV_HOST};" "${nginx_dir}/nginx.conf"
 
             docker run --detach --name termserv-proxy \
               --volume "${nginx_dir}/nginx.conf:/etc/nginx/nginx.conf:ro" \
@@ -230,11 +306,11 @@ jobs:
               nginx:1.30.4-alpine@sha256:97d490c12ba55b4946b01546d1c3ed324e8d41ab1c9fcb2a616aa470620e5b46
 
             ready=false
-            for _ in {1..15}; do
-              if curl --head --silent --fail http://127.0.0.1:8090 >/dev/null; then ready=true; break; fi
+            for _ in {1..10}; do
+              if curl --silent --fail --max-time 20 --output /dev/null http://127.0.0.1:8090/fhir/metadata; then ready=true; break; fi
               sleep 2
             done
-            if [[ "${ready}" != "true" ]]; then docker logs termserv-proxy; exit 1; fi
+            if [[ "${ready}" != "true" ]]; then echo "::error::SU-TermServ is not reachable through the proxy (GET /fhir/metadata failed). Check the client certificate and the host, or switch the host with SU_TERMSERV_HOST (docs/adr/0009)."; docker logs termserv-proxy; exit 1; fi
             echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
             echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
           else
@@ -266,6 +342,36 @@ jobs:
           sed -i '/^parameters:/a\  version-comparison: n/a' sushi-config.yaml
           echo "::notice::version comparison disabled via ENABLE_VERSION_COMPARISON (set to the publisher-native n/a)."
 
+      - name: Effective FHIR settings (module file + template trust and proxy)
+        # The module's .github/fhir-settings.json is a copy made when the module
+        # was created and is never updated. IG Publisher 3.0.5+ stops on the MII
+        # IG template unless it is listed under trustedTemplates, and 2.3.1+
+        # refuses the plain-HTTP local SU-TermServ proxy unless it is allowed.
+        # This step adds both when the module's file lacks them, keeps
+        # everything else the module set, never adds "all", and hands the
+        # result to the publisher. A module with an old settings file builds
+        # with any publisher from 2.3.1 on.
+        shell: bash
+        env:
+          MODULE_SETTINGS: ${{ github.workspace }}/.github/fhir-settings.json
+        run: |
+          set -euo pipefail
+          out="${RUNNER_TEMP}/fhir-settings.json"
+          base='{}'
+          if [ -s "${MODULE_SETTINGS}" ]; then base="$(cat "${MODULE_SETTINGS}")"; fi
+          jq -n --argjson base "${base}" '
+            $base
+            | .servers = ((.servers // []) as $s
+                | if any($s[]; .url == "http://127.0.0.1:8090/fhir") then $s
+                  else $s + [{"url": "http://127.0.0.1:8090/fhir", "type": "fhir",
+                              "authenticationType": "none", "allowHttp": true,
+                              "allowPrivateNetwork": true}] end)
+            | .trustedTemplates = ((.trustedTemplates // [])
+                + ["https://github.com/medizininformatik-initiative/ig-template-mii-kds", "#ig-template"]
+                | unique)
+          ' > "${out}"
+          echo "FHIR settings: $(jq -c '{servers: [.servers[].url], trustedTemplates}' "${out}")"
+
       - name: Build the IG (SUSHI + IG Publisher)
         shell: bash
         env:
@@ -278,9 +384,12 @@ jobs:
           # (http://127.0.0.1:8090) for the publisher's terminology access:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
-          # @190a3a18). Inert on the tx.fhir.org fallback path.
+          # @190a3a18). Inert on the tx.fhir.org fallback path. It also lists
+          # the MII IG template under trustedTemplates: publisher 3.0.5+ stops
+          # on a template with scripts that is not trusted (kerndatensatz-basis
+          # @bad77b36; scripts/template-trust.test.mjs keeps it matching ig.ini).
           java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
-            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
+            -fhir-settings "${RUNNER_TEMP}/fhir-settings.json"
 
           # The build must actually complete and produce a package. QA COUNTS
           # are reported for review and are not required to be zero — the hard
@@ -341,20 +450,39 @@ jobs:
           version="${GITHUB_REF#refs/tags/}"
           echo "version=${version}" >> "${GITHUB_OUTPUT}"
 
-      - name: Download the build (package.tgz for the release assets)
+      - name: Download the build (the package for the release assets)
         # Attaching the package to every release is what makes the version
         # comparison of FUTURE releases work: seed-comparison-cache.sh fetches
-        # the previous version's package.tgz from exactly this asset.
+        # the previous version's package from exactly this asset (by its
+        # <package-id>-<version>.tgz name, with package.tgz as the legacy fallback).
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
           name: module-release-build
           path: release-assets
 
+      - name: Name the package asset <package-id>-<version>.tgz
+        # The IG Publisher always writes output/package.tgz; as a release asset
+        # that generic name hides which package and version it is (every module
+        # ships a package.tgz). Take both from the manifest INSIDE the tarball —
+        # the single source of truth that Simplifier and the registry read too —
+        # so the asset name cannot drift from the package.
+        id: asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          manifest="$(tar -xzOf release-assets/package.tgz package/package.json)"
+          name="$(jq -er '.name' <<< "${manifest}")"
+          version="$(jq -er '.version' <<< "${manifest}")"
+          asset="${name}-${version}.tgz"
+          mv release-assets/package.tgz "release-assets/${asset}"
+          echo "asset=${asset}" >> "${GITHUB_OUTPUT}"
+          echo "Release asset: ${asset}"
+
       - name: Create the draft GitHub Release
         uses: softprops/action-gh-release@3d0d9888cb7fd7b750713d6e236d1fcb99157228 # v3.0.2
         with:
           name: "${{ steps.prep.outputs.version }}"
-          files: release-assets/package.tgz
+          files: release-assets/${{ steps.asset.outputs.asset }}
           draft: true
           prerelease: ${{ contains(steps.prep.outputs.version, '-') }}
           generate_release_notes: true
@@ -363,7 +491,7 @@ jobs:
 
             <!-- DELETE START -->
             This is a **draft** created automatically from the CalVer tag. The
-            module's FHIR package (`package.tgz`) is already attached — future
+            module's FHIR package (`${{ steps.asset.outputs.asset }}`) is already attached — future
             releases' version comparison fetches the previous package from this
             asset, so leave it in place. Before publishing (wiki step 7): edit
             these notes and remove the DELETE blocks.

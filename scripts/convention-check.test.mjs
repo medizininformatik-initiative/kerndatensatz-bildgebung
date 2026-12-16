@@ -77,6 +77,13 @@ test("extractors read values, strip quotes and comments", () => {
   assert.equal(readTopLevel(SCAFFOLD, "id"), "mii-ig-{{MODULE_SLUG}}");
   assert.equal(readTopLevel(CONCRETE, "version"), "2026.0.1");
   assert.equal(readTopLevel("status: active # a comment\n", "status"), "active");
+  // Quoted value WITH a trailing comment: the quotes end the value, the
+  // comment is not part of it (annotating above the line is no longer the
+  // only safe form - the measured M4 false-failure class).
+  assert.equal(readTopLevel('title: "MII Modul X" # decided 2026-08-28\n', "title"), "MII Modul X");
+  assert.equal(readTopLevel("license: 'CC0-1.0' # carried from the source\n", "license"), "CC0-1.0");
+  // A hash INSIDE the quotes is content, never a comment.
+  assert.equal(readTopLevel('title: "MII # 1"\n', "title"), "MII # 1");
   assert.equal(readDependencies(SCAFFOLD).length, 2);
   assert.equal(readIgIniTemplate(CONCRETE_IGINI), "de.medizininformatikinitiative.template#0.1.0");
 });
@@ -124,11 +131,47 @@ test("malformed concrete values fail", () => {
   assert.ok(failed.includes("M6 version"));
 });
 
+test("a CalVer prerelease suffix passes M6 (create-a-new-module.md and go-publish.yml both sanction it)", () => {
+  const rc = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-ballot.rc1"');
+  const { findings } = evaluate({ sushiConfig: rc, igIni: CONCRETE_IGINI, release: false });
+  assert.ok(!ids(findings, "fail").includes("M6 version"));
+  const draft = CONCRETE.replace('version: "2026.0.1"', 'version: "2027.0.0-draft.1"');
+  const r2 = evaluate({ sushiConfig: draft, igIni: CONCRETE_IGINI, release: false });
+  assert.ok(!ids(r2.findings, "fail").includes("M6 version"));
+});
+
 test("a floating dependency pin fails M7 on every branch", () => {
   const floating = CONCRETE.replace("de.basisprofil.r4: 1.5.4", "de.basisprofil.r4: current");
   const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
   assert.equal(ok, false);
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
+});
+
+// #95: a long-form entry (version + uri) is one dependency under its own name.
+// Before, its `version:` and `uri:` lines were read as two more dependencies,
+// so M7 named "version" instead of the floating dependency.
+const IHE_LONG = `  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+`;
+
+test("readDependencies reads SUSHI's long form as one dependency (#95)", () => {
+  assert.deepEqual(readDependencies(CONCRETE + IHE_LONG), [
+    { name: "de.basisprofil.r4", version: "1.5.4" },
+    { name: "de.ihe-d.terminology", version: "3.0.1" },
+  ]);
+  const { ok, findings } = evaluate({ sushiConfig: CONCRETE + IHE_LONG, igIni: CONCRETE_IGINI, release: true });
+  assert.equal(ok, true);
+  assert.ok(ids(findings, "pass").includes("M7 no floating pins"));
+});
+
+test("a floating long-form version fails M7 under the dependency's own name (#95)", () => {
+  const floating = CONCRETE + IHE_LONG.replace("version: 3.0.1", "version: current");
+  const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
+  assert.equal(ok, false);
+  const m7 = findings.find((f) => f.id === "M7 no floating pins");
+  assert.equal(m7.status, "fail");
+  assert.equal(m7.observed, "dependency de.ihe-d.terminology: current");
 });
 
 test("a floating ig.ini template fails M7", () => {
@@ -147,8 +190,12 @@ test("a #cibuild ig.ini template fails M7", () => {
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
 });
 
-test("a pinned package reference and the vendored local folder both pass M7", () => {
-  for (const tmpl of ["de.medizininformatikinitiative.template#1.0.0", "#ig-template"]) {
+test("a pinned package reference, the vendored folder and the interim URL all pass M7", () => {
+  // The repository-URL form is the sanctioned interim (decision 2026-08-28,
+  // docs/concepts.md section 2): it carries no floating LABEL, and the
+  // published id#version pin replaces it once the package is on the registry.
+  for (const tmpl of ["de.medizininformatikinitiative.template#1.0.0", "#ig-template",
+    "https://github.com/medizininformatik-initiative/ig-template-mii-kds"]) {
     const { findings } = evaluate({ sushiConfig: CONCRETE, igIni: `template = ${tmpl}\n`, release: false });
     assert.ok(ids(findings, "pass").includes("M7 no floating pins"), tmpl);
   }

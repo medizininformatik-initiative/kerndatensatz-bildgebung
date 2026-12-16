@@ -4,6 +4,7 @@ Id: mii-ex-bildgebung-modalitaet-pt
 Title: "MII EX Bildgebung Modalität PT"
 Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalysen auf PT Daten zu erweitern."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-pt"
+* insert PR_CS_VS_Date
 //Translation
 * insert Translation(^name, en-US, MII_EX_Imaging_Modality_PT)
 * insert Translation(^title, en-US, MII EX Imaging Modality PT)
@@ -12,6 +13,16 @@ Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalys
 * insert PR_CS_VS_Version
 * insert LicenseCodeableCCBY40
 * insert Publisher
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageExtension
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * insert ExtensionContext(ImagingStudy.series)
 * ^experimental = false
 //Extension
@@ -43,7 +54,7 @@ Description: "Die Extension ermöglicht es die Ressourcen und Machbarkeitsanalys
 * extension[radionuclideHalfLife].valueQuantity.unit = "Seconds" 
 * extension[radionuclideHalfLife].valueQuantity.system = $ucum
 * extension[radionuclideHalfLife].valueQuantity.code = #s
-* extension[seriesType].valueCodeableConcept
+* extension[seriesType].value[x] only CodeableConcept
 * extension[seriesType].valueCodeableConcept.coding ^slicing.discriminator.type = #value
 * extension[seriesType].valueCodeableConcept.coding ^slicing.discriminator.path = "$this"
 * extension[seriesType].valueCodeableConcept.coding ^slicing.rules = #open

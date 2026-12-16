@@ -1,10 +1,20 @@
-Instance: mii-cps-bildgebung-capabilitystatement
+Instance: metadata
 InstanceOf: CapabilityStatement
 Usage: #definition
 * insert Version
 * insert SP_Publisher
 * insert Date
 * insert LicenseCodeableCCBY40Instance
+* insert CRMIShareableCapabilityStatement
+* insert CRMIPublishableCapabilityStatement
+* insert CRMIKnowledgeCapabilitiesCapabilityStatement
+* insert CRMIVersionPolicyStrictInstance
+* insert CRMIPackageSource
+* insert CRMIArtifactUsageCapabilityStatement
+* insert CRMIApprovalDateInstance(2024-12-19)
+* insert CRMIResourceEffectivePeriodInstance
+* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributorsInstance
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata"
 * name = "MII_CPS_Bildgebung_CapabilityStatement"
 * title = "MII CPS Bildgebung CapabilityStatement"
@@ -131,8 +141,8 @@ Usage: #definition
 * insert SupportSearchParam(_source, http://hl7.org/fhir/SearchParameter/Resource-source, #uri, #SHALL)
 * insert SupportSearchParam(modality-body-site, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality-body-site, #composite, #SHALL)
 * insert SupportSearchParam(bildgebungsgrund, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund, #string, #SHALL)
-* insert SupportSearchParam(weight, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-weight, #reference, #SHALL)
-* insert SupportSearchParam(height, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-height, #reference, #SHALL)
+* insert SupportSearchParam(body-weight, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight, #reference, #SHALL)
+* insert SupportSearchParam(body-height, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight, #reference, #SHALL)
 * insert SupportSearchParam(status, http://hl7.org/fhir/SearchParameter/ImagingStudy-status, #token, #SHALL)
 * insert SupportSearchParam(study-modality, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality, #token, #SHALL)
 * insert SupportSearchParam(patient, http://hl7.org/fhir/SearchParameter/clinical-patient, #reference, #SHALL)

@@ -2,8 +2,11 @@ Instance: mii-exa-bildgebung-bildgebungsstudie-ct
 InstanceOf: MII_PR_Bildgebung_Bildgebungsstudie
 Usage: #example
 Title: "MII Example Bildgebung Imaging Study CT"
+Description: "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CT"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund].valueString = "Verdacht auf Karzinom"
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht].valueReference = Reference(mii-exa-bildgebung-bodyweight)
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse].valueReference = Reference(mii-exa-bildgebung-bodyheight)
 * status = #available
 * modality = $DCM#CT "Computed Tomography"
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)
@@ -36,8 +39,8 @@ Title: "MII Example Bildgebung Imaging Study CT"
 * series.modality = $DCM#CT "Computed Tomography"
 * series.description = "AC LD CT Whole Body 4.0 HD Field of View"
 * series.numberOfInstances = 195
-* series.bodySite = $sct#51185008 "Thoracic structure (body structure)"
-* series.laterality = $sct#7771000 "Left"
+* series.bodySite =  $sct-no-ver#51185008 "Thoracic structure (body structure)"
+* series.laterality =  $sct-no-ver#7771000 "Left"
 * series.started = "2024-07-19T12:03:30+02:00"
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[pixelSpacingX].valueQuantity.value = 1.36
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[pixelSpacingX].valueQuantity.unit = "millimeter"

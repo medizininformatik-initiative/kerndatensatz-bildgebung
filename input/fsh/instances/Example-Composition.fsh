@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-semistrukt-befundbericht
 InstanceOf: MII_PR_Bildgebung_Semistrukt_Befundbericht
 Usage: #example
 Title: "MII Example Bildgebung Composition"
+Description: "Synthetische Beispiel-Ressource für eine Composition (Teil eines semistrukturierten Befundberichts)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht"
 * status = #final
 * type = $loinc#18748-4 "Diagnostic imaging study"

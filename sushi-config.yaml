@@ -92,7 +92,7 @@ description: "FHIR profiles for representing imaging procedures, imaging studies
 status: active # draft | active | retired | unknown
 # MII modules use CalVer YYYY.n.n (e.g. 2026.0.1) per the MII Module Release
 # Workflow — NOT SemVer. Only the template tooling repos use SemVer.
-version: "2027.0.0-ballot.1"
+version: "2027.0.0"
 # packageId pattern per the MII naming convention:
 # de.medizininformatikinitiative.kerndatensatz.<slug> (for example,
 # kerndatensatz-basis uses de.medizininformatikinitiative.kerndatensatz.base).
@@ -102,7 +102,7 @@ copyrightYear: "2024+"
 releaseLabel: ci-build # Quelle gewinnt (sushi-config der Quelle: ci-build; 2027.0.0-ballot ist kein formales Release)
 license: CC-BY-4.0 # Evidenz Tier R (KEIN Default): Quell-Guide-Impressum (Index.page.md) deklariert '© 2019+ TMF e. V. ... CC BY 4.0'; kein license-Feld in sushi-config/package.json/publiziertem Paket, keine LICENSE-Datei -> Bestätigung Gate A / ①
 # Must equal the publication date; go-publish.yml validates this.
-date: "2026-09-15"
+date: "2026-12-16"
 jurisdiction: urn:iso:std:iso:3166#DE "Germany" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 # NUM-DIZ takes over IG development and maintenance when MII funding ends
 # (end-2026), so NUM-DIZ is the publisher shown in the footer's
@@ -147,7 +147,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.bildgebung
       - url: version
-        valueString: "2027.0.0-ballot.1"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung
   # Year this release sequence became effective
@@ -245,13 +245,13 @@ extension:
 # check reject floating versions; the dependency checker proposes bumps).
 dependencies:
   de.basisprofil.r4: 1.6.0
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0-ballot
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.medikation: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   fhir.dicom: 2025.3.20250714
-  hl7.fhir.uv.extensions.r4: 5.3.0
-  hl7.fhir.uv.crmi: 2.0.0
-  hl7.terminology.r4: 7.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
+  hl7.fhir.uv.crmi: 3.0.0-ballot
+  hl7.terminology.r4: 7.5.0
 #
 #
 # The pages property corresponds to IG.definition.page. SUSHI can
@@ -412,8 +412,8 @@ parameters:
   # a slug-free name so nothing has to be renamed per module.) Keep both in sync
   # with the cqf-expansionParameters extension above and with the file in
   # input/resources/ — see input/resources/README.md.
-  path-expansion-params: '../../input/resources/Parameters-expansion-manifest.json'
-  pin-manifest: 'mii-param-bildgebung-manifest'
+  path-expansion-params: "../../input/resources/Parameters-expansion-manifest.json"
+  pin-manifest: "mii-param-bildgebung-manifest"
   suppress-mappings:
     - http://hl7.org/v3
     - http://hl7.org/v3/cda
@@ -462,6 +462,7 @@ instanceOptions:
   # in an Instance's assignment rule. All slices appear in the order in which they are specified in FSH rules.
   # While SUSHI defaults to false for legacy reasons, manualSliceOrding is recommended for new projects.
   manualSliceOrdering: false # Quelle kompilierte mit SUSHI-Default false — Migration aendert Build-Semantik nicht; Template-Empfehlung true = Folgearbeit (①-Queue, analog Onkologie)
+
 
 # Everything above is what this IG actually sets. SUSHI accepts further
 # properties (contact, global profiles, FSHOnly, the remaining instanceOptions,

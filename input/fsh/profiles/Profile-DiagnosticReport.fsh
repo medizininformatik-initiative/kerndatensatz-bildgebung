@@ -16,6 +16,17 @@ Description: "Diese Ressource beschreibt einen radiologischen Befund"
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -48,7 +59,7 @@ Description: "Diese Ressource beschreibt einen radiologischen Befund"
 * category.coding[loinc] = $loinc#18748-4 "Diagnostic imaging study"
 * category.coding[diagnostic-service-sections] ^patternCoding.system = $v2-0074
 * category.coding[diagnostic-service-sections] = $v2-0074#RAD "Radiology"
-* category.coding[sct] = $sct#4201000179104 "Imaging report (record artifact)"
+* category.coding[sct] =  $sct-no-ver#4201000179104
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code MS
@@ -63,7 +74,7 @@ Description: "Diese Ressource beschreibt einen radiologischen Befund"
     loinc 0..1 MS
 * code.coding[loinc] ^patternCoding.system = $loinc
 * code.coding[loinc] from MII_VS_Bildgebung_Diagnostic_Report_Code_LNC (required)
-* code.coding[sct] ^patternCoding.system = $sct
+* code.coding[sct] ^patternCoding.system = $sct-no-ver
 * code.coding[sct] from MII_VS_Bildgebung_Diagnostic_Report_Code_SCT (required)
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
@@ -105,7 +116,7 @@ Description: "Diese Ressource beschreibt einen radiologischen Befund"
     sct 0..1 MS
 * conclusionCode.coding[icd10-gm] ^patternCoding.system = $icd-10-gm
 * conclusionCode.coding[icd10-gm] from $icd-10-gm (required)
-* conclusionCode.coding[sct] ^patternCoding.system = $sct
+* conclusionCode.coding[sct] ^patternCoding.system = $sct-no-ver
 * conclusionCode.coding[sct] from MII_VS_Bildgebung_Findings_SCT (required)
 * conclusionCode.coding.system 1.. MS
 * conclusionCode.coding.code 1.. MS

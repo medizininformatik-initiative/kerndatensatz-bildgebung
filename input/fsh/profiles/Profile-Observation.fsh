@@ -16,6 +16,17 @@ Description: "Dieses Profil beschreibt den Befund/eine Beobachtung in der radiol
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -58,7 +69,7 @@ Description: "Dieses Profil beschreibt den Befund/eine Beobachtung in der radiol
 * code.coding ^slicing.rules = #open
 * code.coding contains
     sct 0..1 MS
-* code.coding[sct] ^patternCoding.system = $sct
+* code.coding[sct] ^patternCoding.system = $sct-no-ver
 * code.coding[sct] from MII_VS_Bildgebung_Findings_SCT (required)
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS

@@ -2,6 +2,7 @@ Instance: mii-exa-bildgebung-kontrastmittelgabe
 InstanceOf: MII_PR_Bildgebung_Kontrastmittelgabe
 Usage: #example
 Title: "MII Example Bildgebung Kontrastmittelgabe"
+Description: "Synthetische Beispiel-Ressource für eine MedicationAdministration (radiologische Kontrastmittelgabe)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe"
 * status = #completed
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)

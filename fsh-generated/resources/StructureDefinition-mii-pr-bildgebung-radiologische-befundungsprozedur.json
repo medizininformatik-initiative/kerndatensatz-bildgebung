@@ -1,6 +1,31 @@
 {
   "resourceType": "StructureDefinition",
   "id": "mii-pr-bildgebung-radiologische-befundungsprozedur",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"
+    ],
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/package-source",
+        "extension": [
+          {
+            "url": "packageId",
+            "valueId": "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+          },
+          {
+            "url": "version",
+            "valueString": "2027.0.0"
+          },
+          {
+            "url": "uri",
+            "valueUri": "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+          }
+        ]
+      }
+    ]
+  },
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -41,7 +66,7 @@
         "coding": [
           {
             "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-            "code": "C25218"
+            "code": "C115715"
           }
         ]
       }
@@ -52,7 +77,7 @@
         "telecom": [
           {
             "system": "email",
-            "value": "julian.sass@charite.de"
+            "value": "kds-bildgebung@medizininformatik-initiative.de"
           }
         ]
       }
@@ -122,10 +147,20 @@
           }
         ]
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+      "valueDate": "2024-12-19"
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+      "valuePeriod": {
+        "start": "2027"
+      }
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur",
-  "version": "2027.0.0-ballot.1",
+  "version": "2027.0.0",
   "name": "MII_PR_Bildgebung_Radiologische_Befundungsprozedur",
   "_name": {
     "extension": [
@@ -176,7 +211,8 @@
     ]
   },
   "status": "active",
-  "date": "2026-09-15",
+  "experimental": false,
+  "date": "2026-12-16",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -255,9 +291,7 @@
         "sliceName": "sct",
         "patternCoding": {
           "code": "363679005",
-          "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-          "display": "Imaging (procedure)"
+          "system": "http://snomed.info/sct"
         }
       },
       {
@@ -282,9 +316,7 @@
         "sliceName": "sct",
         "patternCoding": {
           "code": "28191001",
-          "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-          "display": "Consultation and report by radiologist (procedure)"
+          "system": "http://snomed.info/sct"
         }
       },
       {

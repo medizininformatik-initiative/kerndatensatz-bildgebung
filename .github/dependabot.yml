@@ -1,10 +1,15 @@
 # Dependabot (monitoring layer A — standard ecosystems only).
-# Weekly update PRs against dev; minor/patch grouped to limit PR noise.
+# Weekly update PRs against the integration branch (in the template: dev);
+# minor/patch grouped to limit PR noise.
 # Dependabot does NOT understand FHIR packages, the IG Publisher jar, or the
 # IG templates (de.medizininformatikinitiative.template / fhir2.base.template)
 # — those are watched by layer B (.github/workflows/dependency-check.yml).
-# See docs/maintenance.md. A module created from this template inherits this
-# file unchanged.
+# See docs/maintenance.md. Modules receive this file through the sync
+# (scripts/sync-scripts.sh, ADR 0016); the sync keeps their own target-branch
+# and leaves out the part marked "template repository only". The
+# target-branch names the integration branch and is mandatory in a module:
+# Dependabot and the sync jobs both open their pull requests there
+# (docs/workflows.md).
 #
 # There is no vars.ENABLE_* toggle for Dependabot: it is switched by this
 # file's presence and the repository's Dependabot settings, not by a job `if:`.
@@ -17,10 +22,17 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    target-branch: dev # updates land on the integration branch, never on main
+    target-branch: develop # updates land on the integration branch
     groups:
+      # Pins of this template's reusable workflows and actions (ci_build.yml,
+      # ci_*_validation.yml, actions/zts-packages) get their OWN pull request, so
+      # a module sees the template's release notes instead of finding the bump
+      # inside a batch of third-party updates (docs/adr/0006).
+      mii-kds-module-template:
+        patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
       actions:
         patterns: ["*"]
+        exclude-patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
 
   # npm — the publication scripts (scripts/*.mjs) are dependency-free today,
   # but a root package.json may land with them. Until a manifest exists,
@@ -34,21 +46,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
-    target-branch: dev
+    target-branch: develop
 
-  # Dev container (.devcontainer/devcontainer.json). It is image-only — no
-  # Dockerfile — so the `docker` ecosystem (which reads Dockerfiles) would
-  # find nothing; the `devcontainers` ecosystem is the right one. It updates
-  # the pinned FEATURE versions in devcontainer.json. It does NOT bump the
-  # digest-pinned base image or the tool pins in postCreateCommand — those
-  # are bumped manually; the weekly base-image security scan (layer C) is
-  # the signal. See docs/maintenance.md.
-  - package-ecosystem: devcontainers
-    directory: "/"
-    schedule:
-      interval: weekly
-      day: monday
-    target-branch: dev
 
   # bundler — enable when a Gemfile (Jekyll) is committed at the repo root.
   # - package-ecosystem: bundler
@@ -56,4 +55,4 @@ updates:
   #   schedule:
   #     interval: weekly
   #     day: monday
-  #   target-branch: dev
+  #   target-branch: develop

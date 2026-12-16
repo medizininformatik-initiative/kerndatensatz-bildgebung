@@ -19,9 +19,8 @@
 // This implementation is kept aligned with the sibling template repo
 // (medizininformatik-initiative/ig-template-mii-kds, same file) and with
 // the sample IG's scripts/check-updates.py; this repo extends the watch list
-// with de.medizininformatikinitiative.template, a fixed set of FHIR package
-// dependencies, and — only where a skills-lock.json exists — the org skill
-// catalog this repository vendors skills from.
+// with de.medizininformatikinitiative.template and a fixed set of FHIR package
+// dependencies.
 //
 // Usage:  node scripts/check-updates.mjs [--format=markdown]
 // Tests:  node --test scripts/check-updates.test.mjs   (offline, pure functions)
@@ -29,6 +28,7 @@
 import { readFileSync, readdirSync, existsSync, appendFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { readSushiDependencies } from "./sushi-dependencies.mjs";
 
 // ---------------------------------------------------------------------------
 // Pure functions (unit-tested in check-updates.test.mjs — keep them offline)
@@ -40,27 +40,54 @@ export function normalizeVersion(v) {
   return v.replace(/^v/, "").trim();
 }
 
+/** Split "2027.0.0-ballot+b1" into ["2027.0.0", "ballot"]; pre is null for a release. */
+function splitPreRelease(v) {
+  const s = normalizeVersion(v).replace(/\+.*$/, "");
+  const dash = s.indexOf("-");
+  return dash === -1 ? [s, null] : [s.slice(0, dash), s.slice(dash + 1)];
+}
+
 /**
- * Compare two dotted numeric versions segment by segment (numeric, so
- * "0.10.0" > "0.9.0" — a plain string sort gets this wrong).
- * Returns -1, 0 or 1. Non-numeric segments fall back to string compare.
+ * Compare dot-separated identifiers: numeric ones numerically (so
+ * "0.10.0" > "0.9.0" — a plain string sort gets this wrong), others as
+ * strings, a missing one as `missing`.
  */
-export function compareVersions(a, b) {
-  const as = normalizeVersion(a).split(".");
-  const bs = normalizeVersion(b).split(".");
+function compareIdentifiers(as, bs, missing) {
   const len = Math.max(as.length, bs.length);
   for (let i = 0; i < len; i++) {
-    const x = as[i] ?? "0";
-    const y = bs[i] ?? "0";
+    const x = as[i] ?? missing;
+    const y = bs[i] ?? missing;
+    if (x === y) continue;
+    if (x === null) return -1;
+    if (y === null) return 1;
     const nx = Number(x);
     const ny = Number(y);
     if (Number.isFinite(nx) && Number.isFinite(ny)) {
       if (nx !== ny) return nx < ny ? -1 : 1;
-    } else if (x !== y) {
+    } else if (Number.isFinite(nx) !== Number.isFinite(ny)) {
+      return Number.isFinite(nx) ? -1 : 1; // numeric identifiers sort first
+    } else {
       return x < y ? -1 : 1;
     }
   }
   return 0;
+}
+
+/**
+ * Compare two versions. Returns -1, 0 or 1. The release part compares per
+ * segment (a missing segment counts as 0); a pre-release sorts BEFORE its
+ * release and AFTER every older release, as in SemVer 2.0.0 §11 — so
+ * "2027.0.0-ballot" is newer than "2026.0.0" and older than "2027.0.0".
+ */
+export function compareVersions(a, b) {
+  const [aCore, aPre] = splitPreRelease(a);
+  const [bCore, bPre] = splitPreRelease(b);
+  const core = compareIdentifiers(aCore.split("."), bCore.split("."), "0");
+  if (core !== 0) return core;
+  if (aPre === bPre) return 0;
+  if (aPre === null) return 1;
+  if (bPre === null) return -1;
+  return compareIdentifiers(aPre.split("."), bPre.split("."), null);
 }
 
 /**
@@ -96,31 +123,31 @@ export function parseWorkflowEnvPin(yamlText, key) {
 
 /**
  * Parse the `dependencies:` block of a sushi-config.yaml into { id: version }.
- * Taken over from the MII KDS sample IG's scripts/check-updates.py: only pinned
- * (version starts with a digit), non-commented entries count; the block ends
- * at the first non-indented line.
+ * Only pinned entries count (the version starts with a digit); floating labels
+ * such as `current` are left out. Every form SUSHI accepts is read, the long
+ * one included (#95):
+ *
+ *   de.basisprofil.r4: 1.5.4
+ *   de.ihe-d.terminology:
+ *     version: 3.0.1
+ *     uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+ *
+ * The block itself is read by scripts/sushi-dependencies.mjs, shared with
+ * convention-check.mjs.
  */
 export function parseSushiDependencies(yamlText) {
   const deps = {};
-  let inBlock = false;
-  for (const line of yamlText.split("\n")) {
-    if (/^dependencies:/.test(line)) {
-      inBlock = true;
-      continue;
-    }
-    if (!inBlock) continue;
-    if (/^\S/.test(line)) break; // end of the dependencies block
-    if (line.trimStart().startsWith("#")) continue;
-    const m = line.match(/^\s+([a-z0-9.\-]+):\s*([0-9][^\s#]*)/);
-    if (m) deps[m[1]] = m[2];
+  for (const { name, version } of readSushiDependencies(yamlText)) {
+    if (/^[0-9]/.test(version)) deps[name] = version;
   }
   return deps;
 }
 
 /**
  * Parse the `template = <id>#<version>` line of an ig.ini.
- * Returns { id, version } — version is null for a path/floating reference
- * (e.g. the vendored bring-up form `template = ig-template`).
+ * Returns { id, version } — version is null for a path/URL/floating reference
+ * (e.g. the interim repository-URL form `template = https://…`, or a bare
+ * path form `template = ig-template`).
  * INI comments (`;` and `#` at line start) are skipped. Returns null when no
  * template line exists or the input is not a string.
  */
@@ -137,27 +164,6 @@ export function parseIgIniTemplate(iniText) {
     return { id: value.slice(0, hash), version: value.slice(hash + 1).trim() || null };
   }
   return null;
-}
-
-/**
- * Read the pinned catalog ref out of a skills-lock.json text — the lock file
- * the skill installer writes (`npx skills add …/tree/<ref> --copy`) and this
- * repository's pin for the VENDORED catalog skills in `skills/`. Only entries
- * whose `source` is the given catalog count. Returns the ref, or null when the
- * text is unparseable, carries no catalog entry, or (a genuine defect) pins two
- * different refs at once.
- */
-export function parseSkillsLockRef(jsonText, catalog) {
-  try {
-    const entries = Object.values(JSON.parse(jsonText)?.skills ?? {}).filter(
-      (e) => e?.source === catalog,
-    );
-    if (entries.length === 0) return null;
-    const refs = [...new Set(entries.map((e) => e?.ref))];
-    return refs.length === 1 && typeof refs[0] === "string" ? refs[0] : null;
-  } catch {
-    return null;
-  }
 }
 
 /**
@@ -194,7 +200,7 @@ export function latestFromPackageList(packageList) {
  * the FHIR package registry metadata (null when packages.fhir.org 404s —
  * i.e. not yet published there) and, as fallback, the GitHub releases of
  * the repo named by TEMPLATE_REPO (currently
- * forschungsgruppe-digital-health/ig-template-mii-kds; swept to the target
+ * medizininformatik-initiative/ig-template-mii-kds; swept to the target
  * org at transfer — null when the repo has no release yet). Returns { latest, source }; when neither source has
  * a version: { latest: null, source: "not yet published" } — graceful, not
  * an error.
@@ -216,13 +222,18 @@ export function resolveTemplateLatest(pkgMeta, latestRelease) {
   return { latest: null, source: "not yet published" };
 }
 
-/** Row status: ok | update available | pin not found | lookup failed. */
+/**
+ * Row status: ok | update available | ahead of latest release |
+ * pin not found | lookup failed. "ahead" is a pin on a pre-release newer than
+ * the newest release (e.g. meta 2027.0.0-ballot while 2026.0.0 is the latest
+ * release) — never a proposal to go back.
+ */
 export function statusFor(pinned, latest) {
   if (pinned == null) return "pin not found";
   if (latest == null) return "lookup failed";
-  return normalizeVersion(pinned) === normalizeVersion(latest)
-    ? "ok"
-    : "update available";
+  const c = compareVersions(pinned, latest);
+  if (c === 0) return "ok";
+  return c > 0 ? "ahead of latest release" : "update available";
 }
 
 /**
@@ -283,17 +294,10 @@ async function fetchJson(url, { github = false, allow404 = false } = {}) {
 }
 
 const TEMPLATE_PKG_ID = "de.medizininformatikinitiative.template";
-// The org that HOSTS the releases today; swept to the target org at transfer
-// (docs/project-status.md). The target-org repo exists only as an empty
-// placeholder — asking it reports "not yet published" forever.
-const TEMPLATE_REPO = "forschungsgruppe-digital-health/ig-template-mii-kds";
-
-// The org skill catalog. `skills/fhir-ig-analysis` and `skills/fhir-ig-translation`
-// are VENDORED copies of its skills, pinned in skills-lock.json and refreshed by
-// scripts/sync-skills.sh — so a newer catalog release is a proposable bump like
-// any other pin. Repos that do not vendor catalog skills have no lock file and
-// get no row.
-const SKILLS_CATALOG_REPO = "forschungsgruppe-digital-health/agent-skills";
+// The repository that HOSTS the template releases — its home in the
+// medizininformatik-initiative organisation since the 2026-08-27 org move
+// (docs/org-move.md); the pre-move repository is an archived snapshot.
+const TEMPLATE_REPO = "medizininformatik-initiative/ig-template-mii-kds";
 
 // The FIXED FHIR package watch list: these always get a row, even
 // before sushi-config.yaml has landed. Extra pins found in sushi-config.yaml
@@ -315,7 +319,6 @@ const LINKS = {
   jekyll: "https://github.com/jekyll/jekyll/releases",
   base2: "https://github.com/HL7/ig-template-base2/blob/main/package-list.json",
   template: `https://github.com/${TEMPLATE_REPO}/releases`,
-  skillsCatalog: `https://github.com/${SKILLS_CATALOG_REPO}/blob/main/CHANGELOG.md`,
   fhirPkg: (id) => `https://simplifier.net/packages/${id}`,
 };
 
@@ -351,15 +354,6 @@ const upstream = {
     );
     return resolveTemplateLatest(pkgMeta, latestRelease);
   },
-  skillsCatalog: async () =>
-    normalizeVersion(
-      (
-        await fetchJson(
-          `https://api.github.com/repos/${SKILLS_CATALOG_REPO}/releases/latest`,
-          { github: true, allow404: true },
-        )
-      )?.tag_name ?? null,
-    ),
   fhirPkg: async (id) => {
     const meta = await fetchJson(`https://packages.fhir.org/${id}`);
     return (
@@ -382,8 +376,10 @@ function readFileIfExists(file) {
 
 /**
  * The module template pin lives in ig.ini
- * (`template = de.medizininformatikinitiative.template#<version>`); during
- * bring-up it may be the vendored path form (`template = ig-template`).
+ * (`template = de.medizininformatikinitiative.template#<version>` — the
+ * endgame once the package is published); today it is the interim
+ * repository-URL form, or the vendored fallback `template = #ig-template`,
+ * both reported as not-a-pin.
  */
 function readTemplatePin() {
   const text = readFileIfExists("ig.ini");
@@ -398,23 +394,13 @@ function readTemplatePin() {
 
 /**
  * fhir2.base.template is pinned INSIDE the template package (the IG template's
- * package/package.json), i.e. transitively for this repo. Only a vendored
- * bring-up copy (ig-template/) carries a local pin to read.
+ * package/package.json), i.e. transitively for this repo. Only the vendored
+ * fallback copy (ig-template/) carries a local pin to read.
  */
 function readBaseTemplatePin() {
   const text = readFileIfExists("ig-template/package/package.json");
   if (text == null) return null;
   return parsePackageJsonPin(text, "fhir2.base.template");
-}
-
-/**
- * The vendored catalog skills are pinned in skills-lock.json, written by the
- * catalog's own installer. Returns the ref, or null when this repository does
- * not vendor catalog skills (no lock file) — then there is no row to render.
- */
-function readSkillsCatalogPin() {
-  const text = readFileIfExists("skills-lock.json");
-  return text == null ? null : parseSkillsLockRef(text, SKILLS_CATALOG_REPO);
 }
 
 /**
@@ -501,7 +487,7 @@ export async function collectRows() {
           ? "pin file not found (`ig.ini` missing)"
           : templatePin.state === "no-line"
             ? "pin not found (no `template =` line in `ig.ini`)"
-            : `\`${templatePin.ref}\` — not a version pin (vendored/floating); ` +
+            : `\`${templatePin.ref}\` — not a version pin (URL/vendored/floating); ` +
               "see docs/recipes/switch-template-to-published.md",
     latest:
       templateResolved.source === "not yet published"
@@ -515,7 +501,7 @@ export async function collectRows() {
   });
 
   // The base template underneath the MII IG template. Pinned transitively (in
-  // the template package); only a vendored bring-up copy has a local pin.
+  // the template package); only the vendored fallback copy has a local pin.
   const basePinned = readBaseTemplatePin();
   const baseLatest = await lookup(upstream.base2);
   const baseVendored = existsSync("ig-template/package/package.json");
@@ -535,23 +521,6 @@ export async function collectRows() {
         : statusFor(basePinned, baseLatest),
     link: LINKS.base2,
   });
-
-  // The org skill catalog, when this repository vendors skills from it. The
-  // row is what turns "the catalog released v0.13.0" into a proposed bump; the
-  // sync workflow only ever re-installs the PINNED ref, on purpose.
-  const skillsPin = readSkillsCatalogPin();
-  if (existsSync("skills-lock.json")) {
-    const skillsLatest = await lookup(upstream.skillsCatalog);
-    rows.push({
-      artifact: `\`${SKILLS_CATALOG_REPO}\` (vendored skills)`,
-      pinned:
-        skillsPin ??
-        "pin not found (no catalog entry in `skills-lock.json`, or two refs at once)",
-      latest: skillsLatest,
-      status: statusFor(skillsPin, skillsLatest),
-      link: LINKS.skillsCatalog,
-    });
-  }
 
   // FHIR package dependencies: the fixed watch list ALWAYS gets rows (also
   // before sushi-config.yaml lands — defensive); extra pins found in
@@ -586,11 +555,6 @@ export function renderReport(rows) {
     "> Review the linked changelog, update the pin in its real location, and —",
     "> for an IG Publisher bump — recompute the jar's SHA-256 next to the new",
     "> version. Steps: `docs/recipes/review-a-dependency-update.md`.",
-    "",
-    "> The skill-catalog row is bumped with `scripts/sync-skills.sh --ref vX.Y.Z`,",
-    "> which re-vendors `skills/` and rewrites `skills-lock.json` in one diff.",
-    "> Read the catalog's `CHANGELOG.md` first: a skill can be deprecated or",
-    "> removed between releases.",
     "",
     "> `pin not found` rows are expected until the file/workflow that carries",
     "> the pin has landed; they are a reminder, not an error. `not yet",

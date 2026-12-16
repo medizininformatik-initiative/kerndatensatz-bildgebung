@@ -2,8 +2,11 @@ Instance: mii-exa-bildgebung-bildgebungsstudie-us
 InstanceOf: MII_PR_Bildgebung_Bildgebungsstudie
 Usage: #example
 Title: "MII Example Bildgebung Imaging Study US"
+Description: "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität US"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund].valueString = "Verdacht auf akutes Abdomen"
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht].valueReference = Reference(mii-exa-bildgebung-bodyweight)
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse].valueReference = Reference(mii-exa-bildgebung-bodyheight)
 * status = #available
 * modality = $DCM#US "Ultrasound"
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)
@@ -30,8 +33,8 @@ Title: "MII Example Bildgebung Imaging Study US"
 * series.modality = $DCM#US "Ultrasound"
 * series.description = "Abdomen Oberbauch"
 * series.numberOfInstances = 28
-* series.bodySite = $sct#80581009 "Upper abdomen structure (body structure)"
-* series.laterality = $sct#51440002 "Bilateral" 
+* series.bodySite =  $sct-no-ver#80581009 "Upper abdomen structure (body structure)"
+* series.laterality =  $sct-no-ver#51440002 "Bilateral" 
 * series.started = "2025-07-07T12:03:30+02:00"
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[imageType].valueCodeableConcept.coding[pixelData] = MII_CS_Bildgebung_Instance_Image_Type#ORIGINAL
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[imageType].valueCodeableConcept.coding[patientExamination] = MII_CS_Bildgebung_Instance_Image_Type#SECONDARY

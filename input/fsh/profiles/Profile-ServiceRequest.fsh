@@ -16,6 +16,17 @@ Description: "Profil zur Anforderung einer Bildgebung."
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -36,7 +47,7 @@ Description: "Profil zur Anforderung einer Bildgebung."
 * category.coding ^slicing.rules = #open
 * category.coding contains
     sct 0..1 MS
-* category.coding[sct] = $sct#363679005 "Imaging (procedure)"
+* category.coding[sct] =  $sct-no-ver#363679005
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code 1.. MS
@@ -51,7 +62,7 @@ Description: "Profil zur Anforderung einer Bildgebung."
     sct 0..1 MS
 * code.coding[loinc] ^patternCoding.system = $loinc
 * code.coding[loinc] from $VS-loinc-rsna (required)
-* code.coding[sct] ^patternCoding.system = $sct
+* code.coding[sct] ^patternCoding.system = $sct-no-ver
 * code.coding[sct] from $procedure (required)
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
@@ -77,7 +88,7 @@ Description: "Profil zur Anforderung einer Bildgebung."
 * reasonCode.coding ^slicing.rules = #open
 * reasonCode.coding contains
     sct 0..1 MS
-* reasonCode.coding[sct] ^patternCoding.system = $sct
+* reasonCode.coding[sct] ^patternCoding.system = $sct-no-ver
 * reasonCode.coding[sct] from MII_VS_Bildgebung_Findings_SCT (required)
 * reasonCode.coding.system 1.. MS
 * reasonCode.coding.code 1.. MS

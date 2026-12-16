@@ -19,62 +19,33 @@ versioning scheme described on the [Versioning](version-history.html) page.
 Each version gets its own section with the release date and the changes grouped
 by category:
 
-* **Added** — new profiles, extensions, value sets, search parameters, pages.
-* **Changed** — modified constraints, bindings, guidance or documentation.
-* **Deprecated** — artifacts that still exist but should no longer be used.
-* **Removed** — artifacts that were withdrawn.
-* **Fixed** — corrections of defects.
-* **Security** — changes with a security or data-protection impact.
+- **Added** — new profiles, extensions, value sets, search parameters, pages.
+- **Changed** — modified constraints, bindings, guidance or documentation.
+- **Deprecated** — artifacts that still exist but should no longer be used.
+- **Removed** — artifacts that were withdrawn.
+- **Fixed** — corrections of defects.
+- **Security** — changes with a security or data-protection impact.
 
 Leave out the categories with nothing to report. Where a change is driven by an
 issue or a pull request, link it.
 
-<div class="ig-highlight ig-highlight-red">
-<h5>Breaking changes MUST be reported and explained</h5>
-<p>A version section that contains a breaking change is not complete until it
-answers, explicitly and in this changelog:</p>
-<ul>
-<li><b>What exactly changed</b> between the two versions — the artifact, the
-element, the old and the new constraint (not just "profile X was revised").</li>
-<li><b>What it means for existing data:</b> does data that conformed to the
-previous version still validate against the new one? If not, which resources
-and elements are affected, and how does the failure show up?</li>
-<li><b>What implementers should do:</b> the authors' recommendation for
-migrating existing data to the new version — transformation steps, default
-values, re-coding guidance — or an explicit statement that no migration path
-is provided and why.</li>
-</ul>
-<p><b>What counts as breaking</b> — treat a change as breaking if it does any
-of the following, even when it looks small: tightens a cardinality
-(<code>0..*</code> → <code>1..1</code>), raises a binding strength (example →
-required), removes codes from a required value set, removes or renames an
-element or a slice, narrows a type, adds an invariant or a must-support
-obligation, or changes a canonical URL. When in doubt, report it as
-breaking.</p>
-<p><b>Breaking for whom:</b> state both perspectives — <i>stored data</i>
-(instances valid against the old version) and <i>implementations</i> (clients
-and servers built against it; a removed search parameter breaks
-implementations while every stored instance stays valid).</p>
-<p><b>The version number will not warn anyone.</b> The KDS calendar versioning
-scheme (<code>YYYY.n.n</code>) carries no major-version signal the way SemVer
-does — this changelog section is the <i>only</i> warning a reader gets.</p>
-<p><b>Link the technical delta.</b> From the second formal publication on,
-enable the IG Publisher's version comparison (<code>version-comparison</code>
-in <code>sushi-config.yaml</code> — see the <a href="version-history.html">
-Versioning</a> page for the setup and its prerequisites); it publishes a
-machine-generated comparison at
-<code>comparison-v&lt;previous&gt;/index.html</code>. Link it from the version
-section, so the prose explanation and the technical diff sit side by side.</p>
-<p>Mark such entries clearly (for example, prefix them with
-<b>BREAKING:</b>) so a reader scanning the section cannot miss them.</p>
-</div>
-
 ---
+
+#### Version 2027.0.0
+
+**Date:** 2026-12-19
+
+- **Fixed**: Slicing-system changed to SNOMED CT without version
+- **Added**: CRMI added to all Ressources
+- **Breaking Change:** Corrected canonical URL of `ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation` (previous URL contained a typo: `implemantation`).
+- **Breaking Change:** Corrected canonical URL of the Logical Model from `StructureDefinition/LogicalModel/Bildgebung` to `StructureDefinition/mii-lm-bildgebung`.
+- **Fixed:** Added a dedicated ValueSet for imaging observables and applied it as a required binding to `Observation.code` in `MeasurementObservation` profile. This separation ensures that the codes used for the measurements correspond to the intended ValueSet and that no invalid codes from the previous Findings ValueSet are used.
+
 #### Version 2027.0.0-ballot.1
 
-**Date:** 206-09-15
+**Date:** 2026-09-15
 
-- **Changed**: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
+- **Changed**: Update dependencies
 
 #### Version 2027.0.0-ballot
 
@@ -86,19 +57,19 @@ section, so the prose explanation and the technical diff sit side by side.</p>
 
 #### Version 2026.0.0
 
-- Changed: renamed to module Bildgebung
-- Changed: SliceThickness usable at series and instance level
-- Changed: repaired slice rules in the Composition and in the PT extension
-- Changed: new ValueSet for LocationQualifier
-- Fixed: restored page content of the NM extension
-- Added: ConvolutionalKernel added to the CT extension
-- Changed: revised module description
-- Added: Conformance page added
-- Changed: search parameters integrated into the Core Dataset module Meta from v2026 on
-- Changed: extension SupportingInfo in DiagnosticReport now taken from the HL7 package
-- Changed: extension BodyStructure in Observation now taken from the HL7 package
-- Fixed: corrected invalid codes
-- Fixed: moved the BodyStructure extension of Observation to Observation.bodySite
+- **Changed:** renamed to module Bildgebung
+- **Changed:** SliceThickness usable at series and instance level
+- **Changed:** repaired slice rules in the Composition and in the PT extension
+- **Changed:** new ValueSet for LocationQualifier
+- **Fixed:** restored page content of the NM extension
+- **Added:** ConvolutionalKernel added to the CT extension
+- **Changed:** revised module description
+- **Added:** Conformance page added
+- **Changed:** search parameters integrated into the Core Dataset module Meta from v2026 on
+- **Changed:** extension SupportingInfo in DiagnosticReport now taken from the HL7 package
+- **Changed:** extension BodyStructure in Observation now taken from the HL7 package
+- **Fixed:** corrected invalid codes
+- **Fixed:** moved the BodyStructure extension of Observation to Observation.bodySite
 
 #### Version 2026.0.0-ballot
 

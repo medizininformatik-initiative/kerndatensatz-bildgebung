@@ -2,8 +2,11 @@ Instance: mii-exa-bildgebung-bildgebungsstudie-mr
 InstanceOf: MII_PR_Bildgebung_Bildgebungsstudie
 Usage: #example
 Title: "MII Example Bildgebung Imaging Study MR"
+Description: "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (mit Instanzlevel)"
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
 * extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund].valueString = "Verdacht auf Kreuzbandruptur"
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht].valueReference = Reference(mii-exa-bildgebung-bodyweight)
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse].valueReference = Reference(mii-exa-bildgebung-bodyheight)
 * status = #available
 * modality = $DCM#MR "Magnetic Resonance"
 * subject = Reference(Patient/mii-exa-bildgebung-radiologischer-patient)
@@ -37,8 +40,8 @@ Title: "MII Example Bildgebung Imaging Study MR"
 * series.modality = $DCM#MR "Magnetic Resonance"
 * series.description = "pd_tse_sag"
 * series.numberOfInstances = 28
-* series.bodySite = $sct#72696002 "Knee region structure (body structure)"
-* series.laterality = $sct#24028007 "Right" 
+* series.bodySite =  $sct-no-ver#72696002 "Knee region structure (body structure)"
+* series.laterality =  $sct-no-ver#24028007 "Right" 
 * series.started = "2024-07-19T12:03:30+02:00"
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[pixelSpacingX].valueQuantity.value = 0.260417
 * series.instance.extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-instanz-details].extension[pixelSpacingX].valueQuantity.unit = "millimeter"

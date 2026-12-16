@@ -11,8 +11,8 @@ the standardized secondary use of routine clinical data for medical research.
 
 | Publication |                                     |
 | ----------- | ----------------------------------- |
-| Date        | 2026-09-15                          |
-| Version     | 2027.0.0-ballot.1 (CalVer `YYYY.n.n`) |
+| Date        | 2026-12-19                          |
+| Version     | 2027.0.0                            |
 | Status      | active                              |
 | Realm       | DE                                  |
 
@@ -114,13 +114,13 @@ are represented as a study (cf. submodule "Metadata").
 ### Target audience
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementers</h5>
+<h4>Implementers</h4>
 <p>Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.<br/>
 → see <a href="profiles.html">Profiles</a> and <a href="logical-models.html">Logical Models</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Researchers</h5>
+<h4>Researchers</h4>
 <p>Scientists using KDS data for medical research.<br/>
 → see <a href="guidance.html">Guidance</a>.</p>
 </div>

@@ -1,0 +1,21 @@
+# retired-files.txt — files the template once shipped in scripts/ and has
+# removed since, one line per version it shipped: <git blob SHA> <path below scripts/>.
+#
+# sync-scripts.sh removes a module's copy only when the copy is byte-identical
+# to one of these versions (`git hash-object`); a changed copy is reported and
+# left alone. The removal shows in the sync pull request, which a maintainer
+# reviews. scripts/retired-files.template-test.mjs keeps this list complete:
+# when the template removes a file from scripts/, add its versions here.
+20faa1cb25bd439e8ab01c7068ef6f47ea3137a7 ig-stats.py
+2c1ccfebd819f39250db34968c12c61d99cfe824 ig-stats.py
+3eb6b10a97300494dbeeb804896237cf92526791 ig-stats.py
+6306e52e4ed5c183ecb80c33bdd6afb7e273bcab ig-translate.sh
+8cdfa71be5cd1981842da9176c66c5bd5cc45a53 ig-translate.sh
+2ce4dd37be64b21d142a4bbbd9363d0268f335e4 publication-url-consistency.test.mjs
+b9f8f63e34a86b23f01c8a93421d4545cd6f320b sync-skills.sh
+ecb1ec83f6174485eb0724971beb5551d2ed4834 sync-skills.sh
+44f1694d6b13baedf97abb7a627f7d780f44a517 update-demo-links.mjs
+83d3c7d31ca5e7befb19049c47261589e660226a update-demo-links.test.mjs
+a10ff070a2cee13a2628da764975dd7567ce040e update-demo-links.test.mjs
+0273c7b457b7f6ed551229231ee52d29662ff627 vendored-skills.test.mjs
+802939c7ed2a63244539281684eb71a300480f0b vendored-skills.test.mjs

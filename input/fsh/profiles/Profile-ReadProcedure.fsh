@@ -16,6 +16,17 @@ Description: "Diese Profil beschreibt die radiologische Befundungsprozedur. Es l
 * insert PR_CS_VS_Date
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* ^experimental = false
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2024-12-19)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C115715)
+* insert CRMIArtifactContributors
 * id MS
 * meta MS
 * meta.source MS
@@ -28,13 +39,13 @@ Description: "Diese Profil beschreibt die radiologische Befundungsprozedur. Es l
 * category ^short = "Kategorie"
 * category ^definition = "Diagnostische Maßnahmen | Bildgebende Diagnostik | Operationen | Medikamente | Nichtoperative therapeutische Maßnahmen | Ergänzende Maßnahmen"
 * category.coding 1.. MS
-* category.coding[sct] = $sct#363679005 "Imaging (procedure)"
+* category.coding[sct] =  $sct-no-ver#363679005
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
 * code MS
 * code ^short = "Code"
 * code ^definition = "Code aus OPS - Operationen- und Prozedurenschlüssel, SNOMED CT oder andere."
-* code.coding[sct] = $sct#28191001 "Consultation and report by radiologist (procedure)"
+* code.coding[sct] =  $sct-no-ver#28191001
 * code.coding.system 1.. MS
 * code.coding.code 1.. MS
 * subject MS

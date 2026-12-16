@@ -10,6 +10,18 @@
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
       "valueString": "Verdacht auf Karzinom"
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+      "valueReference": {
+        "reference": "Observation/mii-exa-bildgebung-bodyweight"
+      }
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+      "valueReference": {
+        "reference": "Observation/mii-exa-bildgebung-bodyheight"
+      }
     }
   ],
   "series": [
@@ -24,7 +36,6 @@
                   {
                     "code": "35321007",
                     "system": "http://snomed.info/sct",
-                    "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                     "display": "Fluorodeoxyglucose (18-F) (substance)"
                   }
                 ]
@@ -37,7 +48,6 @@
                   {
                     "code": "77004003",
                     "system": "http://snomed.info/sct",
-                    "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                     "display": "Fluorine-18 (substance)"
                   }
                 ]
@@ -159,13 +169,11 @@
       "bodySite": {
         "code": "51185008",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Thoracic structure (body structure)"
       },
       "laterality": {
         "code": "66459002",
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Unilateral"
       },
       "started": "2024-07-19T12:03:30+02:00"

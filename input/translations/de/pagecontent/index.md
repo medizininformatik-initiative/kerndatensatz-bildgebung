@@ -11,8 +11,8 @@ Sekundärnutzung klinischer Routinedaten für die medizinische Forschung.
 
 | Veröffentlichung |                                     |
 | ---------------- | ----------------------------------- |
-| Datum            | 15.09.2026                          |
-| Version          | 2027.0.0-ballot.1 (CalVer `YYYY.n.n`) |
+| Datum            | 19.12.2026                          |
+| Version          | 2027.0.0                            |
 | Status           | active                              |
 | Realm            | DE                                  |
 
@@ -124,13 +124,13 @@ zugrunde liegenden Bilder, die als Studie dargestellt werden (vgl. Teilmodul
 ### Zielgruppen
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementierende</h5>
+<h4>Implementierende</h4>
 <p>Datenintegrationszentren (DIZ), Software-Entwickler:innen und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br/>
 → siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Forschende</h5>
+<h4>Forschende</h4>
 <p>Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.<br/>
 → siehe <a href="guidance.html">Guidance</a>.</p>
 </div>

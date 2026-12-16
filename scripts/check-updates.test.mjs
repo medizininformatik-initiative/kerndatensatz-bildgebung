@@ -11,7 +11,6 @@ import {
   parseWorkflowEnvPin,
   parseSushiDependencies,
   parseIgIniTemplate,
-  parseSkillsLockRef,
   mergeWatchedDeps,
   latestFromPackageList,
   resolveTemplateLatest,
@@ -38,6 +37,24 @@ test("compareVersions compares numerically per segment", () => {
   assert.equal(compareVersions("1.0.0", "1.0.0"), 0);
   assert.equal(compareVersions("v1.2.3", "1.2.3"), 0);
   assert.equal(compareVersions("1.0", "1.0.1"), -1); // missing segment = 0
+});
+
+test("compareVersions orders pre-releases as SemVer does", () => {
+  // a pre-release of a newer version beats the older release (meta ballot)
+  assert.equal(compareVersions("2027.0.0-ballot", "2026.0.0"), 1);
+  assert.equal(compareVersions("2026.0.0", "2027.0.0-ballot"), -1);
+  // ... and sorts before its own release
+  assert.equal(compareVersions("2027.0.0-ballot", "2027.0.0"), -1);
+  assert.equal(compareVersions("2027.0.0", "2027.0.0-ballot"), 1);
+  // pre-release identifiers: numeric ones numerically, more fields win
+  assert.equal(compareVersions("1.0.0-rc.2", "1.0.0-rc.10"), -1);
+  // legacy names as meta published them (2027.0.0-ballot.rc1 … rc3): more fields win
+  assert.equal(compareVersions("1.0.0-ballot", "1.0.0-ballot.rc1"), -1);
+  // the ADR 0002 scheme sorts after them: rc.1 comes after ballot.rc3
+  assert.equal(compareVersions("2027.0.0-ballot.rc3", "2027.0.0-rc.1"), -1);
+  assert.equal(compareVersions("1.0.0-1", "1.0.0-alpha"), -1);
+  assert.equal(compareVersions("1.0.0-ballot", "1.0.0-ballot"), 0);
+  assert.equal(compareVersions("1.0.0+build.5", "1.0.0"), 0); // build metadata ignored
 });
 
 // --- parsePackageJsonPin ----------------------------------------------------
@@ -121,6 +138,28 @@ test("parseSushiDependencies stops at the end of the block", () => {
   assert.equal("Home" in deps, false);
 });
 
+test("parseSushiDependencies reads SUSHI's long form (version + uri) (#95)", () => {
+  const yaml = `
+dependencies:
+  de.basisprofil.r4: 1.6.0
+  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+  some.floating.long:
+    version: current
+  hl7.fhir.uv.crmi: 2.0.0
+pages:
+  index.md: {}
+`;
+  // Before #95 the indented `version: 3.0.1` came back as a dependency
+  // called "version", and de.ihe-d.terminology was missing.
+  assert.deepEqual(parseSushiDependencies(yaml), {
+    "de.basisprofil.r4": "1.6.0",
+    "de.ihe-d.terminology": "3.0.1",
+    "hl7.fhir.uv.crmi": "2.0.0",
+  });
+});
+
 test("parseSushiDependencies handles text without a dependencies block", () => {
   assert.deepEqual(parseSushiDependencies("id: x\nname: y\n"), {});
 });
@@ -136,11 +175,24 @@ test("parseIgIniTemplate reads a pinned template reference", () => {
 });
 
 test("parseIgIniTemplate returns version null for the vendored path form", () => {
-  // bring-up fallback per docs/recipes/switch-template-to-published.md
+  // offline fallback per docs/recipes/switch-template-to-published.md
   assert.deepEqual(parseIgIniTemplate("[IG]\ntemplate = ig-template\n"), {
     id: "ig-template",
     version: null,
   });
+});
+
+test("parseIgIniTemplate returns version null for the interim URL form", () => {
+  // the default since 2026-08-28: the publisher fetches the repository zip of
+  // the released default branch at build time (docs/concepts.md section 2) —
+  // no version pin, so the dependency row reports it as not-a-pin.
+  assert.deepEqual(
+    parseIgIniTemplate("[IG]\ntemplate = https://github.com/medizininformatik-initiative/ig-template-mii-kds\n"),
+    {
+      id: "https://github.com/medizininformatik-initiative/ig-template-mii-kds",
+      version: null,
+    },
+  );
 });
 
 test("parseIgIniTemplate keeps floating labels visible (not silently ok)", () => {
@@ -153,56 +205,6 @@ test("parseIgIniTemplate skips INI comments and handles absence", () => {
   assert.equal(parseIgIniTemplate(ini), null);
   assert.equal(parseIgIniTemplate("[IG]\nig = x\n"), null);
   assert.equal(parseIgIniTemplate(null), null);
-});
-
-// --- parseSkillsLockRef -----------------------------------------------------
-
-// Shape mirrors the real skills-lock.json written by `npx skills add` (verified
-// against forschungsgruppe-digital-health/agent-skills@v0.12.0).
-const SKILLS_LOCK = JSON.stringify({
-  version: 1,
-  skills: {
-    "fhir-ig-analysis": {
-      source: "forschungsgruppe-digital-health/agent-skills",
-      ref: "v0.12.0",
-      sourceType: "github",
-      skillPath: "skills/fhir-ig-analysis/SKILL.md",
-      computedHash: "7228e9a7",
-    },
-    "fhir-ig-translation": {
-      source: "forschungsgruppe-digital-health/agent-skills",
-      ref: "v0.12.0",
-      sourceType: "github",
-      skillPath: "skills/fhir-ig-translation/SKILL.md",
-      computedHash: "8bb2ec02",
-    },
-  },
-});
-
-test("parseSkillsLockRef reads the pinned catalog ref", () => {
-  assert.equal(
-    parseSkillsLockRef(SKILLS_LOCK, "forschungsgruppe-digital-health/agent-skills"),
-    "v0.12.0",
-  );
-});
-
-test("parseSkillsLockRef ignores entries from another source", () => {
-  assert.equal(parseSkillsLockRef(SKILLS_LOCK, "someone-else/skills"), null);
-});
-
-test("parseSkillsLockRef refuses a lock that pins two refs at once", () => {
-  const mixed = JSON.parse(SKILLS_LOCK);
-  mixed.skills["fhir-ig-translation"].ref = "v0.11.0";
-  assert.equal(
-    parseSkillsLockRef(JSON.stringify(mixed), "forschungsgruppe-digital-health/agent-skills"),
-    null,
-  );
-});
-
-test("parseSkillsLockRef tolerates broken or empty input", () => {
-  assert.equal(parseSkillsLockRef("not json", "x/y"), null);
-  assert.equal(parseSkillsLockRef("{}", "x/y"), null);
-  assert.equal(parseSkillsLockRef('{"skills":{}}', "x/y"), null);
 });
 
 // --- mergeWatchedDeps -------------------------------------------------------
@@ -294,6 +296,12 @@ test("statusFor classifies the four row states", () => {
   assert.equal(statusFor("2.2.11", null), "lookup failed");
 });
 
+test("statusFor never proposes going back from a newer pre-release", () => {
+  // meta 2027.0.0-ballot pinned while 2026.0.0 is the latest release
+  assert.equal(statusFor("2027.0.0-ballot", "2026.0.0"), "ahead of latest release");
+  assert.equal(statusFor("2027.0.0-ballot", "2027.0.0"), "update available");
+});
+
 test("templateStatusFor lets 'not yet published' win over 'lookup failed'", () => {
   assert.equal(
     templateStatusFor("1.0.0", { latest: null, source: "not yet published" }),
@@ -347,4 +355,5 @@ test("hasUpdates is true only when a row proposes an update", () => {
   assert.equal(hasUpdates([{ status: "ok" }, { status: "pin not found" }]), false);
   assert.equal(hasUpdates([{ status: "ok" }, { status: "update available" }]), true);
   assert.equal(hasUpdates([{ status: "not yet published" }]), false);
+  assert.equal(hasUpdates([{ status: "ahead of latest release" }]), false);
 });
