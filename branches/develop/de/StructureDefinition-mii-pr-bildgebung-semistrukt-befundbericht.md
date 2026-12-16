@@ -389,7 +389,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
           },
           {
             "url" : "content",
-            "valueString" : "vorläufig | engültig | geändert | fehlerhafte Eingabe"
+            "valueString" : "vorläufig | endgültig | geändert | fehlerhafte Eingabe"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },

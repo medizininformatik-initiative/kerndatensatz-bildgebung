@@ -14,7 +14,7 @@ Profil: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebun
 
 **location**: Breast structure (body structure)
 
-**locationQualifier**: Left (qualifier value)
+**locationQualifier**: Lateral (qualifier value)
 
 **patient**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-bildgebung-radiologischer-patient.md)
 
@@ -46,8 +46,8 @@ Profil: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebun
   "locationQualifier" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "7771000",
-      "display" : "Left (qualifier value)"
+      "code" : "49370004",
+      "display" : "Lateral (qualifier value)"
     }]
   }],
   "patient" : {

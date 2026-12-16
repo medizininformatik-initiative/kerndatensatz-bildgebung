@@ -353,7 +353,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
           },
           {
             "url" : "content",
-            "valueString" : "vorläufig | engültig | geändert | fehlerhafte Eingabe"
+            "valueString" : "vorläufig | endgültig | geändert | fehlerhafte Eingabe"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
