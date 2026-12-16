@@ -191,8 +191,8 @@ git push origin release/v2026.0.1
 
 Open a PR from `release/v2026.0.1` into `dev` (then promote `dev` → `main` per
 `CONTRIBUTING.md`). The **reusable FHIR validation workflow** (`validation.yml`) runs on the
-PR and is the authoritative error gate (the wiki's `DOTNET_FHIR_VALIDATION` /
-`JAVA_FHIR_VALIDATION`). Wait for it to pass before merging.
+PR and is the authoritative error gate (jobs `dotnet-validation` /
+`java-validation`). Wait for it to pass before merging.
 
 > **Why validate before tagging:** the tag is the point of no return — it drives
 > release creation. Catch FHIR errors on the PR, not after the tag is public.

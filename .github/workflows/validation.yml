@@ -145,14 +145,14 @@ jobs:
       # Pinned Java validator (fixed versions); mirrors the reusable workflow's
       # own default at the pinned SHA. Overridable via the repo variable.
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.5.7' }}
-      # Validator options come from the ORG-LEVEL variable (same as main.yml):
+      # Validator options come from the ORG-LEVEL variable:
       # it carries -advisor-file advisor.json, -authorise-non-conformant-tx-servers
       # (without which validator_cli refuses SU-TermServ and exits 1) and
       # -output validation.json (without which the reusable workflow's renderer
       # step fails with ENOENT on ./validation.json). Hardcoding a subset here
       # is what broke this job — always inherit the central value.
       JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS }}
-      # Same accepted suppression as main.yml: the CR example trips a duplicate
+      # Accepted suppression: the CR example trips a duplicate
       # DICOM ValueSet URL (CID 4014) in the SU-TermServ context — a known
       # package-duplication issue, not a profile error.
       VALIDATION_REPORT_FILTERS: |
