@@ -33,7 +33,7 @@ issue or a pull request, link it.
 
 #### Version 2027.0.0
 
-**Date:** 2026-12-19
+**Date:** 2026-12-16
 
 - **Fixed**: Slicing-system changed to SNOMED CT without version
 - **Added**: CRMI added to all Ressources

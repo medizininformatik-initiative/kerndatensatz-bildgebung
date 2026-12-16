@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page code-systems.md (de) -->
 
 This page describes the terminologies used by the **Bildgebung** module and
 the code systems the module defines. The complete, automatically generated
@@ -54,10 +53,10 @@ available at:
 
 ### Further code systems used
 
-* identifierType: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0203.html>
-* diagnosticServiceSectionId: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0074.html>
-* observationType: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0936.html>
-* Observation Category Codes: <https://terminology.hl7.org/6.0.2/CodeSystem-observation-category.html>
+- identifierType: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0203.html>
+- diagnosticServiceSectionId: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0074.html>
+- observationType: <https://terminology.hl7.org/6.0.2/CodeSystem-v2-0936.html>
+- Observation Category Codes: <https://terminology.hl7.org/6.0.2/CodeSystem-observation-category.html>
 
 Units of measurement for measured values MUST be given in
 [UCUM](https://unitsofmeasure.org/ucum) units so that results can be converted

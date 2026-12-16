@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page profiles.md (de) -->
 
 This page lists the FHIR profiles of the **Bildgebung** module. The module's
 extensions are listed on the [Extensions](extensions.html) page; the complete,

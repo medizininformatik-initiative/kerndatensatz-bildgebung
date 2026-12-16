@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page examples.md (de) -->
 
 This page lists the example instances of the **Bildgebung** module. The
 complete, automatically generated list of all examples can be found in the

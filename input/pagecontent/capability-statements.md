@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page capability-statements.md (de) -->
 
 To enable decentralized data analysis via the German Portal for Medical
 Research Data (FDPG) of the Medical Informatics Initiative, the

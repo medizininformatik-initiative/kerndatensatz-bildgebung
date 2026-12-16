@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page logical-models.md (de) -->
 
 ### Datasets including descriptions
 

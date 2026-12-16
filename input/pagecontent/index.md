@@ -1,5 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW machine translation of source page index.md (de) -->
 
 ### Introduction
 
@@ -9,12 +8,12 @@ It covers the module's use cases and the associated FHIR profiles, extensions
 and terminology resources in their normative form. The MII Core Dataset enables
 the standardized secondary use of routine clinical data for medical research.
 
-| Publication |                                     |
-| ----------- | ----------------------------------- |
-| Date        | 2026-12-19                          |
-| Version     | 2027.0.0                            |
-| Status      | active                              |
-| Realm       | DE                                  |
+| Publication |            |
+| ----------- | ---------- |
+| Date        | 2026-12-16 |
+| Version     | 2027.0.0   |
+| Status      | active     |
+| Realm       | DE         |
 
 ### Module description
 
