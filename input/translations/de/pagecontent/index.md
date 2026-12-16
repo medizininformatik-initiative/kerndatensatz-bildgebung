@@ -9,12 +9,12 @@ FHIR-Profile, Extensions und Terminologie-Ressourcen in ihrer verbindlichen
 Form beschrieben. Der MII-Kerndatensatz ermöglicht die standardisierte
 Sekundärnutzung klinischer Routinedaten für die medizinische Forschung.
 
-| Veröffentlichung |                                     |
-| ---------------- | ----------------------------------- |
-| Datum            | 19.12.2026                          |
-| Version          | 2027.0.0                            |
-| Status           | active                              |
-| Realm            | DE                                  |
+| Veröffentlichung |            |
+| ---------------- | ---------- |
+| Datum            | 16.12.2026 |
+| Version          | 2027.0.0   |
+| Status           | active     |
+| Realm            | DE         |
 
 ### Beschreibung des Moduls
 

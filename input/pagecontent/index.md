@@ -10,7 +10,7 @@ the standardized secondary use of routine clinical data for medical research.
 
 | Publication |            |
 | ----------- | ---------- |
-| Date        | 2026-12-19 |
+| Date        | 2026-12-16 |
 | Version     | 2027.0.0   |
 | Status      | active     |
 | Realm       | DE         |
