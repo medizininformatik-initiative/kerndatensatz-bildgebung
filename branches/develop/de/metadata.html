@@ -520,15 +520,6 @@ zusammen mit einer
 und den Parametern <code class="language-plaintext highlighter-rouge">path-expansion-params</code> / <code class="language-plaintext highlighter-rouge">pin-manifest</code>.</li>
 </ul>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Aktivieren Sie die für Ihr Modul nötigen Blöcke und ziehen Sie die
-Tabellen oben nach. Wenn Ihr Modul die CRMI-Shareable-/Publishable-Profile
-zusätzlich auf seine eigenen StructureDefinitions, CapabilityStatements,
-CodeSysteme und ValueSets anwendet — das Idiom aus <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> ist
-ein gemeinsames <code class="language-plaintext highlighter-rouge">RuleSet</code> in <a href="https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a> —, ergänzen Sie die
-entsprechenden Zeilen.]</p>
-</blockquote>
-
 <h5 id="codesystem-supplements">CodeSystem-Supplements</h5>
 
 <p>Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das
@@ -588,24 +579,9 @@ implementierten Version passen.</p>
 
 <h4 id="manifest-und-reproduzierbarkeit">Manifest und Reproduzierbarkeit</h4>
 
-<p>Kanonische Referenzen werden im gebauten Paket gepinnt (<code class="language-plaintext highlighter-rouge">pin-canonicals:
-pin-all</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>); das ist eine CRMI-Erwartung und macht die
-Ausgabe stabil.</p>
+<p>Der IG verwendet eine <a href="Parameters-mii-param-bildgebung-manifest.html">CRMI Manifest Parameters-Ressource</a> zusammen mit IG-Publisher-Parametern für kanonisches Pinning und Terminologieexpansion. Das Manifest dokumentiert versionsbezogene Parameter, die dazu beitragen, generierte Ausgaben und Validierung reproduzierbarer zu machen.</p>
 
-<p>Ein Modul, das zusätzlich eine reproduzierbare Terminologie-Expansion will,
-ergänzt eine CRMI-Manifest-Parameters-Ressource — das Idiom aus
-<code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> ist <code class="language-plaintext highlighter-rouge">Parameters/mii-param-&lt;slug&gt;-manifest</code> —, verlinkt sie
-über <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code> aus dem <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> und weist den
-Publisher mit <code class="language-plaintext highlighter-rouge">path-expansion-params</code> und <code class="language-plaintext highlighter-rouge">pin-manifest</code> darauf hin. Lesende wie
-Werkzeuge haben dann eine stabile Stelle, an der die Parameter für Expansion und
-Paket-Pinnung einsehbar sind.</p>
-
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Ergänzen Sie das Manifest Ihres Moduls (siehe die auskommentierten
-Blöcke in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>) und verlinken Sie hier die erzeugte
-<code class="language-plaintext highlighter-rouge">Parameters</code>-Seite — oder halten Sie ausdrücklich fest, dass dieses Modul
-keine Expansions-Parameter pinnt.]</p>
-</blockquote>
+<p>Das Manifest wird aus der <a href="ImplementationGuide-mii-ig-bildgebung.html"><code class="language-plaintext highlighter-rouge">ImplementationGuide</code>-Ressource</a> über <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code> verlinkt. Der IG Publisher verwendet dasselbe Manifest außerdem über die Publikationskonfiguration. Dadurch erhalten Leserinnen und Leser sowie Werkzeuge eine stabile Stelle, an der die Parameter für Expansion und Package-Pinning eingesehen werden können. Dieser IG definiert derzeit keine <code class="language-plaintext highlighter-rouge">CRMIManifestLibrary</code>; der aktuelle Mechanismus ist die vom Publisher verwendete und über die IG-Metadaten offengelegte Manifest-<code class="language-plaintext highlighter-rouge">Parameters</code>-Ressource.</p>
 
 <h4 id="bezug-zu-fair">Bezug zu FAIR</h4>
 
@@ -767,11 +743,14 @@ dauerhaft identifizierter FAIR-Datensatz behauptet.</p>
   </tbody>
 </table>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Die Tabelle führt die Indikatoren der Priorität <em>Essential</em> auf. Wenn
-Ihr Modul die vollständige Selbsteinschätzung will, ergänzen Sie die
+<blockquote>
+  <p>[TODO: Die Tabelle führt die Indikatoren der Priorität <em>Essential</em> auf. Wenn</p>
+
+  <blockquote>
+    <p class="ig-highlight ig-highlight-grey">Ihr Modul die vollständige Selbsteinschätzung will, ergänzen Sie die
 Indikatoren der Prioritäten <em>Important</em> und <em>Useful</em> — <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code>
 führt die vollständige Tabelle.]</p>
+  </blockquote>
 </blockquote>
 
 <h4 id="praktische-nutzung">Praktische Nutzung</h4>
@@ -823,7 +802,7 @@ Ressourcen die vollständigen maschinenlesbaren Metadaten.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 16:47:00 +0000">
+  <span title="2026-12-16 17:00:00 +0000">
     2026-12-16
   </span>
 

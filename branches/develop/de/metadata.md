@@ -57,8 +57,6 @@ In diesem Gerüst nicht aktiviert, aber als auskommentierte Blöcke in `sushi-co
 * [Artifact Related Artifact](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html) — eine Literaturangabe zum Modul.
 * [CQF Expansion Parameters](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html) zusammen mit einer [CRMI-Manifest-Parameters](https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html)-Ressource und den Parametern `path-expansion-params` / `pin-manifest`.
 
-> [TODO: Aktivieren Sie die für Ihr Modul nötigen Blöcke und ziehen Sie die Tabellen oben nach. Wenn Ihr Modul die CRMI-Shareable-/Publishable-Profile zusätzlich auf seine eigenen StructureDefinitions, CapabilityStatements, CodeSysteme und ValueSets anwendet — das Idiom aus `kerndatensatz-basis` ist ein gemeinsames `RuleSet` in [`input/fsh/rulesets/crmi.fsh`](https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/blob/main/input/fsh/rulesets/crmi.fsh) —, ergänzen Sie die entsprechenden Zeilen.]
-
 ##### CodeSystem-Supplements
 
 Veröffentlicht ein Modul CodeSystem-Supplements, ist zu beachten: Das CRMI-Profil **ShareableCodeSystem** verlangt `CodeSystem.caseSensitive`, während die FHIR-Validierung warnt, dass ein Supplement `caseSensitive` nicht erneut angeben sollte, weil das dem ergänzten CodeSystem widersprechen könnte. [kerndatensatz-basis](https://github.com/medizininformatik-initiative/kerndatensatz-basis) beansprucht deshalb bei Supplements nur das **Publishable**-CRMI-Profil und lässt das Shareable-Profil weg.
@@ -80,11 +78,9 @@ Das Modul verwendet die Kalender-Versionierung in der SemVer-kompatiblen numeris
 
 #### Manifest und Reproduzierbarkeit
 
-Kanonische Referenzen werden im gebauten Paket gepinnt (`pin-canonicals: pin-all` in `sushi-config.yaml`); das ist eine CRMI-Erwartung und macht die Ausgabe stabil.
+Der IG verwendet eine [CRMI Manifest Parameters-Ressource](Parameters-mii-param-bildgebung-manifest.md) zusammen mit IG-Publisher-Parametern für kanonisches Pinning und Terminologieexpansion. Das Manifest dokumentiert versionsbezogene Parameter, die dazu beitragen, generierte Ausgaben und Validierung reproduzierbarer zu machen.
 
-Ein Modul, das zusätzlich eine reproduzierbare Terminologie-Expansion will, ergänzt eine CRMI-Manifest-Parameters-Ressource — das Idiom aus `kerndatensatz-basis` ist `Parameters/mii-param-<slug>-manifest` —, verlinkt sie über `cqf-expansionParameters` aus dem `ImplementationGuide` und weist den Publisher mit `path-expansion-params` und `pin-manifest` darauf hin. Lesende wie Werkzeuge haben dann eine stabile Stelle, an der die Parameter für Expansion und Paket-Pinnung einsehbar sind.
-
-> [TODO: Ergänzen Sie das Manifest Ihres Moduls (siehe die auskommentierten Blöcke in `sushi-config.yaml`) und verlinken Sie hier die erzeugte `Parameters`-Seite — oder halten Sie ausdrücklich fest, dass dieses Modul keine Expansions-Parameter pinnt.]
+Das Manifest wird aus der [`ImplementationGuide`-Ressource](ImplementationGuide-mii-ig-bildgebung.md) über `cqf-expansionParameters` verlinkt. Der IG Publisher verwendet dasselbe Manifest außerdem über die Publikationskonfiguration. Dadurch erhalten Leserinnen und Leser sowie Werkzeuge eine stabile Stelle, an der die Parameter für Expansion und Package-Pinning eingesehen werden können. Dieser IG definiert derzeit keine `CRMIManifestLibrary`; der aktuelle Mechanismus ist die vom Publisher verwendete und über die IG-Metadaten offengelegte Manifest-`Parameters`-Ressource.
 
 #### Bezug zu FAIR
 
@@ -117,7 +113,8 @@ Die mitgelieferten Beispielinstanzen zeigen FAIR-relevante FHIR-Strukturen für 
 | R1.3 | RDA-R1.3-01D | Daten entsprechen einem Community-Standard | Die Beispiele deklarieren die Profile dieses Moduls. Produktiv muss die Konformität gegen Profile, Bindings und CapabilityStatement-Erwartungen validiert werden. |
 | R1.3 | RDA-R1.3-02M | Metadaten sind gemäß einem Community-Standard maschinenverständlich | CRMI-konforme FHIR-Metadaten als JSON/XML und als FHIR-Paket im NPM-Format des IG-Publisher-Ökosystems. |
 
-> [TODO: Die Tabelle führt die Indikatoren der Priorität **Essential** auf. Wenn Ihr Modul die vollständige Selbsteinschätzung will, ergänzen Sie die Indikatoren der Prioritäten **Important** und **Useful** — `kerndatensatz-basis` führt die vollständige Tabelle.]
+> [TODO: Die Tabelle führt die Indikatoren der Priorität **Essential** auf. Wenn
+> Ihr Modul die vollständige Selbsteinschätzung will, ergänzen Sie die Indikatoren der Prioritäten **Important** und **Useful** — `kerndatensatz-basis` führt die vollständige Tabelle.]
 
 #### Praktische Nutzung
 

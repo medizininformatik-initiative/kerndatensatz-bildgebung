@@ -538,14 +538,6 @@ together with a
 resource and the <code class="language-plaintext highlighter-rouge">path-expansion-params</code> / <code class="language-plaintext highlighter-rouge">pin-manifest</code> parameters.</li>
 </ul>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Enable the blocks your module needs and then update the tables above.
-If your module also applies the CRMI shareable/publishable profiles to its own
-StructureDefinitions, CapabilityStatements, CodeSystems and ValueSets — the
-<code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> idiom is a shared <code class="language-plaintext highlighter-rouge">RuleSet</code> in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a> — add the corresponding rows here.]</p>
-</blockquote>
-
 <h5 id="codesystem-supplements">CodeSystem supplements</h5>
 
 <p>Where a module publishes CodeSystem supplements, note that the CRMI
@@ -609,19 +601,9 @@ version being implemented.</p>
 in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>), which is a CRMI expectation and makes the output
 stable.</p>
 
-<p>A module that additionally wants reproducible terminology expansion adds a
-CRMI Manifest Parameters resource — the <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> idiom is
-<code class="language-plaintext highlighter-rouge">Parameters/mii-param-&lt;slug&gt;-manifest</code> — links it from the
-<code class="language-plaintext highlighter-rouge">ImplementationGuide</code> via <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>, and points the publisher at
-it with <code class="language-plaintext highlighter-rouge">path-expansion-params</code> and <code class="language-plaintext highlighter-rouge">pin-manifest</code>. Both readers and tooling
-then have one stable place to inspect the parameters used for expansion and
-package pinning.</p>
+<p>The IG uses a <a href="Parameters-mii-param-bildgebung-manifest.html">CRMI Manifest Parameters resource</a> together with IG Publisher parameters for canonical pinning and terminology expansion. The manifest records version-related parameters that help make generated output and validation more reproducible.</p>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Add the manifest for your module (see the commented blocks in
-<code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>) and link the generated <code class="language-plaintext highlighter-rouge">Parameters</code> resource page here,
-or state explicitly that this module does not pin expansion parameters.]</p>
-</blockquote>
+<p>The manifest is linked from the <a href="ImplementationGuide-mii-ig-bildgebung.html"><code class="language-plaintext highlighter-rouge">ImplementationGuide</code> resource</a> using <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>. The IG Publisher also uses the same manifest through the publication configuration. This gives both readers and tooling a stable place to inspect the parameters used for expansion and package pinning. This IG does not currently define a <code class="language-plaintext highlighter-rouge">CRMIManifestLibrary</code>; the current mechanism is the manifest Parameters resource used by the publisher and exposed through the IG metadata.</p>
 
 <h4 id="relationship-to-fair">Relationship to FAIR</h4>
 
@@ -781,10 +763,13 @@ asserted to be a persistently identified FAIR dataset.</p>
   </tbody>
 </table>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: The table lists the indicators of priority <em>Essential</em>. If your module
-wants the complete self-assessment, extend it with the <em>Important</em> and
+<blockquote>
+  <p>[TODO: The table lists the indicators of priority <em>Essential</em>. If your module</p>
+
+  <blockquote>
+    <p class="ig-highlight ig-highlight-grey">wants the complete self-assessment, extend it with the <em>Important</em> and
 <em>Useful</em> indicators — <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> carries the full table.]</p>
+  </blockquote>
 </blockquote>
 
 <h4 id="practical-use">Practical use</h4>
@@ -834,7 +819,7 @@ metadata.</p>
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.bildgebung#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 16:47:00 +0000">
+  <span title="2026-12-16 17:00:00 +0000">
     2026-12-16
   </span>
 
