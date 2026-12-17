@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-bildgebungsstudie-intro.md (de) -->
 The ImagingStudy profile is used to record imaging studies in a structured way and to represent the associated DICOM header data.
 This profile enables the creation of a study consisting of several DICOM series, which in turn consist of several instances (image slices).
 When a series is created, extensions can be selected that describe the underlying modality of the series in more detail.
@@ -10,31 +9,31 @@ When a series is created, extensions can be selected that describe the underlyin
 The following DICOM tags are intended for the corresponding data elements of the profile.
 The data elements of the individual extensions can be found on the corresponding subpages.
 
-| **Data element in the information model** | **DICOM tag** |
-|---------------------------------------|-------------------------------|
-| Identifier | (0008,0050) / (0020,000D) |
-| Study description | (0008,1030) |
-| Number of contained SOP instances | (0020,1208) |
-| Number of contained series | (0020,1206) |
-| Start | (0008,0020) + (0008,0030) |
-| Person identification | (0010,0020) |
-| Modalities | (0008,0061) |
-| Procedure | (0008,1032) |
-| Imaging reason | (0040,1002) |
-| Body height | (0010,1020) |
-| Body weight | (0010,1030) |
-| Requesting action | (0032,1064) |
-| Series --> modality | (0008,0060) |
-| Series --> body region | (0018,0015) |
-| Series --> start | (0008,0021) + (0008,0031) |
-| Series --> laterality | (0020,0060) |
-| Series --> series number | (0020,0011) |
-| Series --> number of instances contained in the series | (0020,1209) |
-| Series --> series description | (0008,103E) |
-| Series --> series UID | (0020,000E) |
-| Instance --> SOP instance | (0008,0018) |
-| Instance --> SOP class | (0008,0016) |
-| Instance --> instance number | (0020,0013) |
+| **Data element in the information model**              | **DICOM tag**             |
+| ------------------------------------------------------ | ------------------------- |
+| Identifier                                             | (0008,0050) / (0020,000D) |
+| Study description                                      | (0008,1030)               |
+| Number of contained SOP instances                      | (0020,1208)               |
+| Number of contained series                             | (0020,1206)               |
+| Start                                                  | (0008,0020) + (0008,0030) |
+| Person identification                                  | (0010,0020)               |
+| Modalities                                             | (0008,0061)               |
+| Procedure                                              | (0008,1032)               |
+| Imaging reason                                         | (0040,1002)               |
+| Body height                                            | (0010,1020)               |
+| Body weight                                            | (0010,1030)               |
+| Requesting action                                      | (0032,1064)               |
+| Series --> modality                                    | (0008,0060)               |
+| Series --> body region                                 | (0018,0015)               |
+| Series --> start                                       | (0008,0021) + (0008,0031) |
+| Series --> laterality                                  | (0020,0060)               |
+| Series --> series number                               | (0020,0011)               |
+| Series --> number of instances contained in the series | (0020,1209)               |
+| Series --> series description                          | (0008,103E)               |
+| Series --> series UID                                  | (0020,000E)               |
+| Instance --> SOP instance                              | (0008,0018)               |
+| Instance --> SOP class                                 | (0008,0016)               |
+| Instance --> instance number                           | (0020,0013)               |
 
 ---
 

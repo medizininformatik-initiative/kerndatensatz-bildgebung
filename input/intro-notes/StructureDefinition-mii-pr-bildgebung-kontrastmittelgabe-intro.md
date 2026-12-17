@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe-intro.md (de) -->
 This MedicationAdministration resource is used to record the administration of contrast media from the RIS via the imaging procedure. This is an alternative to the representation via the ImagingStudy from the DICOM metadata.
 
 ---

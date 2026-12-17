@@ -1,7 +1,7 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-gewicht-intro.md (de) -->
 This extension records the patient's weight. This attribute is intended to carry the value from the corresponding DICOM tag (Patient's Weight [0010,1030]).
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">
