@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-modalitaet-ct-intro.md (de) -->
 The CT (computed tomography) extension enables the capture of relevant DICOM tags in order to draw conclusions about how the images were acquired.
 A characteristic of computed tomography is the use of X-rays to produce detailed cross-sectional images of the body.
 This information about radiation generation, radiation exposure and the technical parameters of the acquisition is available in the corresponding DICOM tags.
@@ -13,6 +12,7 @@ Relevant DICOM tags:
 - Convolution kernel [(0018,1210) convolutionalKernel]
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">
