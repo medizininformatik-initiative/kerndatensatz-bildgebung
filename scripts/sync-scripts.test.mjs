@@ -131,6 +131,20 @@ test("without --ref the sync takes the latest release tag, not unreleased main",
   rmSync(root, { recursive: true, force: true });
 });
 
+test("dependabot.yml: a module gets only the github-actions entry of the template's file", () => {
+  const { root, src, mod } = fixture();
+  mkdirSync(join(src, ".github"));
+  cpSync(join(repoRoot, ".github/dependabot.yml"), join(src, ".github/dependabot.yml"));
+  commitAll(src, "dependabot");
+  commitAll(mod, "seed");
+  git(["branch", "develop"], mod);
+  sh(["--ref", "main", "--integration-branch", "develop"], mod, { SRC_REPO: src });
+  const synced = readFileSync(join(mod, ".github/dependabot.yml"), "utf8");
+  const ecosystems = [...synced.matchAll(/^\s*- package-ecosystem: (\S+)/gm)].map((m) => m[1]);
+  assert.deepEqual(ecosystems, ["github-actions"]);
+  rmSync(root, { recursive: true, force: true });
+});
+
 test("dependabot.yml: the integration branch is mandatory and never guessed", () => {
   const { root, src, mod } = fixture();
   mkdirSync(join(src, ".github"));

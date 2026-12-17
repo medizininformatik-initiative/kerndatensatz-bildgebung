@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung-intro.md (de) -->
 This CarePlan resource is used to record treatment recommendations.
 
 ---

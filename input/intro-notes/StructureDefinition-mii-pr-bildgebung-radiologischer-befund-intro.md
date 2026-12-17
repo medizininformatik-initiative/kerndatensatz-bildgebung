@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-radiologischer-befund-intro.md (de) -->
 The DiagnosticReport for imaging procedures addresses the documentation of radiological reporting results. Different systems (RIS reporting modules, AI integrations, dedicated systems for structured reporting) deliver information at different levels of detail. This profile addresses these different levels of detail and offers modular stages that build on one another. Each stage adds further concepts and thus enables new fields of application, from routine care up to scientific analyses.
 
 **Stage 1** - Free text in structured form \

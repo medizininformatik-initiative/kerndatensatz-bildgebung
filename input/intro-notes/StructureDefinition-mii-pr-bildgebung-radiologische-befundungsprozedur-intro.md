@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur-intro.md (de) -->
 This Procedure resource is used to record a reading (reporting) procedure. Here it is specified that this is a purely radiological reading procedure.
 
 ---

@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-modalitaet-nm-intro.md (de) -->
 The NM (nuclear medicine imaging) extension enables the capture of relevant DICOM tags in order to draw conclusions about how the images were acquired.
 A characteristic of nuclear medicine is the use of a radiopharmaceutical consisting of a tracer and a radioisotope, which enables metabolic imaging.
 This information about the radiopharmaceutical is nested inside the DICOM tag RadiopharmaceuticalInformationSequence (0054,0016) — so-called nested DICOM tags.
@@ -26,6 +25,7 @@ Implementation:
   If Units is absent or empty, the tag "0028,1054" (RescaleType) can be used.
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

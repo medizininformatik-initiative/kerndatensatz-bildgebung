@@ -1,11 +1,11 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-kontrastmittel-intro.md (de) -->
 This contrast-administration extension makes it possible to state the use of contrast media in the image series and, at the same time, to record details via a reference to the KDS module Medikation (MedicationStatement). The DICOM tag used here carries a boolean value.
 
 Relevant DICOM tags:
 
-* Contrast/Bolus Agent [(0018,0010) contrastBolus]
+- Contrast/Bolus Agent [(0018,0010) contrastBolus]
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

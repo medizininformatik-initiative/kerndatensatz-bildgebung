@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht-intro.md (de) -->
 This Composition resource is used to record semi-structured diagnostic reports of imaging procedures.
 
 ---
