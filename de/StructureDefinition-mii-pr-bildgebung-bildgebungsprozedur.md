@@ -1,18 +1,6 @@
-# MII PR Bildgebung Bildgebungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Bildgebungsprozedur**
+# MII PR Bildgebung Bildgebungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Ressourcenprofil: MII PR Bildgebung Bildgebungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Bildgebungsprozedur |
-
- 
-Darstellung der Befundungsprozedur 
 
 Diese Procedure-Ressource wird verwendet, um die Bildgebungsprozedur zu erfassen. Diese bietet die Möglichkeit die Kontrastmittelgabe sowohl mit dem Befund als auch mit den DICOM-Metadaten zu verwenden.
 
@@ -30,8 +18,8 @@ Beispiel einer Procedure-Ressource, die sich auf die Bildgebung bezieht:
 
 **Usages:**
 
-* Examples for this Profile: [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* Examples for this Profil: [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.json)
 
@@ -49,7 +37,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -57,18 +45,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
+Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -78,7 +55,7 @@ This structure refers to these other structures:
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
 #### Terminology Bindings (Differential)
 
@@ -88,18 +65,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininf
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/StructureDefinition-mii-pr-prozedur-procedure.html) 
-
-** Summary **
-
-Mandatory: 7 elements
- Must-Support: 6 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Bildgebung Anforderung Bildgebung (https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung)](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)
+Diese Struktur ist abgeleitet von [MII_PR_Prozedur_Procedure](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-prozedur-procedure.html) 
 
  
 
@@ -113,6 +79,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-bildgebungsprozedur",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
     "valueCoding" : {
@@ -149,7 +134,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C25218"
+        "code" : "C115715"
       }]
     }
   },
@@ -158,7 +143,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "julian.sass@charite.de"
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
       }]
     }
   },
@@ -220,7 +205,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
+    "valueDate" : "2024-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -229,7 +214,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Bildgebungsprozedur",
   "_name" : {
     "extension" : [{
@@ -270,7 +255,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -438,9 +424,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "363679005",
-        "display" : "Imaging (procedure)"
+        "code" : "363679005"
       }
     },
     {

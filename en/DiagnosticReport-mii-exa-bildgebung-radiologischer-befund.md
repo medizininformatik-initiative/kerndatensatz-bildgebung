@@ -1,8 +1,4 @@
-# MII Example Bildgebung Diagnostic Report - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Diagnostic Report**
+# MII Example Bildgebung Diagnostic Report - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example DiagnosticReport: MII Example Bildgebung Diagnostic Report
 
@@ -14,7 +10,7 @@
 
 Profile: [MII PR Bildgebung Radiologischer Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
 
-## Mammography report (Imaging report (record artifact)) 
+### Mammography report (Imaging report) 
 
 | | |
 | :--- | :--- |
@@ -52,15 +48,12 @@ There are suspicious microcalcifications in the upper outer quadrant in the left
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "4201000179104",
-      "display" : "Imaging report (record artifact)"
+      "code" : "4201000179104"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "4231000179109",
       "display" : "Mammography report"
     }]
@@ -83,7 +76,6 @@ There are suspicious microcalcifications in the upper outer quadrant in the left
   "conclusionCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "44771000",
       "display" : "Microcalcifications of the breast (disorder)"
     }]

@@ -1,8 +1,4 @@
-# MII Example Bildgebung Practitioner - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Practitioner**
+# MII Example Bildgebung Practitioner - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example Practitioner: MII Example Bildgebung Practitioner
 
@@ -12,13 +8,14 @@
 
 -------
 
-**active**: true
+Max Mustermann
 
-**name**: Max Mustermann 
+-------
 
-**gender**: Male
-
-**birthDate**: 1999-01-01
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Active: | true | Gender: | Male |
+| Date of Birth: | 1999-01-01 | | |
 
 
 

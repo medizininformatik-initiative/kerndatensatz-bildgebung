@@ -1,7 +1,4 @@
-# Capability Statements - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
+# Capability Statements - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Capability Statements
 
@@ -11,5 +8,5 @@ The following lists the content that MUST be declared in the CapabilityStatement
 
 Canonical: `https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CapabilityStatement/metadata`
 
-Artifact page: [CapabilityStatement of the Bildgebung module](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+Artifact page: [CapabilityStatement of the Bildgebung module](CapabilityStatement-metadata.md)
 

@@ -1,18 +1,6 @@
-# MII LM Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Bildgebung**
+# MII LM Bildgebung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Logisches Modell: MII LM Bildgebung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_LM_Bildgebung |
-
- 
-MII LogicalModel Modul Bildgebung 
 
 **Usages:**
 
@@ -24,35 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(51 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Observation-Profil Körpergewicht (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)
-* [Observation-Profil Körpergröße (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -63,18 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(51 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Observation-Profil Körpergewicht (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht)
-* [Observation-Profil Körpergröße (http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergroesse)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
 
  
 
@@ -88,7 +45,34 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-bildgebung",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -97,9 +81,106 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "publishable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
+        "code" : "package",
+        "display" : "Package"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this logical model as the module-specific information model for the Medical Informatics Initiative core dataset. The model describes clinically or administratively relevant information in a domain-oriented form and provides a bridge between the conceptual content specification and the corresponding technical FHIR profiles. It is a pattern for describing the intended content model and is not intended to be exchanged as a concrete FHIR resource instance. Implementers should use it to understand the scope, semantics, and structure of the module before applying the related FHIR profiles and mappings."
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-08-12"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C115715"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
+    "valueContactDetail" : {
+      "telecom" : [{
+        "system" : "email",
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Taskforce Core Data Set"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
   }],
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung",
-  "version" : "2027.0.0-ballot.1",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-lm-bildgebung",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Bildgebung",
   "_name" : {
     "extension" : [{
@@ -129,7 +210,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -183,19 +265,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
   }],
   "kind" : "logical",
   "abstract" : false,
-  "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/LogicalModel/Bildgebung",
+  "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-lm-bildgebung",
   "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Element",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
-      "id" : "Bildgebung",
-      "path" : "Bildgebung",
+      "id" : "mii-lm-bildgebung",
+      "path" : "mii-lm-bildgebung",
       "short" : "Das Erweiterungsmodul Bildgebung enthält Datenelemente zur Dokumentation Bildgebungsstudien und radiologischen Befundberichten",
       "definition" : "MII LogicalModel Modul Bildgebung"
     },
     {
-      "id" : "Bildgebung.Koerperstruktur",
-      "path" : "Bildgebung.Koerperstruktur",
+      "id" : "mii-lm-bildgebung.Koerperstruktur",
+      "path" : "mii-lm-bildgebung.Koerperstruktur",
       "short" : "Körperstruktur",
       "definition" : "untersuchte Körperstruktur",
       "min" : 0,
@@ -213,8 +295,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Koerperstruktur.Morphologie",
-      "path" : "Bildgebung.Koerperstruktur.Morphologie",
+      "id" : "mii-lm-bildgebung.Koerperstruktur.Morphologie",
+      "path" : "mii-lm-bildgebung.Koerperstruktur.Morphologie",
       "short" : "Morphologie",
       "definition" : "Morphologie der Körperstruktur",
       "min" : 0,
@@ -228,8 +310,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Koerperstruktur.Lokalisation",
-      "path" : "Bildgebung.Koerperstruktur.Lokalisation",
+      "id" : "mii-lm-bildgebung.Koerperstruktur.Lokalisation",
+      "path" : "mii-lm-bildgebung.Koerperstruktur.Lokalisation",
       "short" : "Lokalisation",
       "definition" : "Lokalisation der Körperstruktur im Bild.",
       "min" : 0,
@@ -243,8 +325,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Koerperstruktur.naehereLokalisation",
-      "path" : "Bildgebung.Koerperstruktur.naehereLokalisation",
+      "id" : "mii-lm-bildgebung.Koerperstruktur.naehereLokalisation",
+      "path" : "mii-lm-bildgebung.Koerperstruktur.naehereLokalisation",
       "short" : "nähere Lokalisation",
       "definition" : "explizite Beschreibung der Lokalisation.",
       "min" : 0,
@@ -258,8 +340,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Koerperstruktur.Person",
-      "path" : "Bildgebung.Koerperstruktur.Person",
+      "id" : "mii-lm-bildgebung.Koerperstruktur.Person",
+      "path" : "mii-lm-bildgebung.Koerperstruktur.Person",
       "short" : "Person",
       "definition" : "Person, an der sich die untersuchte Körperstruktur befindet. Hier soll das MII KDS-Modul Person verwendet werden.",
       "min" : 1,
@@ -274,8 +356,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung",
-      "path" : "Bildgebung.Empfehlung",
+      "id" : "mii-lm-bildgebung.Empfehlung",
+      "path" : "mii-lm-bildgebung.Empfehlung",
       "short" : "Empfehlung",
       "definition" : "Therapieempfehlungen aus vorherigen Behandlungen",
       "min" : 0,
@@ -293,8 +375,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung.Status",
-      "path" : "Bildgebung.Empfehlung.Status",
+      "id" : "mii-lm-bildgebung.Empfehlung.Status",
+      "path" : "mii-lm-bildgebung.Empfehlung.Status",
       "short" : "Status",
       "definition" : "Status der Behandlungsempfehlung",
       "min" : 1,
@@ -308,8 +390,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung.ArtEmpfehlung",
-      "path" : "Bildgebung.Empfehlung.ArtEmpfehlung",
+      "id" : "mii-lm-bildgebung.Empfehlung.ArtEmpfehlung",
+      "path" : "mii-lm-bildgebung.Empfehlung.ArtEmpfehlung",
       "short" : "Art der Empfehlung",
       "definition" : "Beschreibt die Art und Absicht der Empfehlung.",
       "min" : 1,
@@ -323,8 +405,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung.FreitextEmpfehlung",
-      "path" : "Bildgebung.Empfehlung.FreitextEmpfehlung",
+      "id" : "mii-lm-bildgebung.Empfehlung.FreitextEmpfehlung",
+      "path" : "mii-lm-bildgebung.Empfehlung.FreitextEmpfehlung",
       "short" : "Freitextempfehlung",
       "definition" : "Behandlungsempfehlung in Freitextform.",
       "min" : 0,
@@ -338,8 +420,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung.Person",
-      "path" : "Bildgebung.Empfehlung.Person",
+      "id" : "mii-lm-bildgebung.Empfehlung.Person",
+      "path" : "mii-lm-bildgebung.Empfehlung.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich die Empfehlung bezieht. Hier soll das MII KDS-Modul Person verwendet werden.",
       "min" : 1,
@@ -354,8 +436,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Empfehlung.Zusatzinformation",
-      "path" : "Bildgebung.Empfehlung.Zusatzinformation",
+      "id" : "mii-lm-bildgebung.Empfehlung.Zusatzinformation",
+      "path" : "mii-lm-bildgebung.Empfehlung.Zusatzinformation",
       "short" : "Zusatzinformation",
       "definition" : "Zusatzinformation für einen Befundbericht.",
       "min" : 0,
@@ -370,8 +452,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument",
       "short" : "Semistrukturiertes Befunddokument",
       "definition" : "Abbildung des Befunds über generische Composition.",
       "min" : 1,
@@ -389,8 +471,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Status",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Status",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Status",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Status",
       "short" : "Status",
       "definition" : "Status des semistrukturierten Befundberichts.",
       "min" : 1,
@@ -404,8 +486,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Typ",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Typ",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Typ",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Typ",
       "short" : "Typ",
       "definition" : "bestimmte Dokumentenart in LOINC codiert.",
       "min" : 1,
@@ -419,8 +501,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Person",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Person",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Person",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich das Dokument bezieht. Hier sollte das MII KDS-Profil Person referenziert werden.",
       "min" : 1,
@@ -435,8 +517,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.DatumUhrzeit",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.DatumUhrzeit",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.DatumUhrzeit",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.DatumUhrzeit",
       "short" : "Datum und Uhrzeit der Bearbeitung",
       "definition" : "Datum und Uhrzeit der Bearbeitung",
       "min" : 1,
@@ -450,8 +532,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Autor",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Autor",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Autor",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Autor",
       "short" : "Autor",
       "definition" : "Referenz auf den Autor der Beschreibung.",
       "min" : 1,
@@ -466,8 +548,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Titel",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Titel",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Titel",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Titel",
       "short" : "Titel",
       "definition" : "Titel des Befunddokuments",
       "min" : 1,
@@ -481,8 +563,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt",
       "short" : "Befundabschnitt",
       "definition" : "Befundabschnitt des semistrukturierten Befunddokuments. Der erste Abschnitt ist immer ein Befundbericht. Alle weiteren Abschnitte können Freitext oder codierte Beobachtungen sein.",
       "min" : 1,
@@ -496,8 +578,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Titel",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Titel",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Titel",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Titel",
       "short" : "Titel",
       "definition" : "Titel des Befundabschnitts.",
       "min" : 0,
@@ -511,8 +593,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Art",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Art",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Art",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Art",
       "short" : "Art",
       "definition" : "Art des Befundabschnitts.",
       "min" : 0,
@@ -526,8 +608,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Autor",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Autor",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Autor",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Autor",
       "short" : "Autor",
       "definition" : "Autor des jeweiligen Befundabschnitts. Kann auch von einer KI generiert werden.",
       "min" : 0,
@@ -543,8 +625,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Text",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Text",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Text",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Text",
       "short" : "Text",
       "definition" : "Textueller Inhalt des Befundabschnitts.",
       "min" : 0,
@@ -558,8 +640,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Eintrag",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Eintrag",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Eintrag",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Eintrag",
       "short" : "Eintrag",
       "definition" : "Referenz auf eine Observation, die zum Eintrag des Befundabschnitts gehört.",
       "min" : 1,
@@ -575,8 +657,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Unterabschnitt",
-      "path" : "Bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Unterabschnitt",
+      "id" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Unterabschnitt",
+      "path" : "mii-lm-bildgebung.SemistrukturiertesBefunddokument.Befundabschnitt.Unterabschnitt",
       "short" : "Unterabschnitt",
       "definition" : "Referenz auf einen weiteren Unterabschnitt.",
       "min" : 0,
@@ -590,8 +672,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Geraet",
-      "path" : "Bildgebung.Geraet",
+      "id" : "mii-lm-bildgebung.Geraet",
+      "path" : "mii-lm-bildgebung.Geraet",
       "short" : "Gerät",
       "definition" : "Gerät zur Bildgebung",
       "min" : 0,
@@ -609,8 +691,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Geraet.Hersteller",
-      "path" : "Bildgebung.Geraet.Hersteller",
+      "id" : "mii-lm-bildgebung.Geraet.Hersteller",
+      "path" : "mii-lm-bildgebung.Geraet.Hersteller",
       "short" : "Hersteller",
       "definition" : "Hersteller des Geräts",
       "min" : 0,
@@ -624,8 +706,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Geraet.Geraetename",
-      "path" : "Bildgebung.Geraet.Geraetename",
+      "id" : "mii-lm-bildgebung.Geraet.Geraetename",
+      "path" : "mii-lm-bildgebung.Geraet.Geraetename",
       "short" : "Gerätename",
       "definition" : "Name des Geräts",
       "min" : 0,
@@ -639,8 +721,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht",
-      "path" : "Bildgebung.Befundbericht",
+      "id" : "mii-lm-bildgebung.Befundbericht",
+      "path" : "mii-lm-bildgebung.Befundbericht",
       "short" : "Befundbericht",
       "definition" : "Bericht einer radiologischen Befundung",
       "min" : 1,
@@ -658,8 +740,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.AnforderndeMassnahme",
-      "path" : "Bildgebung.Befundbericht.AnforderndeMassnahme",
+      "id" : "mii-lm-bildgebung.Befundbericht.AnforderndeMassnahme",
+      "path" : "mii-lm-bildgebung.Befundbericht.AnforderndeMassnahme",
       "short" : "Anfordernde Maßnahme",
       "definition" : "Basiert auf einer ServiceRequest-Anfrage.",
       "min" : 0,
@@ -674,8 +756,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Status",
-      "path" : "Bildgebung.Befundbericht.Status",
+      "id" : "mii-lm-bildgebung.Befundbericht.Status",
+      "path" : "mii-lm-bildgebung.Befundbericht.Status",
       "short" : "Status",
       "definition" : "Status des Befundberichts.",
       "min" : 1,
@@ -689,8 +771,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Kategorie",
-      "path" : "Bildgebung.Befundbericht.Kategorie",
+      "id" : "mii-lm-bildgebung.Befundbericht.Kategorie",
+      "path" : "mii-lm-bildgebung.Befundbericht.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisiert die Untersuchungsart",
       "min" : 1,
@@ -704,8 +786,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Code",
-      "path" : "Bildgebung.Befundbericht.Code",
+      "id" : "mii-lm-bildgebung.Befundbericht.Code",
+      "path" : "mii-lm-bildgebung.Befundbericht.Code",
       "short" : "Code",
       "definition" : "Festgelegter Code des Befundberichts. Hier Radiologischer Befund",
       "min" : 1,
@@ -719,8 +801,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Person",
-      "path" : "Bildgebung.Befundbericht.Person",
+      "id" : "mii-lm-bildgebung.Befundbericht.Person",
+      "path" : "mii-lm-bildgebung.Befundbericht.Person",
       "short" : "Personen-Identifikation",
       "definition" : "Die Person, für die der Befundbericht erstellt wurde. Hier sollte das MII KDS-Modul Person referenziert werden",
       "min" : 1,
@@ -735,8 +817,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Fall",
-      "path" : "Bildgebung.Befundbericht.Fall",
+      "id" : "mii-lm-bildgebung.Befundbericht.Fall",
+      "path" : "mii-lm-bildgebung.Befundbericht.Fall",
       "short" : "Fall-Referenz",
       "definition" : "Referenz über Fall auf den Versorgungsstellenkontakt. Hier soll das MII KDS-Modul Fall in Stufe 3 referenziert werden",
       "min" : 0,
@@ -751,8 +833,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Zeitpunkt",
-      "path" : "Bildgebung.Befundbericht.Zeitpunkt",
+      "id" : "mii-lm-bildgebung.Befundbericht.Zeitpunkt",
+      "path" : "mii-lm-bildgebung.Befundbericht.Zeitpunkt",
       "short" : "Klinisch relevanter Zeitpunkt",
       "definition" : "Klinisch relevanter Zeitpunkt, auf den sich der Bericht bezieht.",
       "min" : 0,
@@ -766,8 +848,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Periode",
-      "path" : "Bildgebung.Befundbericht.Periode",
+      "id" : "mii-lm-bildgebung.Befundbericht.Periode",
+      "path" : "mii-lm-bildgebung.Befundbericht.Periode",
       "short" : "Klinisch relevante Periode",
       "definition" : "Klinisch relevante Periode, auf die sich der Bericht bezieht.",
       "min" : 0,
@@ -781,8 +863,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.ZeitpunktErstellung",
-      "path" : "Bildgebung.Befundbericht.ZeitpunktErstellung",
+      "id" : "mii-lm-bildgebung.Befundbericht.ZeitpunktErstellung",
+      "path" : "mii-lm-bildgebung.Befundbericht.ZeitpunktErstellung",
       "short" : "Zeitpunkt der Erstellung",
       "definition" : "Zeitpunkt der Erstellung des Berichts.",
       "min" : 0,
@@ -796,8 +878,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Beobachtung",
-      "path" : "Bildgebung.Befundbericht.Beobachtung",
+      "id" : "mii-lm-bildgebung.Befundbericht.Beobachtung",
+      "path" : "mii-lm-bildgebung.Befundbericht.Beobachtung",
       "short" : "Beobachtung",
       "definition" : "Referenz auf die generische Beobachtung.",
       "min" : 0,
@@ -812,8 +894,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Studienbezug",
-      "path" : "Bildgebung.Befundbericht.Studienbezug",
+      "id" : "mii-lm-bildgebung.Befundbericht.Studienbezug",
+      "path" : "mii-lm-bildgebung.Befundbericht.Studienbezug",
       "short" : "Studienbezug",
       "definition" : "Bezug auf die zugehörige(n) Bildgebungsstudie(n).",
       "min" : 1,
@@ -828,8 +910,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.InterpretationBeobachtung",
-      "path" : "Bildgebung.Befundbericht.InterpretationBeobachtung",
+      "id" : "mii-lm-bildgebung.Befundbericht.InterpretationBeobachtung",
+      "path" : "mii-lm-bildgebung.Befundbericht.InterpretationBeobachtung",
       "short" : "Interpretation",
       "definition" : "Freitextinterpretation der Beobachtung.",
       "min" : 0,
@@ -843,8 +925,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.StrukturierteInterpretation",
-      "path" : "Bildgebung.Befundbericht.StrukturierteInterpretation",
+      "id" : "mii-lm-bildgebung.Befundbericht.StrukturierteInterpretation",
+      "path" : "mii-lm-bildgebung.Befundbericht.StrukturierteInterpretation",
       "short" : "Strukturierte Interpretation",
       "definition" : "Strukturierte Interpretation der Beobachtung.",
       "min" : 0,
@@ -858,8 +940,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Zusatzinformation",
-      "path" : "Bildgebung.Befundbericht.Zusatzinformation",
+      "id" : "mii-lm-bildgebung.Befundbericht.Zusatzinformation",
+      "path" : "mii-lm-bildgebung.Befundbericht.Zusatzinformation",
       "short" : "Zusatzinformation",
       "definition" : "Referenz auf weitere Befundberichte zum Patienten. Backport aus FHIR R5",
       "min" : 0,
@@ -875,8 +957,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundbericht.Dokumentenanhang",
-      "path" : "Bildgebung.Befundbericht.Dokumentenanhang",
+      "id" : "mii-lm-bildgebung.Befundbericht.Dokumentenanhang",
+      "path" : "mii-lm-bildgebung.Befundbericht.Dokumentenanhang",
       "short" : "Dokumentenanhang",
       "definition" : "Anhang der Dokumente und Bilder.",
       "min" : 0,
@@ -890,8 +972,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur",
-      "path" : "Bildgebung.Bildgebungsprozedur",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur",
       "short" : "Bildgebungsprozedur",
       "definition" : "Beschreibt eine Bildgebungsprozedur.",
       "min" : 0,
@@ -909,8 +991,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.AnforderndeMassnahme",
-      "path" : "Bildgebung.Bildgebungsprozedur.AnforderndeMassnahme",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.AnforderndeMassnahme",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.AnforderndeMassnahme",
       "short" : "Anfordernde Maßnahme",
       "definition" : "Anforderung einer Bildgebungsprozedur",
       "min" : 1,
@@ -925,8 +1007,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.Status",
-      "path" : "Bildgebung.Bildgebungsprozedur.Status",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.Status",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.Status",
       "short" : "Status",
       "definition" : "Status der Befundungsprozedur",
       "min" : 1,
@@ -940,8 +1022,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.Kategorie",
-      "path" : "Bildgebung.Bildgebungsprozedur.Kategorie",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.Kategorie",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategorisiert die Prozedur",
       "min" : 1,
@@ -955,8 +1037,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.Code",
-      "path" : "Bildgebung.Bildgebungsprozedur.Code",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.Code",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.Code",
       "short" : "Code",
       "definition" : "Definiert einen spezifischen Code für die Prozedur nach LOINC",
       "min" : 1,
@@ -970,8 +1052,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.Person",
-      "path" : "Bildgebung.Bildgebungsprozedur.Person",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.Person",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.Person",
       "short" : "Person",
       "definition" : "Zu untersuchende Person. Hier soll das MII KDS-Profil Person verwendet werden.",
       "min" : 1,
@@ -986,8 +1068,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Bildgebungsprozedur.Zeitpunkt",
-      "path" : "Bildgebung.Bildgebungsprozedur.Zeitpunkt",
+      "id" : "mii-lm-bildgebung.Bildgebungsprozedur.Zeitpunkt",
+      "path" : "mii-lm-bildgebung.Bildgebungsprozedur.Zeitpunkt",
       "short" : "Zeitpunkt der Prozedur",
       "definition" : "Zeitpunkt an dem die Prozedur durchgeführt wurde.",
       "min" : 1,
@@ -1001,8 +1083,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie",
-      "path" : "Bildgebung.Studie",
+      "id" : "mii-lm-bildgebung.Studie",
+      "path" : "mii-lm-bildgebung.Studie",
       "short" : "Studie",
       "definition" : "Bildgebungsstudie",
       "min" : 0,
@@ -1020,8 +1102,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Status",
-      "path" : "Bildgebung.Studie.Status",
+      "id" : "mii-lm-bildgebung.Studie.Status",
+      "path" : "mii-lm-bildgebung.Studie.Status",
       "short" : "Status",
       "definition" : "Status der Bildgebungsstudie- Info darüber, ob die Studie gültig, ungültig, zurückgezogen, etc. ist.",
       "min" : 1,
@@ -1035,8 +1117,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Modalitaeten",
-      "path" : "Bildgebung.Studie.Modalitaeten",
+      "id" : "mii-lm-bildgebung.Studie.Modalitaeten",
+      "path" : "mii-lm-bildgebung.Studie.Modalitaeten",
       "short" : "Modalitaeten",
       "definition" : "Set/Liste aller verschiedenen Modalitaeten, die in dieser DICOM-Studie enthalten sind.",
       "min" : 0,
@@ -1050,8 +1132,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Person",
-      "path" : "Bildgebung.Studie.Person",
+      "id" : "mii-lm-bildgebung.Studie.Person",
+      "path" : "mii-lm-bildgebung.Studie.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich die Bildgebungsstudie bezieht. Hier soll das MII KDS-Modul Person referenziert werden.",
       "min" : 1,
@@ -1066,8 +1148,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Fall",
-      "path" : "Bildgebung.Studie.Fall",
+      "id" : "mii-lm-bildgebung.Studie.Fall",
+      "path" : "mii-lm-bildgebung.Studie.Fall",
       "short" : "Fall-Referenz",
       "definition" : "Referenz zum dazugehörigen Fall der Bildgebungsstudie. Hier soll das MII KDS-Modul Fall in Stufe 3 referenziert werden.",
       "min" : 0,
@@ -1082,8 +1164,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Beginn",
-      "path" : "Bildgebung.Studie.Beginn",
+      "id" : "mii-lm-bildgebung.Studie.Beginn",
+      "path" : "mii-lm-bildgebung.Studie.Beginn",
       "short" : "Beginn",
       "definition" : "Datum und Zeitpunkt, an dem die Studie gestartet wurde (z.B. Zeitpunkt des Beginns der CT-Untersuchung).",
       "min" : 0,
@@ -1097,8 +1179,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.AnforderndeMassnahme",
-      "path" : "Bildgebung.Studie.AnforderndeMassnahme",
+      "id" : "mii-lm-bildgebung.Studie.AnforderndeMassnahme",
+      "path" : "mii-lm-bildgebung.Studie.AnforderndeMassnahme",
       "short" : "Anfordernde Maßnahme",
       "definition" : "Referenz auf die anfordernde Maßnahme dieser Bildgebungsstudie",
       "min" : 0,
@@ -1113,8 +1195,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.QuellePACS",
-      "path" : "Bildgebung.Studie.QuellePACS",
+      "id" : "mii-lm-bildgebung.Studie.QuellePACS",
+      "path" : "mii-lm-bildgebung.Studie.QuellePACS",
       "short" : "Quelle zum PACS-Bild",
       "definition" : "Referenz auf den Speicherort der Bildgebungsstudie im PACS",
       "min" : 0,
@@ -1129,8 +1211,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.AnzahlSerien",
-      "path" : "Bildgebung.Studie.AnzahlSerien",
+      "id" : "mii-lm-bildgebung.Studie.AnzahlSerien",
+      "path" : "mii-lm-bildgebung.Studie.AnzahlSerien",
       "short" : "Anzahl der Serien",
       "definition" : "Anzahl der in der Bildgebungsstudie enthaltenen Serien, z.B. 5",
       "min" : 0,
@@ -1144,8 +1226,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.AnzahlInstanzen",
-      "path" : "Bildgebung.Studie.AnzahlInstanzen",
+      "id" : "mii-lm-bildgebung.Studie.AnzahlInstanzen",
+      "path" : "mii-lm-bildgebung.Studie.AnzahlInstanzen",
       "short" : "Anzahl der SOP Instanzen",
       "definition" : "Anzahl der in der Bildgebungsstudie enthaltenen SOP Instanzen, z.B. 127",
       "min" : 0,
@@ -1159,8 +1241,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Bildgebungsprozedur",
-      "path" : "Bildgebung.Studie.Bildgebungsprozedur",
+      "id" : "mii-lm-bildgebung.Studie.Bildgebungsprozedur",
+      "path" : "mii-lm-bildgebung.Studie.Bildgebungsprozedur",
       "short" : "Bildgebungsprozedur",
       "definition" : "Referenz auf die dazugehörige bildgebende Prozedur der Studie. Hier soll auf das MII KDS-Modul Prozedur referenziert werden.",
       "min" : 0,
@@ -1175,8 +1257,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Bildgebungsgrund",
-      "path" : "Bildgebung.Studie.Bildgebungsgrund",
+      "id" : "mii-lm-bildgebung.Studie.Bildgebungsgrund",
+      "path" : "mii-lm-bildgebung.Studie.Bildgebungsgrund",
       "short" : "Bildgebungsgrund",
       "definition" : "Grund, aus dem die Prozedur angefordert wurde",
       "min" : 0,
@@ -1190,8 +1272,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Koerpergewicht",
-      "path" : "Bildgebung.Studie.Koerpergewicht",
+      "id" : "mii-lm-bildgebung.Studie.Koerpergewicht",
+      "path" : "mii-lm-bildgebung.Studie.Koerpergewicht",
       "short" : "Gewicht",
       "definition" : "Körpergewicht des Patienten",
       "min" : 0,
@@ -1206,8 +1288,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Koerpergroesse",
-      "path" : "Bildgebung.Studie.Koerpergroesse",
+      "id" : "mii-lm-bildgebung.Studie.Koerpergroesse",
+      "path" : "mii-lm-bildgebung.Studie.Koerpergroesse",
       "short" : "Größe",
       "definition" : "Körpergröße des Patienten",
       "min" : 0,
@@ -1222,8 +1304,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Indikation",
-      "path" : "Bildgebung.Studie.Indikation",
+      "id" : "mii-lm-bildgebung.Studie.Indikation",
+      "path" : "mii-lm-bildgebung.Studie.Indikation",
       "short" : "Indikation",
       "definition" : "Indikation der Bildgebungsstudie, d.h. der Grund, aus dem diese Bildgebung angefertigt wurde.",
       "min" : 0,
@@ -1239,8 +1321,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.StudienBeschreibung",
-      "path" : "Bildgebung.Studie.StudienBeschreibung",
+      "id" : "mii-lm-bildgebung.Studie.StudienBeschreibung",
+      "path" : "mii-lm-bildgebung.Studie.StudienBeschreibung",
       "short" : "Studien-Beschreibung",
       "definition" : "Beschreibung der Bildgebungsstudie",
       "min" : 0,
@@ -1254,8 +1336,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien",
-      "path" : "Bildgebung.Studie.Serien",
+      "id" : "mii-lm-bildgebung.Studie.Serien",
+      "path" : "mii-lm-bildgebung.Studie.Serien",
       "short" : "Serien",
       "definition" : "Die Serien der DICOM-Studie",
       "min" : 0,
@@ -1269,8 +1351,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.SerienUID",
-      "path" : "Bildgebung.Studie.Serien.SerienUID",
+      "id" : "mii-lm-bildgebung.Studie.Serien.SerienUID",
+      "path" : "mii-lm-bildgebung.Studie.Serien.SerienUID",
       "short" : "Serien-UID",
       "definition" : "UID der DICOM-Serie",
       "min" : 1,
@@ -1284,8 +1366,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.SerienNummer",
-      "path" : "Bildgebung.Studie.Serien.SerienNummer",
+      "id" : "mii-lm-bildgebung.Studie.Serien.SerienNummer",
+      "path" : "mii-lm-bildgebung.Studie.Serien.SerienNummer",
       "short" : "Serien-Nummer",
       "definition" : "Nummer der jeweiligen DICOM-Serie",
       "min" : 0,
@@ -1299,8 +1381,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Modalitaet",
-      "path" : "Bildgebung.Studie.Serien.Modalitaet",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Modalitaet",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Modalitaet",
       "short" : "Modalitaet",
       "definition" : "Modalitaet der DICOM-Serie, z.B. 'MR' oder 'CR'",
       "min" : 1,
@@ -1314,8 +1396,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Serienbeschreibung",
-      "path" : "Bildgebung.Studie.Serien.Serienbeschreibung",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Serienbeschreibung",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Serienbeschreibung",
       "short" : "Serien-Beschreibung",
       "definition" : "Beschreibung der jeweiligen Serie",
       "min" : 0,
@@ -1329,8 +1411,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.AnzahlInstanzen",
-      "path" : "Bildgebung.Studie.Serien.AnzahlInstanzen",
+      "id" : "mii-lm-bildgebung.Studie.Serien.AnzahlInstanzen",
+      "path" : "mii-lm-bildgebung.Studie.Serien.AnzahlInstanzen",
       "short" : "Anzhal der SOP Instanzen",
       "definition" : "Anzahl der in der Serie enthaltenen SOP Instanzen, z.B. 28",
       "min" : 0,
@@ -1344,8 +1426,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Koerperregion",
-      "path" : "Bildgebung.Studie.Serien.Koerperregion",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Koerperregion",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Koerperregion",
       "short" : "Körperregion",
       "definition" : "Codierte Information über die untersuchte Körperregion der Serie",
       "min" : 0,
@@ -1359,8 +1441,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Koerperseite",
-      "path" : "Bildgebung.Studie.Serien.Koerperseite",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Koerperseite",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Koerperseite",
       "short" : "Körperseite/Lateralität",
       "definition" : "Information über die Körperseite der untersuchten Körperregion, z.B. linksseitig",
       "min" : 0,
@@ -1374,8 +1456,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Beginn",
-      "path" : "Bildgebung.Studie.Serien.Beginn",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Beginn",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Beginn",
       "short" : "Beginn",
       "definition" : "Datum und Zeitpunkt, an dem die Serie gestartet wurde (z.B. Zeitpunkt des Beginns der jeweiligen Serienaufnahme).",
       "min" : 0,
@@ -1389,8 +1471,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Ausfuehrender",
-      "path" : "Bildgebung.Studie.Serien.Ausfuehrender",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Ausfuehrender",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Ausfuehrender",
       "short" : "Ausführender der Serie",
       "definition" : "Person oder Gerät das die Serie ausführt",
       "min" : 0,
@@ -1404,8 +1486,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Ausfuehrender.Akteur",
-      "path" : "Bildgebung.Studie.Serien.Ausfuehrender.Akteur",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Ausfuehrender.Akteur",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Ausfuehrender.Akteur",
       "short" : "Geraet",
       "definition" : "Genutztes Geraet in der Serie",
       "min" : 1,
@@ -1420,8 +1502,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Schichtdicke",
-      "path" : "Bildgebung.Studie.Serien.Schichtdicke",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Schichtdicke",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Schichtdicke",
       "short" : "Schichtdicke",
       "definition" : "Schichtdicke über die gesamte Serie hinweg",
       "min" : 0,
@@ -1436,8 +1518,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Kontrastmittelgabe",
-      "path" : "Bildgebung.Studie.Serien.Kontrastmittelgabe",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Kontrastmittelgabe",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Kontrastmittelgabe",
       "short" : "Kontrastmittelgabe",
       "definition" : "Information darüber, ob bei der Serie Kontrastmittel genutzt wurde oder nicht",
       "min" : 0,
@@ -1451,8 +1533,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Kontrastmitteldetails",
-      "path" : "Bildgebung.Studie.Serien.Kontrastmitteldetails",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Kontrastmitteldetails",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Kontrastmitteldetails",
       "short" : "Kontrastmitteldetails",
       "definition" : "Details zur Kontrastmittelgabe über das MedicationStatement oder MedicationAdministration. Hier soll auf das MII KDS-Modul Medikation referenziert werden",
       "min" : 0,
@@ -1468,8 +1550,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX",
       "short" : "Modalitaet DX",
       "definition" : "Modalitaet klassisches Röntgen",
       "min" : 0,
@@ -1483,8 +1565,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX.KVP",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX.KVP",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.KVP",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.KVP",
       "short" : "Maximale Röntgenröhrenspannung",
       "definition" : "Maximale Röntgenröhrenspannung in kV",
       "min" : 0,
@@ -1499,8 +1581,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX.Expositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX.Expositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Expositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Expositionszeit",
       "short" : "Expositionszeit",
       "definition" : "Expositionszeit in ms",
       "min" : 0,
@@ -1515,8 +1597,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX.Exposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX.Exposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Exposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Exposition",
       "short" : "Exposition",
       "definition" : "Exposition in MAs",
       "min" : 0,
@@ -1531,8 +1613,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX.Roentgenroehrenstrom",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX.Roentgenroehrenstrom",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Roentgenroehrenstrom",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Roentgenroehrenstrom",
       "short" : "Röntgenröhrenstrom",
       "definition" : "Röntgenröhrenstrom in mA",
       "min" : 0,
@@ -1547,8 +1629,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetDX.Blickposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetDX.Blickposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Blickposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetDX.Blickposition",
       "short" : "Blickposition",
       "definition" : "Position der Aufnahme, z.B. medio-lateral",
       "min" : 0,
@@ -1558,8 +1640,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR",
       "short" : "Modalitaet CR",
       "definition" : "Modalitaet klassisches Röntgen",
       "min" : 0,
@@ -1573,8 +1655,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR.KVP",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR.KVP",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.KVP",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.KVP",
       "short" : "Maximale Röntgenröhrenspannung",
       "definition" : "Maximale Röntgenröhrenspannung in kV",
       "min" : 0,
@@ -1589,8 +1671,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR.Expositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR.Expositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Expositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Expositionszeit",
       "short" : "Expositionszeit",
       "definition" : "Expositionszeit in ms",
       "min" : 0,
@@ -1605,8 +1687,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR.Exposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR.Exposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Exposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Exposition",
       "short" : "Exposition",
       "definition" : "Exposition in MAs",
       "min" : 0,
@@ -1621,8 +1703,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR.Roentgenroehrenstrom",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR.Roentgenroehrenstrom",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Roentgenroehrenstrom",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Roentgenroehrenstrom",
       "short" : "Röntgenröhrenstrom",
       "definition" : "Röntgenröhrenstrom in mA",
       "min" : 0,
@@ -1637,8 +1719,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCR.Blickposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCR.Blickposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Blickposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCR.Blickposition",
       "short" : "Blickposition",
       "definition" : "Position der Aufnahme, z.B. medio-lateral",
       "min" : 0,
@@ -1648,8 +1730,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG",
       "short" : "Modalitaet MG",
       "definition" : "Modalitaet Mammographie",
       "min" : 0,
@@ -1663,8 +1745,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG.KVP",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG.KVP",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.KVP",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.KVP",
       "short" : "Maximale Röntgenröhrenspannung",
       "definition" : "Maximale Röntgenröhrenspannung in kV",
       "min" : 0,
@@ -1679,8 +1761,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG.Expositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG.Expositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Expositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Expositionszeit",
       "short" : "Expositionszeit",
       "definition" : "Expositionszeit in ms",
       "min" : 0,
@@ -1695,8 +1777,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG.Exposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG.Exposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Exposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Exposition",
       "short" : "Exposition",
       "definition" : "Exposition in MAs",
       "min" : 0,
@@ -1711,8 +1793,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG.Roentgenroehrenstrom",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG.Roentgenroehrenstrom",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Roentgenroehrenstrom",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Roentgenroehrenstrom",
       "short" : "Röntgenröhrenstrom",
       "definition" : "Röntgenröhrenstrom in mA",
       "min" : 0,
@@ -1727,8 +1809,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMG.Blickposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMG.Blickposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Blickposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMG.Blickposition",
       "short" : "Blickposition",
       "definition" : "Position der Aufnahme, z.B. medio-lateral",
       "min" : 0,
@@ -1742,8 +1824,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT",
       "short" : "Modalitaet CT",
       "definition" : "Modalitaet Computertomographie",
       "min" : 0,
@@ -1757,8 +1839,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.CTDIVolume",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.CTDIVolume",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.CTDIVolume",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.CTDIVolume",
       "short" : "CTDIvolume",
       "definition" : "CTDIvolume in mGy",
       "min" : 0,
@@ -1773,8 +1855,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.KVP",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.KVP",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.KVP",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.KVP",
       "short" : "Maximale Röntgenröhrenspannung",
       "definition" : "Maximale Röntgenröhrenspannung in kV",
       "min" : 0,
@@ -1789,8 +1871,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.Expositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.Expositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Expositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Expositionszeit",
       "short" : "Expositionszeit",
       "definition" : "Expositionszeit in ms",
       "min" : 0,
@@ -1805,8 +1887,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.Exposition",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.Exposition",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Exposition",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Exposition",
       "short" : "Exposition",
       "definition" : "Exposition in MAs",
       "min" : 0,
@@ -1821,8 +1903,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.Roentgenroehrenstrom",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.Roentgenroehrenstrom",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Roentgenroehrenstrom",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Roentgenroehrenstrom",
       "short" : "Röntgenröhrenstrom",
       "definition" : "Röntgenröhrenstrom in mA",
       "min" : 0,
@@ -1837,8 +1919,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetCT.Filterkern",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetCT.Filterkern",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Filterkern",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetCT.Filterkern",
       "short" : "Filterkern",
       "definition" : "Genutzter Filterkern in der Reskonstruktion",
       "min" : 0,
@@ -1852,8 +1934,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR",
       "short" : "Modalitaet MR",
       "definition" : "Modalitaet Kernspintomographie",
       "min" : 0,
@@ -1867,8 +1949,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenz",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenz",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenz",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenz",
       "short" : "Scanning Sequenz",
       "definition" : "Code der aktuellen Scanning Sequenz",
       "min" : 0,
@@ -1882,8 +1964,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenzUntervariante",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenzUntervariante",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenzUntervariante",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.ScanningSequenzUntervariante",
       "short" : "Scanning Sequenz Untervariante",
       "definition" : "Code der aktuellen Scanning Sequenz Untervariante",
       "min" : 0,
@@ -1897,8 +1979,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.MagnetischeFeldstaerke",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.MagnetischeFeldstaerke",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.MagnetischeFeldstaerke",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.MagnetischeFeldstaerke",
       "short" : "Magnetische Feldstärke",
       "definition" : "Magnetische Feldstärke des Kernspins in T",
       "min" : 0,
@@ -1913,8 +1995,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.Echozeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.Echozeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Echozeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Echozeit",
       "short" : "Echozeit (TE)",
       "definition" : "Zeitintervall zwischen der Anregung und der Messung des MR-Signals in ms",
       "min" : 0,
@@ -1929,8 +2011,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.Repetitionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.Repetitionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Repetitionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Repetitionszeit",
       "short" : "Repetitionszeit (TR)",
       "definition" : "Zeit, die bei der MRT zwischen zwei Anregungspulsen vergeht in ms",
       "min" : 0,
@@ -1945,8 +2027,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.Inversionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.Inversionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Inversionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Inversionszeit",
       "short" : "Inversionszeit (TI)",
       "definition" : "Zeit, die beim MRT zwischen dem 180°-Umkehrpuls und dem eigentlichen 90°-Anregungspuls vergeht in ms",
       "min" : 0,
@@ -1961,8 +2043,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetMR.Kippwinkel",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetMR.Kippwinkel",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Kippwinkel",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetMR.Kippwinkel",
       "short" : "Kippwinkel",
       "definition" : "Ausmaß an Rotation in Winkelmaß (°)",
       "min" : 0,
@@ -1977,8 +2059,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT",
       "short" : "Modalitaet PT",
       "definition" : "Modalitaet PET-Scan",
       "min" : 0,
@@ -1992,8 +2074,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.Radiopharmakon",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.Radiopharmakon",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Radiopharmakon",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Radiopharmakon",
       "short" : "Radiopharmakon",
       "definition" : "Genutztes Radiopharmakon",
       "min" : 0,
@@ -2007,8 +2089,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.Radionuklid",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.Radionuklid",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Radionuklid",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Radionuklid",
       "short" : "Radionuklid",
       "definition" : "Genutztes Radionuklid",
       "min" : 0,
@@ -2022,8 +2104,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.TracerExpositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.TracerExpositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.TracerExpositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.TracerExpositionszeit",
       "short" : "Tracer-Expositionszeit",
       "definition" : "Zeit die der Tracer im Körper einwirken konnte",
       "min" : 0,
@@ -2038,8 +2120,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.Skalierungseinheit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.Skalierungseinheit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Skalierungseinheit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Skalierungseinheit",
       "short" : "Skalierungseinheit",
       "definition" : "Einheit die zur Skalierung genutzt wird",
       "min" : 0,
@@ -2053,8 +2135,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.GesamteRadionukliddosis",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.GesamteRadionukliddosis",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.GesamteRadionukliddosis",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.GesamteRadionukliddosis",
       "short" : "Gesamte Radionukliddosis",
       "definition" : "Gesamte verabreichte Radionukliddosis in MBq",
       "min" : 0,
@@ -2069,8 +2151,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.Halbwertszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.Halbwertszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Halbwertszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Halbwertszeit",
       "short" : "Halbwertszeit",
       "definition" : "Halbwertszeit des Radionuklids in s",
       "min" : 0,
@@ -2085,8 +2167,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetPT.Serientyp",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetPT.Serientyp",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Serientyp",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetPT.Serientyp",
       "short" : "Serientyp",
       "definition" : "Angabe, um welchen Typ von Serie es sich handelt",
       "min" : 0,
@@ -2100,8 +2182,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM",
       "short" : "Modalitaet NM",
       "definition" : "Modalitaet Nuklearmedizin",
       "min" : 0,
@@ -2115,8 +2197,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.Radiopharmakon",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.Radiopharmakon",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Radiopharmakon",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Radiopharmakon",
       "short" : "Radiopharmakon",
       "definition" : "Genutztes Radiopharmakon",
       "min" : 0,
@@ -2130,8 +2212,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.Radionuklid",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.Radionuklid",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Radionuklid",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Radionuklid",
       "short" : "Radionuklid",
       "definition" : "Genutztes Radionuklid",
       "min" : 0,
@@ -2145,8 +2227,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.TracerExpositionszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.TracerExpositionszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.TracerExpositionszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.TracerExpositionszeit",
       "short" : "Tracer-Expositionszeit",
       "definition" : "Zeit die der Tracer im Körper einwirken konnte",
       "min" : 0,
@@ -2161,8 +2243,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.Skalierungseinheit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.Skalierungseinheit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Skalierungseinheit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Skalierungseinheit",
       "short" : "Skalierungseinheit",
       "definition" : "Einheit die zur Skalierung genutzt wird",
       "min" : 0,
@@ -2176,8 +2258,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.GesamteRadionukliddosis",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.GesamteRadionukliddosis",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.GesamteRadionukliddosis",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.GesamteRadionukliddosis",
       "short" : "Gesamte Radionukliddosis",
       "definition" : "Gesamte verabreichte Radionukliddosis in MBq",
       "min" : 0,
@@ -2192,8 +2274,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetNM.Halbwertszeit",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetNM.Halbwertszeit",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Halbwertszeit",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetNM.Halbwertszeit",
       "short" : "Halbwertszeit",
       "definition" : "Halbwertszeit des Radionuklids in s",
       "min" : 0,
@@ -2208,8 +2290,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetUS",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetUS",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS",
       "short" : "Modalitaet US",
       "definition" : "Modalitaet Ultraschall",
       "min" : 0,
@@ -2223,8 +2305,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetUS.Schallkopftyp",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetUS.Schallkopftyp",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Schallkopftyp",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Schallkopftyp",
       "short" : "Schallkopftyp",
       "definition" : "Typ des genutzten Schallkopfes",
       "min" : 0,
@@ -2238,8 +2320,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetUS.Schallkopffrequenz",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetUS.Schallkopffrequenz",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Schallkopffrequenz",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Schallkopffrequenz",
       "short" : "Schallkopffrequenz",
       "definition" : "Frequenz des genutzten Schallkopfes",
       "min" : 0,
@@ -2254,8 +2336,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetUS.Impulsfolgefrequenz",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetUS.Impulsfolgefrequenz",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Impulsfolgefrequenz",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Impulsfolgefrequenz",
       "short" : "Impulsfolgefrequenz",
       "definition" : "Frequenz der aufeinanderfolgenden Impulse des Schallkopfes",
       "min" : 0,
@@ -2270,8 +2352,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.ModalitaetUS.Ultraschallfarbe",
-      "path" : "Bildgebung.Studie.Serien.ModalitaetUS.Ultraschallfarbe",
+      "id" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Ultraschallfarbe",
+      "path" : "mii-lm-bildgebung.Studie.Serien.ModalitaetUS.Ultraschallfarbe",
       "short" : "Ultraschallfarbe",
       "definition" : "Angabe, ob der Ultraschall in Farbe aufgenommen wurde",
       "min" : 0,
@@ -2285,8 +2367,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen",
-      "path" : "Bildgebung.Studie.Serien.Instanzen",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen",
       "short" : "Instanzen",
       "definition" : "Alle Instanzen dieser DICOM-Serie.",
       "min" : 0,
@@ -2300,8 +2382,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.SOPInstanz",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.SOPInstanz",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.SOPInstanz",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.SOPInstanz",
       "short" : "SOP-Instanz UID",
       "definition" : "UID der jeweiligen SOP-Instanz",
       "min" : 1,
@@ -2315,8 +2397,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.SOPKlasse",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.SOPKlasse",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.SOPKlasse",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.SOPKlasse",
       "short" : "SOP-Klasse",
       "definition" : "SOP-Klasse der jeweiligen SOP-Instanz",
       "min" : 1,
@@ -2330,8 +2412,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.InstanzNummer",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.InstanzNummer",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.InstanzNummer",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.InstanzNummer",
       "short" : "Instanz-Nummer",
       "definition" : "Nummer der jeweiligen Instanz",
       "min" : 0,
@@ -2345,8 +2427,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.Titel",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.Titel",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Titel",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Titel",
       "short" : "Titel des Bilds",
       "definition" : "Titel des Bilds",
       "min" : 0,
@@ -2360,8 +2442,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.Bildtyp",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.Bildtyp",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Bildtyp",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Bildtyp",
       "short" : "Bildtyp",
       "definition" : "Bildtyp der Instanz",
       "min" : 0,
@@ -2375,8 +2457,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.Schichtdicke",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.Schichtdicke",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Schichtdicke",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.Schichtdicke",
       "short" : "Schichtdicke in mm",
       "definition" : "Schichtdicke der SOP-Instanz in mm",
       "min" : 0,
@@ -2391,8 +2473,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.PixelabstandX",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.PixelabstandX",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.PixelabstandX",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.PixelabstandX",
       "short" : "Pixelabstand in x-Richtung in mm",
       "definition" : "Pixelabstand in x-Richtung in mm",
       "min" : 0,
@@ -2407,8 +2489,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.PixelabstandY",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.PixelabstandY",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.PixelabstandY",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.PixelabstandY",
       "short" : "Pixelabstand in y-Richtung in mm",
       "definition" : "Pixelabstand in y-Richtung in mm",
       "min" : 0,
@@ -2423,8 +2505,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Studie.Serien.Instanzen.EingebrannteAnnotation",
-      "path" : "Bildgebung.Studie.Serien.Instanzen.EingebrannteAnnotation",
+      "id" : "mii-lm-bildgebung.Studie.Serien.Instanzen.EingebrannteAnnotation",
+      "path" : "mii-lm-bildgebung.Studie.Serien.Instanzen.EingebrannteAnnotation",
       "short" : "Eingebrannte Annotation",
       "definition" : "Information über das Vorhandensein einer eingebrannten Annotation in dieser SOP-Instanz",
       "min" : 0,
@@ -2438,8 +2520,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung",
-      "path" : "Bildgebung.GenerischeBeobachtung",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung",
       "short" : "Befundabschnitt",
       "definition" : "Befundabschnitt des semistrukturierten Befunddokuments.",
       "min" : 0,
@@ -2457,8 +2539,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Bildnummer",
-      "path" : "Bildgebung.GenerischeBeobachtung.Bildnummer",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Bildnummer",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Bildnummer",
       "short" : "Bildnummer",
       "definition" : "DICOM Series UID der zugehörigen Serie.",
       "min" : 0,
@@ -2468,12 +2550,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.extension(https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-serie-uid)"
+        "map" : "Observation.extension(https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-series-uid)"
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Schichtposition",
-      "path" : "Bildgebung.GenerischeBeobachtung.Schichtposition",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Schichtposition",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Schichtposition",
       "short" : "Schichtposition",
       "definition" : "DICOM Instance UID der zugehörigen SOP Instance.",
       "min" : 0,
@@ -2487,8 +2569,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.ErweiterteKoerperstruktur",
-      "path" : "Bildgebung.GenerischeBeobachtung.ErweiterteKoerperstruktur",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.ErweiterteKoerperstruktur",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.ErweiterteKoerperstruktur",
       "short" : "Erweiterte Körperstruktur",
       "definition" : "Backport der R5 Referenz auf das BodyStructure-Profil.",
       "min" : 0,
@@ -2503,8 +2585,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.TeilEinerBefundungsprozedur",
-      "path" : "Bildgebung.GenerischeBeobachtung.TeilEinerBefundungsprozedur",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.TeilEinerBefundungsprozedur",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.TeilEinerBefundungsprozedur",
       "short" : "Teil einer Befundungsprozedur",
       "definition" : "Hier soll auf das MII KDS-Modul Prozedur referenziert werden",
       "min" : 0,
@@ -2519,8 +2601,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Status",
-      "path" : "Bildgebung.GenerischeBeobachtung.Status",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Status",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Status",
       "short" : "Status",
       "definition" : "Status der Beobachtung.",
       "min" : 1,
@@ -2534,8 +2616,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Beobachtungsklassifizierung",
-      "path" : "Bildgebung.GenerischeBeobachtung.Beobachtungsklassifizierung",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungsklassifizierung",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungsklassifizierung",
       "short" : "Beobachtungsklassifizierung",
       "definition" : "Klassifiziert eine Beobachtung",
       "min" : 0,
@@ -2549,8 +2631,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Beobachtungstyp",
-      "path" : "Bildgebung.GenerischeBeobachtung.Beobachtungstyp",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungstyp",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungstyp",
       "short" : "Beobachtungstyp",
       "definition" : "Typ der Beobachtung.",
       "min" : 1,
@@ -2564,8 +2646,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Person",
-      "path" : "Bildgebung.GenerischeBeobachtung.Person",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Person",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich die Beobachtung bezieht. Hier soll das MII KDS-Modul Person verwendet werden.",
       "min" : 1,
@@ -2580,8 +2662,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Beobachtungszeitpunkt",
-      "path" : "Bildgebung.GenerischeBeobachtung.Beobachtungszeitpunkt",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungszeitpunkt",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Beobachtungszeitpunkt",
       "short" : "Beobachtungszeitpunkt",
       "definition" : "Zeitpunkt an dem die Beobachtung gemacht wird.",
       "min" : 0,
@@ -2595,8 +2677,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Beschreibung",
-      "path" : "Bildgebung.GenerischeBeobachtung.Beschreibung",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Beschreibung",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Beschreibung",
       "short" : "Beschreibung",
       "definition" : "Detaillierte Beschreibung der Beobachtung mit value[x].",
       "min" : 0,
@@ -2610,8 +2692,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Koerperregion",
-      "path" : "Bildgebung.GenerischeBeobachtung.Koerperregion",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Koerperregion",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Koerperregion",
       "short" : "Körperregion",
       "definition" : "Codierte Körperregion der Beobachtung",
       "min" : 0,
@@ -2625,8 +2707,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.WeitereBeobachtung",
-      "path" : "Bildgebung.GenerischeBeobachtung.WeitereBeobachtung",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.WeitereBeobachtung",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.WeitereBeobachtung",
       "short" : "Weitere Beobachtung(en)",
       "definition" : "Weitere Beobachtung(en) als Referenz auf weitere Observation(s).",
       "min" : 0,
@@ -2641,8 +2723,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.Studienbezug",
-      "path" : "Bildgebung.GenerischeBeobachtung.Studienbezug",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.Studienbezug",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.Studienbezug",
       "short" : "Studienbezug",
       "definition" : "Bezug auf die zugehörige(n) Bildgebungsstudie(n).",
       "min" : 0,
@@ -2657,8 +2739,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.GenerischeBeobachtung.ErweiterteBeschreibung",
-      "path" : "Bildgebung.GenerischeBeobachtung.ErweiterteBeschreibung",
+      "id" : "mii-lm-bildgebung.GenerischeBeobachtung.ErweiterteBeschreibung",
+      "path" : "mii-lm-bildgebung.GenerischeBeobachtung.ErweiterteBeschreibung",
       "short" : "Erweiterte Beschreibung",
       "definition" : "Kann mehrere Beschreibungen strukturiert abbilden.",
       "min" : 0,
@@ -2672,8 +2754,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe",
-      "path" : "Bildgebung.Kontrastmittelgabe",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe",
       "short" : "Kontrastmittelgabe",
       "definition" : "Erfassung der Kontrastmittelgabe aus dem RIS",
       "min" : 0,
@@ -2691,8 +2773,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.TeilVon",
-      "path" : "Bildgebung.Kontrastmittelgabe.TeilVon",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.TeilVon",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.TeilVon",
       "short" : "Teil von",
       "definition" : "Teil einer Prozedur oder einer Medikationsgabe",
       "min" : 0,
@@ -2708,8 +2790,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Status",
-      "path" : "Bildgebung.Kontrastmittelgabe.Status",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Status",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Status",
       "short" : "Status",
       "definition" : "Status der Kontrastmittelgabe",
       "min" : 1,
@@ -2723,8 +2805,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Medikament",
-      "path" : "Bildgebung.Kontrastmittelgabe.Medikament",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Medikament",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Medikament",
       "short" : "Medikament",
       "definition" : "Beschreibung des verwendeten Medikament",
       "min" : 1,
@@ -2738,8 +2820,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Person",
-      "path" : "Bildgebung.Kontrastmittelgabe.Person",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Person",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Person",
       "short" : "Person",
       "definition" : "Person der das Medikament verabreicht wird. Hier soll das MII KDS-Modul Person verwendet werden.",
       "min" : 1,
@@ -2754,8 +2836,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Medikationsdauer",
-      "path" : "Bildgebung.Kontrastmittelgabe.Medikationsdauer",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Medikationsdauer",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Medikationsdauer",
       "short" : "Medikationsdauer",
       "definition" : "Dauer über die das Medikament verabreicht worden ist.",
       "min" : 1,
@@ -2769,8 +2851,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Dosierung",
-      "path" : "Bildgebung.Kontrastmittelgabe.Dosierung",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Dosierung",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Dosierung",
       "short" : "Dosierung",
       "definition" : "Dosierung der Medikation",
       "min" : 1,
@@ -2784,8 +2866,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Kontrastmittelgabe.Dosierung.Dosis",
-      "path" : "Bildgebung.Kontrastmittelgabe.Dosierung.Dosis",
+      "id" : "mii-lm-bildgebung.Kontrastmittelgabe.Dosierung.Dosis",
+      "path" : "mii-lm-bildgebung.Kontrastmittelgabe.Dosierung.Dosis",
       "short" : "Dosis",
       "definition" : "Dosis des Medikaments",
       "min" : 1,
@@ -2800,8 +2882,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur",
-      "path" : "Bildgebung.Befundungsprozedur",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur",
       "short" : "Befundungsprozedur",
       "definition" : "Befundungsprozedur",
       "min" : 0,
@@ -2819,8 +2901,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Status",
-      "path" : "Bildgebung.Befundungsprozedur.Status",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Status",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Status",
       "short" : "Status",
       "definition" : "Status der Befundungsprozedur",
       "min" : 1,
@@ -2834,8 +2916,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Kategorie",
-      "path" : "Bildgebung.Befundungsprozedur.Kategorie",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Kategorie",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Kategorie",
       "short" : "Kategorie",
       "definition" : "Kategoriesierung der Befundungsprozedur",
       "min" : 1,
@@ -2849,8 +2931,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Code",
-      "path" : "Bildgebung.Befundungsprozedur.Code",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Code",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Code",
       "short" : "Code",
       "definition" : "Code",
       "min" : 1,
@@ -2864,8 +2946,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Person",
-      "path" : "Bildgebung.Befundungsprozedur.Person",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Person",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Person",
       "short" : "Person",
       "definition" : "Person, auf die sich die Befundungsprozedur bezieht. Hier soll das MII KDS-Profil Person verwendet werden.",
       "min" : 1,
@@ -2880,8 +2962,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Befundungszeit",
-      "path" : "Bildgebung.Befundungsprozedur.Befundungszeit",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Befundungszeit",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Befundungszeit",
       "short" : "Befundungszeit",
       "definition" : "Befundungszeit",
       "min" : 1,
@@ -2895,8 +2977,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Befundungsprozedur.Bericht",
-      "path" : "Bildgebung.Befundungsprozedur.Bericht",
+      "id" : "mii-lm-bildgebung.Befundungsprozedur.Bericht",
+      "path" : "mii-lm-bildgebung.Befundungsprozedur.Bericht",
       "short" : "Bericht",
       "definition" : "Referenz auf den Bericht",
       "min" : 1,
@@ -2913,8 +2995,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung",
-      "path" : "Bildgebung.Anforderung",
+      "id" : "mii-lm-bildgebung.Anforderung",
+      "path" : "mii-lm-bildgebung.Anforderung",
       "short" : "Anforderung",
       "definition" : "Anfoderung der jeweiligen Bildgebungsmaßnahme",
       "min" : 0,
@@ -2932,8 +3014,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Status",
-      "path" : "Bildgebung.Anforderung.Status",
+      "id" : "mii-lm-bildgebung.Anforderung.Status",
+      "path" : "mii-lm-bildgebung.Anforderung.Status",
       "short" : "Status",
       "definition" : "Status der Anforderung",
       "min" : 1,
@@ -2947,8 +3029,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Anforderungsabsicht",
-      "path" : "Bildgebung.Anforderung.Anforderungsabsicht",
+      "id" : "mii-lm-bildgebung.Anforderung.Anforderungsabsicht",
+      "path" : "mii-lm-bildgebung.Anforderung.Anforderungsabsicht",
       "short" : "Anforderungsabsicht",
       "definition" : "Absicht in der die Anforderung gestellt worden ist.",
       "min" : 1,
@@ -2962,8 +3044,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Anforderungsklassifizierung",
-      "path" : "Bildgebung.Anforderung.Anforderungsklassifizierung",
+      "id" : "mii-lm-bildgebung.Anforderung.Anforderungsklassifizierung",
+      "path" : "mii-lm-bildgebung.Anforderung.Anforderungsklassifizierung",
       "short" : "Klassifizierung",
       "definition" : "Klassifizierung der Anfrage",
       "min" : 1,
@@ -2977,8 +3059,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.ArtAnfrage",
-      "path" : "Bildgebung.Anforderung.ArtAnfrage",
+      "id" : "mii-lm-bildgebung.Anforderung.ArtAnfrage",
+      "path" : "mii-lm-bildgebung.Anforderung.ArtAnfrage",
       "short" : "Art der Anfrage",
       "definition" : "Art der Anfrage",
       "min" : 0,
@@ -2992,8 +3074,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Person",
-      "path" : "Bildgebung.Anforderung.Person",
+      "id" : "mii-lm-bildgebung.Anforderung.Person",
+      "path" : "mii-lm-bildgebung.Anforderung.Person",
       "short" : "Person",
       "definition" : "Bezug zur Person, für den die Anfoderung besteht. Hier soll auf das MII KDS-Modul Person referenziert werden.",
       "min" : 1,
@@ -3008,8 +3090,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Versorgungsstellenkontakt",
-      "path" : "Bildgebung.Anforderung.Versorgungsstellenkontakt",
+      "id" : "mii-lm-bildgebung.Anforderung.Versorgungsstellenkontakt",
+      "path" : "mii-lm-bildgebung.Anforderung.Versorgungsstellenkontakt",
       "short" : "Versorgungsstellenkontakt",
       "definition" : "Kontakt einer Versorgungsstelle. Hier soll das MII KDS-Modul Fall verwendet werden",
       "min" : 0,
@@ -3024,8 +3106,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Zeitpunkt",
-      "path" : "Bildgebung.Anforderung.Zeitpunkt",
+      "id" : "mii-lm-bildgebung.Anforderung.Zeitpunkt",
+      "path" : "mii-lm-bildgebung.Anforderung.Zeitpunkt",
       "short" : "Zeitpunkt",
       "definition" : "Zeitpunkt, zu der die Anforderung authorisiert wurde.",
       "min" : 0,
@@ -3039,8 +3121,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Anforderer",
-      "path" : "Bildgebung.Anforderung.Anforderer",
+      "id" : "mii-lm-bildgebung.Anforderung.Anforderer",
+      "path" : "mii-lm-bildgebung.Anforderung.Anforderer",
       "short" : "Anforderer",
       "definition" : "Person, die die Anforderung stellt.",
       "min" : 0,
@@ -3055,8 +3137,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Anforderungsgrund",
-      "path" : "Bildgebung.Anforderung.Anforderungsgrund",
+      "id" : "mii-lm-bildgebung.Anforderung.Anforderungsgrund",
+      "path" : "mii-lm-bildgebung.Anforderung.Anforderungsgrund",
       "short" : "Anforderungsgrund",
       "definition" : "Anforderungsgrund",
       "min" : 0,
@@ -3070,8 +3152,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Anforderungsbezug",
-      "path" : "Bildgebung.Anforderung.Anforderungsbezug",
+      "id" : "mii-lm-bildgebung.Anforderung.Anforderungsbezug",
+      "path" : "mii-lm-bildgebung.Anforderung.Anforderungsbezug",
       "short" : "Anforderungsbezug",
       "definition" : "Anforderungsbezug",
       "min" : 0,
@@ -3086,8 +3168,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-bildg
       }]
     },
     {
-      "id" : "Bildgebung.Anforderung.Zusatzinformation",
-      "path" : "Bildgebung.Anforderung.Zusatzinformation",
+      "id" : "mii-lm-bildgebung.Anforderung.Zusatzinformation",
+      "path" : "mii-lm-bildgebung.Anforderung.Zusatzinformation",
       "short" : "Zusatzinformation",
       "definition" : "Zusatzinformation zur jeweiligen Anfoderung",
       "min" : 0,

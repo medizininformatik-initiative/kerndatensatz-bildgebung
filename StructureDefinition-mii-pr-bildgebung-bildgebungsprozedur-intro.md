@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur-intro.md (de) -->
 This Procedure resource is used to record the imaging procedure. It offers the possibility to use the contrast administration both with the diagnostic report and with the DICOM metadata.
 
 ---

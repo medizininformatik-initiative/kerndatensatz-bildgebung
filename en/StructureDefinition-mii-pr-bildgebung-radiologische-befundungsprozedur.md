@@ -1,18 +1,6 @@
-# MII PR Bildgebung Radiologische Befundungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Radiologische Befundungsprozedur**
+# MII PR Bildgebung Radiologische Befundungsprozedur - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Resource Profile: MII PR Bildgebung Radiologische Befundungsprozedur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_Bildgebung_Radiologische_Befundungsprozedur |
-
- 
-This FHIR resource profile specifically characterizes the radiological reading process. 
 
 This Procedure resource is used to record a reading (reporting) procedure. Here it is specified that this is a purely radiological reading procedure.
 
@@ -32,13 +20,13 @@ Example of a Procedure resource relating to the reading:
 
 * Refer to this Profile: [MII PR Bildgebung Radiologische Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md)
 * Examples for this Profile: [Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur](Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -52,6 +40,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-radiologische-befundungsprozedur",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
     "valueCoding" : {
@@ -88,7 +95,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C25218"
+        "code" : "C115715"
       }]
     }
   },
@@ -97,7 +104,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "julian.sass@charite.de"
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
       }]
     }
   },
@@ -159,7 +166,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
+    "valueDate" : "2024-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -168,7 +175,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Radiologische_Befundungsprozedur",
   "_name" : {
     "extension" : [{
@@ -209,7 +216,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -317,9 +325,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "363679005",
-        "display" : "Imaging (procedure)"
+        "code" : "363679005"
       }
     },
     {
@@ -344,9 +350,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
       "sliceName" : "sct",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "28191001",
-        "display" : "Consultation and report by radiologist (procedure)"
+        "code" : "28191001"
       }
     },
     {

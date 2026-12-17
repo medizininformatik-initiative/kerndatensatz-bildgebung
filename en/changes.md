@@ -1,7 +1,4 @@
-# Changelog - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Changelog**
+# Changelog - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Changelog
 
@@ -18,33 +15,25 @@ Each version gets its own section with the release date and the changes grouped 
 
 Leave out the categories with nothing to report. Where a change is driven by an issue or a pull request, link it.
 
-##### Breaking changes MUST be reported and explained
-
-A version section that contains a breaking change is not complete until it answers, explicitly and in this changelog:
-
-* **What exactly changed** between the two versions — the artifact, the element, the old and the new constraint (not just "profile X was revised").
-* **What it means for existing data:** does data that conformed to the previous version still validate against the new one? If not, which resources and elements are affected, and how does the failure show up?
-* **What implementers should do:** the authors' recommendation for migrating existing data to the new version — transformation steps, default values, re-coding guidance — or an explicit statement that no migration path is provided and why.
-
-**What counts as breaking** — treat a change as breaking if it does any of the following, even when it looks small: tightens a cardinality (`0..*` → `1..1`), raises a binding strength (example → required), removes codes from a required value set, removes or renames an element or a slice, narrows a type, adds an invariant or a must-support obligation, or changes a canonical URL. When in doubt, report it as breaking.
-
-**Breaking for whom:** state both perspectives — *stored data* (instances valid against the old version) and *implementations* (clients and servers built against it; a removed search parameter breaks implementations while every stored instance stays valid).
-
-**The version number will not warn anyone.** The KDS calendar versioning scheme (`YYYY.n.n`) carries no major-version signal the way SemVer does — this changelog section is the *only* warning a reader gets.
-
-**Link the technical delta.** From the second formal publication on, enable the IG Publisher's version comparison (`version-comparison` in `sushi-config.yaml` — see the [ Versioning](version-history.md) page for the setup and its prerequisites); it publishes a machine-generated comparison at `comparison-v<previous>/index.html`. Link it from the version section, so the prose explanation and the technical diff sit side by side.
-
-Mark such entries clearly (for example, prefix them with **BREAKING:**) so a reader scanning the section cannot miss them.
-
 -------
 
-#### Version 2027.0.0-ballot.1
+### Version 2027.0.0
 
-**Date:** 206-09-15
+**Date:** 2026-12-16
 
-* **Changed**: Abhängigkeiten zu anderen Profilen angepasst auf ballot-Stand
+* **Fixed**: Slicing-system changed to SNOMED CT without version
+* **Added**: CRMI added to all Ressources
+* **Breaking Change:** Corrected canonical URL of `ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation` (previous URL contained a typo: `implemantation`).
+* **Breaking Change:** Corrected canonical URL of the Logical Model from `StructureDefinition/LogicalModel/Bildgebung` to `StructureDefinition/mii-lm-bildgebung`.
+* **Fixed:** Added a dedicated ValueSet for imaging observables and applied it as a required binding to `Observation.code` in `MeasurementObservation` profile. This separation ensures that the codes used for the measurements correspond to the intended ValueSet and that no invalid codes from the previous Findings ValueSet are used.
 
-#### Version 2027.0.0-ballot
+### Version 2027.0.0-ballot.1
+
+**Date:** 2026-09-15
+
+* **Changed**: Update dependencies
+
+### Version 2027.0.0-ballot
 
 * **Added**: body weight and height can be represented at study level via extensions based on the German base profiles
 * **Changed**: SOP class binding simplified to extensible
@@ -52,23 +41,23 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 * **Added**: dedicated Observation for radiological measurements
 * **Added**: exampleressource for Patient, Condition and Encounter
 
-#### Version 2026.0.0
+### Version 2026.0.0
 
-* Changed: renamed to module Bildgebung
-* Changed: SliceThickness usable at series and instance level
-* Changed: repaired slice rules in the Composition and in the PT extension
-* Changed: new ValueSet for LocationQualifier
-* Fixed: restored page content of the NM extension
-* Added: ConvolutionalKernel added to the CT extension
-* Changed: revised module description
-* Added: Conformance page added
-* Changed: search parameters integrated into the Core Dataset module Meta from v2026 on
-* Changed: extension SupportingInfo in DiagnosticReport now taken from the HL7 package
-* Changed: extension BodyStructure in Observation now taken from the HL7 package
-* Fixed: corrected invalid codes
-* Fixed: moved the BodyStructure extension of Observation to Observation.bodySite
+* **Changed:** renamed to module Bildgebung
+* **Changed:** SliceThickness usable at series and instance level
+* **Changed:** repaired slice rules in the Composition and in the PT extension
+* **Changed:** new ValueSet for LocationQualifier
+* **Fixed:** restored page content of the NM extension
+* **Added:** ConvolutionalKernel added to the CT extension
+* **Changed:** revised module description
+* **Added:** Conformance page added
+* **Changed:** search parameters integrated into the Core Dataset module Meta from v2026 on
+* **Changed:** extension SupportingInfo in DiagnosticReport now taken from the HL7 package
+* **Changed:** extension BodyStructure in Observation now taken from the HL7 package
+* **Fixed:** corrected invalid codes
+* **Fixed:** moved the BodyStructure extension of Observation to Observation.bodySite
 
-#### Version 2026.0.0-ballot
+### Version 2026.0.0-ballot
 
 * Newly added: 
 * new modality extension for ultrasound
@@ -94,17 +83,17 @@ Mark such entries clearly (for example, prefix them with **BREAKING:**) so a rea
 * R5 backport extensions in DiagnosticReport and Observation modelled independently as a workaround until an HL7 solution is available
 * In this release, resources use SNOMED CT version http://snomed.info/sct/900000000000207008/version/20250701 across all modules to ensure stable ValueSet expansion.
 
-#### Version 2025.0.2
+### Version 2025.0.2
 
 * Fixed the availability of the R5 extension package
 
-#### Version 2025.0.1
+### Version 2025.0.1
 
 * Reworked translations for better display and readability in the FDPG
 * Fixed typos in SNOMED CT ValueSets
 * Improved the cardinality of the reference from the Observation profile to the BodyStructure profile
 
-#### Version 2025.0.0
+### Version 2025.0.0
 
 * Additional separate UML diagrams for report and metadata for better understanding
 * Additional abstract UML diagram for the module

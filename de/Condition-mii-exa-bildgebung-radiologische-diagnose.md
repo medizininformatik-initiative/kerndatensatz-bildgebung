@@ -1,8 +1,4 @@
-# MII Example Bildgebung Condition - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Condition**
+# MII Example Bildgebung Condition - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel Condition: MII Example Bildgebung Condition
 

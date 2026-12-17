@@ -1,8 +1,4 @@
-# MII Example Bildgebung Composition - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Composition**
+# MII Example Bildgebung Composition - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel Composition: MII Example Bildgebung Composition
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md)
+Profil: [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR Bildgebung Semistrukturierter Befundbericht](StructureDefinitio
 
 **date**: 2024-07-19 12:03:30+0200
 
-**author**: [Practitioner Max Mustermann ](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
+**author**: [Max Mustermann](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
 
 **title**: Mammographic Report
 

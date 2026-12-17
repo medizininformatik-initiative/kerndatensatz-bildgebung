@@ -1,8 +1,4 @@
-# MII Example Bildgebung Service Request - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Service Request**
+# MII Example Bildgebung Service Request - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example ServiceRequest: MII Example Bildgebung Service Request
 
@@ -28,13 +24,13 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
 
 **authoredOn**: 2024-07-19 12:03:30+0200
 
-**requester**: [Practitioner Max Mustermann ](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
+**requester**: [Max Mustermann](Practitioner-mii-exa-bildgebung-radiologischer-practitioner.md)
 
 **reasonCode**: Pain of breast (finding)
 
-**reasonReference**: [Condition/CondExample](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/Condition/CondExample)
+**reasonReference**: [Condition Liver lesion](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
-**supportingInfo**: [DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+**supportingInfo**: [Diagnostic Report for 'Mammography report' for '->Erika Beispielpatientin Female, DoB: 1970-01-01'](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
 
 
 
@@ -52,7 +48,6 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "363679005",
       "display" : "Imaging (procedure)"
     }]
@@ -60,7 +55,6 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "71651007",
       "display" : "Mammography (procedure)"
     }]
@@ -78,16 +72,15 @@ Profile: [MII PR Bildgebung Anforderung Bildgebung](StructureDefinition-mii-pr-b
   "reasonCode" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "53430007",
       "display" : "Pain of breast (finding)"
     }]
   }],
   "reasonReference" : [{
-    "reference" : "Condition/CondExample"
+    "reference" : "Condition/mii-exa-bildgebung-radiologische-diagnose"
   }],
   "supportingInfo" : [{
-    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund"
+    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
   }]
 }
 

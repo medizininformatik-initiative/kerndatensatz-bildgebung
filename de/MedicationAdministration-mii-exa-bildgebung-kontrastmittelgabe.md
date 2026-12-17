@@ -1,8 +1,4 @@
-# MII Example Bildgebung Kontrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Kontrastmittelgabe**
+# MII Example Bildgebung Kontrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel MedicationAdministration: MII Example Bildgebung Kontrastmittelgabe
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Konstrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
+Profil: [MII PR Bildgebung Konstrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
 
 **status**: Completed
 

@@ -1,8 +1,4 @@
-# MII Example Bildgebung Care Plan - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Care Plan**
+# MII Example Bildgebung Care Plan - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel CarePlan: MII Example Bildgebung Care Plan
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md)
+Profil: [MII PR Bildgebung Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md)
 
 **status**: Completed
 

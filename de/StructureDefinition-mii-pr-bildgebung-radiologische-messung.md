@@ -1,18 +1,6 @@
-# MII PR Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Radiologische Messung**
+# MII PR Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Ressourcenprofil: MII PR Bildgebung Radiologische Messung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Radiologische_Messung |
-
- 
-Beschreibt eine radiologische Messung 
 
 Diese Observation-Ressource wird verwendet, um eine radiologische Messung zu erfassen. Die Ressource ist weitestgehend generisch ausgeführt, um so eine Vielzahl von codierten Messergebnissen abbilden zu können, z.B. die Messung des Durchmesser eines Tumors oder eines Abstandes anhand radiologischer Bildgebung. In R4 gibt es noch nicht die Möglichkeit die untersuchte Körperstruktur durch eine BodyStructure zu referenzieren, weshalb diese Möglichkeit aus R5 importiert wurde. Weiterhin wurde die Ressource um die Serien- und Instanzinformation aus der Bildstudie ergänzt, um sich hier direkt auf das jeweilige Bild beziehen zu können.
 
@@ -30,8 +18,8 @@ Beispiel einer Observation-Ressource zur strukturierten Darstellung einer radiol
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-radiologische-messung.json)
 
@@ -51,22 +39,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
 
+#### Terminology Bindings (Differential)
+
 #### Terminology Bindings
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
-
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.method.coding
 
  **Schlüsselelemente-Ansicht** 
 
@@ -78,6 +57,8 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
 
+#### Terminology Bindings (Differential)
+
  **Snapshot-AnsichtView** 
 
 #### Terminology Bindings
@@ -85,17 +66,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md) 
-
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 6 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.method.coding
 
  
 
@@ -109,7 +79,34 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-radiologische-messung",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -118,9 +115,106 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "publishable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
+        "code" : "package",
+        "display" : "Package"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C115715"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
+    "valueContactDetail" : {
+      "telecom" : [{
+        "system" : "email",
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Taskforce Core Data Set"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-12-19"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Radiologische_Messung",
   "_name" : {
     "extension" : [{
@@ -161,7 +255,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -183,7 +278,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen.",
+  "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -309,11 +404,18 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "max" : "1",
       "patternCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code" : "122869004",
-        "display" : "Measurement procedure (procedure)"
+        "code" : "122869004"
       },
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding:sct",
+      "path" : "Observation.code.coding",
+      "sliceName" : "sct",
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ValueSet/mii-vs-bildgebung-ImagingObservable-sct"
+      }
     },
     {
       "id" : "Observation.value[x]",
@@ -420,14 +522,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
       "min" : 0,
       "max" : "1",
       "patternCoding" : {
-        "system" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+        "system" : "http://snomed.info/sct"
       },
       "mustSupport" : true
     },
     {
       "id" : "Observation.component.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "patternUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+      "patternUri" : "http://snomed.info/sct"
     },
     {
       "id" : "Observation.component.value[x]",

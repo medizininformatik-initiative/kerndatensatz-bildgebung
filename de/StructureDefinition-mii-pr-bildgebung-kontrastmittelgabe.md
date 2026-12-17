@@ -1,18 +1,6 @@
-# MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Bildgebung Konstrastmittelgabe**
+# MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Ressourcenprofil: MII PR Bildgebung Konstrastmittelgabe 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_PR_Bildgebung_Kontrastmittelgabe |
-
- 
-Beschreibt die Kontrastmittelgabe 
 
 Diese MedicationAdministration-Ressource wird verwendet, um die Gabe von Kontrastmittel aus dem RIS über die Bildgebungsprozedur zu erfassen. Dies ist eine Alternative zur Darstellung über die ImagingStudy aus den DICOM-Metadaten.
 
@@ -30,8 +18,8 @@ Beispiel einer MedicationAdministration-Ressource mit der Applikation eines Kont
 
 **Usages:**
 
-* Examples for this Profile: [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* Examples for this Profil: [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
+* CapabilityStatements using this Profil: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.json)
 
@@ -49,17 +37,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
-
-** Summary **
-
-Mandatory: 2 elements
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -69,7 +53,7 @@ Mandatory: 2 elements
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  **Snapshot-AnsichtView** 
 
@@ -77,11 +61,7 @@ Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](h
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/StructureDefinition-mii-pr-medikation-medication-administration.html) 
-
-** Summary **
-
-Mandatory: 2 elements
+Diese Struktur ist abgeleitet von [MII_PR_Medikation_MedicationAdministration](https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/StructureDefinition-mii-pr-medikation-medication-administration.html) 
 
  
 
@@ -95,6 +75,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-kontrastmittelgabe",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "shareable"
@@ -123,7 +122,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C459"
+        "code" : "C115715"
       }]
     }
   },
@@ -132,7 +131,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "julian.sass@charite.de"
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
       }]
     }
   },
@@ -147,7 +146,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -211,7 +210,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2024-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -220,7 +219,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Kontrastmittelgabe",
   "_name" : {
     "extension" : [{
@@ -261,7 +260,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-bildg
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

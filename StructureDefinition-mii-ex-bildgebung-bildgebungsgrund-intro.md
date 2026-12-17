@@ -1,7 +1,7 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-bildgebungsgrund-intro.md (de) -->
 This extension records the reason for the imaging procedure. Although the reason is also represented via a reference in the ImagingStudy, this attribute is intended to carry the value from the corresponding DICOM tag (Reason for the Requested Procedure Attribute [0040,1002]).
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

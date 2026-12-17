@@ -1,8 +1,4 @@
-# MII Example Bildgebung BodyStructure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung BodyStructure**
+# MII Example Bildgebung BodyStructure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example BodyStructure: MII Example Bildgebung BodyStructure
 
@@ -18,7 +14,7 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
 
 **location**: Breast structure (body structure)
 
-**locationQualifier**: Left (qualifier value)
+**locationQualifier**: Lateral (qualifier value)
 
 **patient**: [Erika Beispielpatientin Female, DoB: 1970-01-01](Patient-mii-exa-bildgebung-radiologischer-patient.md)
 
@@ -36,7 +32,6 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "morphology" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "12747003",
       "display" : "Microcalcification, calcified structure (morphologic abnormality)"
     }]
@@ -44,7 +39,6 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "location" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]
@@ -52,9 +46,8 @@ Profile: [MII PR Bildgebung Körperstruktur](StructureDefinition-mii-pr-bildgebu
   "locationQualifier" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "7771000",
-      "display" : "Left (qualifier value)"
+      "code" : "49370004",
+      "display" : "Lateral (qualifier value)"
     }]
   }],
   "patient" : {

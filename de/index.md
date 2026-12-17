@@ -1,14 +1,8 @@
-# Startseite - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung | *Version*:2027.0.0-ballot.1 |
-| Active Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_IG_Bildgebung |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einführung
 
@@ -16,8 +10,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 15.09.2026 |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Datum | 16.12.2026 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 
@@ -69,12 +63,12 @@ Wenn die Befundung einem vorgegebenen Algorithmus folgt, kann dies als Befundung
 
 ### Zielgruppen
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickler:innen und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Guidance](guidance.md).

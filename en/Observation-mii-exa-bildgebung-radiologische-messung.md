@@ -1,8 +1,4 @@
-# MII Example Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Radiologische Messung**
+# MII Example Bildgebung Radiologische Messung - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example Observation: MII Example Bildgebung Radiologische Messung
 
@@ -38,7 +34,7 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
 
 **hasMember**: [Observation Physical findings of Breast](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
 
-**derivedFrom**: [ImagingStudy: extension = Verdacht auf Karzinom; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)
+**derivedFrom**: [ImagingStudy: extension = Verdacht auf Karzinom,->Observation Body weight,->Observation Body height; status = available; modality = Computed Tomography (DICOM#CT); numberOfSeries = 2; numberOfInstances = 390; description = whole body aquisition](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)
 
 
 
@@ -66,7 +62,6 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "122869004",
       "display" : "Measurement procedure (procedure)"
     }]
@@ -74,7 +69,6 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "439984002",
       "display" : "Diameter of structure by imaging measurement (observable entity)"
     }]
@@ -98,14 +92,13 @@ Profile: [MII PR Bildgebung Radiologische Messung](StructureDefinition-mii-pr-bi
     }],
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "76752008",
       "display" : "Breast structure (body structure)"
     }]
   },
   "method" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701",
+      "system" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115",
       "code" : "272391002",
       "display" : "Measurement technique (qualifier value)"
     }]

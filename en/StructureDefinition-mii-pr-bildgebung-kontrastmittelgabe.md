@@ -1,18 +1,6 @@
-# MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Bildgebung Konstrastmittelgabe**
+# MII PR Bildgebung Konstrastmittelgabe - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Resource Profile: MII PR Bildgebung Konstrastmittelgabe 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_PR_Bildgebung_Kontrastmittelgabe |
-
- 
-The profile describes medication administration for contrastmedication. 
 
 This MedicationAdministration resource is used to record the administration of contrast media from the RIS via the imaging procedure. This is an alternative to the representation via the ImagingStudy from the DICOM metadata.
 
@@ -31,13 +19,13 @@ Example of a MedicationAdministration resource with the application of a contras
 **Usages:**
 
 * Examples for this Profile: [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
-* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md)
+* CapabilityStatements using this Profile: [MII CPS Bildgebung CapabilityStatement](CapabilityStatement-metadata.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.bildgebung|current/StructureDefinition/StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -51,6 +39,25 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-bildgebung-kontrastmittelgabe",
+  "meta" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.bildgebung"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-bildgebung"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
     "valueCode" : "shareable"
@@ -79,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
-        "code" : "C459"
+        "code" : "C115715"
       }]
     }
   },
@@ -88,7 +95,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "julian.sass@charite.de"
+        "value" : "kds-bildgebung@medizininformatik-initiative.de"
       }]
     }
   },
@@ -103,7 +110,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -167,7 +174,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2024-12-19"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -176,7 +183,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Bildgebung_Kontrastmittelgabe",
   "_name" : {
     "extension" : [{
@@ -217,7 +224,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-bildgebung
     }]
   },
   "status" : "active",
-  "date" : "2026-09-15",
+  "experimental" : false,
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{

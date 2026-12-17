@@ -1,8 +1,4 @@
-# MII Example Bildgebung Patient - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Patient**
+# MII Example Bildgebung Patient - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel Patient: MII Example Bildgebung Patient
 

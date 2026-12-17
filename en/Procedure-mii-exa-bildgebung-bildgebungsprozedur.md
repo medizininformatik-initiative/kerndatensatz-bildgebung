@@ -1,8 +1,4 @@
-# MII Example Bildgebung Imaging Procedure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Imaging Procedure**
+# MII Example Bildgebung Imaging Procedure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example Procedure: MII Example Bildgebung Imaging Procedure
 
@@ -44,7 +40,6 @@ Profile: [MII PR Bildgebung Bildgebungsprozedur](StructureDefinition-mii-pr-bild
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "363679005",
       "display" : "Imaging (procedure)"
     }]
@@ -52,7 +47,6 @@ Profile: [MII PR Bildgebung Bildgebungsprozedur](StructureDefinition-mii-pr-bild
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "384151000119104",
       "display" : "Screening mammography of bilateral breasts (procedure)"
     }]

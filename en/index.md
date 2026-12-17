@@ -1,14 +1,6 @@
-# Home - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung | *Version*:2027.0.0-ballot.1 |
-| Active as of 2026-09-15 | *Computable Name*:MII_IG_Bildgebung |
 
 ### Introduction
 
@@ -16,8 +8,8 @@ This specification describes the FHIR representation of the Core Dataset (CDS) m
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-15 |
-| Version | 2027.0.0-ballot.1 (CalVer`YYYY.n.n`) |
+| Date | 2026-12-16 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 
@@ -69,12 +61,12 @@ If the reading follows a predefined algorithm, this can be stated as a reading p
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance](guidance.md).

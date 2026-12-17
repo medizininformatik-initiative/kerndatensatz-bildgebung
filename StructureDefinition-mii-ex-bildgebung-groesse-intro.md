@@ -1,7 +1,7 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-groesse-intro.md (de) -->
 This extension records the patient's height. This attribute is intended to carry the value from the corresponding DICOM tag (Patient's Size [0010,1020]).
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

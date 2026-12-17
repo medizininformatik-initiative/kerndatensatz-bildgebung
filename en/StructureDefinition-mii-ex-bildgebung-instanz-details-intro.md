@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-instanz-details-intro.md (de) -->
 The extension for DICOM instances enables the capture of relevant DICOM tags in order to obtain detailed information about the image instances.
 These instances carry essential parameters describing and classifying the image data and its properties.
 This makes it possible to trace the properties of the individual slices and thus provides insight into the properties of the whole series.
@@ -6,15 +5,16 @@ For example, the homogeneity of pixel spacing or slice thickness can be examined
 
 Relevant DICOM tags:
 
-* Slice thickness [(0018, 0050) SliceThickness] in [mm]
-* Image type [(0008, 0008) ImageType]
-* Pixel spacing (x) [(0028, 0030) PixelSpacing] in [mm]
-* Pixel spacing (y) [(0028, 0030) PixelSpacing] in [mm]
+- Slice thickness [(0018, 0050) SliceThickness] in [mm]
+- Image type [(0008, 0008) ImageType]
+- Pixel spacing (x) [(0028, 0030) PixelSpacing] in [mm]
+- Pixel spacing (y) [(0028, 0030) PixelSpacing] in [mm]
 
 The pixel spacings are split into X and Y and must be extracted from the underlying DICOM tag.
 The DICOM tag PixelSpacing stores the X and Y spacing together as a string in the following format: e.g. [0.703125, 0.703125].
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

@@ -1,8 +1,4 @@
-# MII Example Bildgebung Imaging Study CT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung Imaging Study CT**
+# MII Example Bildgebung Imaging Study CT - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example ImagingStudy: MII Example Bildgebung Imaging Study CT
 
@@ -15,6 +11,10 @@
 Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf Karzinom
+
+**MII EX Bildgebung Körpergewicht**: [Observation Body weight](Observation-mii-exa-bildgebung-bodyweight.md)
+
+**MII EX Bildgebung Körpergröße**: [Observation Body height](Observation-mii-exa-bildgebung-bodyheight.md)
 
 **status**: Available
 
@@ -32,7 +32,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 
 **procedureReference**: [Procedure Screening mammography of bilateral breasts (procedure)](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
 
-**reasonReference**: [Condition ](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
+**reasonReference**: [Condition Liver lesion](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
 **description**: whole body aquisition
 
@@ -49,7 +49,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 * contrastBolus: true
 * contrastBolusDetails: [MedicationAdministration: status = completed; medication[x] = ->Medication Iopromide; effective[x] = 2024-07-19 12:21:45+0200 --> 2024-07-19 12:22:45+0200](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md)
 
-**uid**: series-example-uid**number**: 1**modality**: [DICOM: CT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CT) (Computed Tomography)**description**: AC LD CT Whole Body 4.0 HD Field of View**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure)) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**laterality**: [SNOMED CT: 7771000](http://snomed.info/id/7771000) (Left) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**started**: 2024-07-19 12:03:30+0200
+**uid**: series-example-uid**number**: 1**modality**: [DICOM: CT](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-CT) (Computed Tomography)**description**: AC LD CT Whole Body 4.0 HD Field of View**numberOfInstances**: 195**bodySite**: [SNOMED CT: 51185008](http://snomed.info/id/51185008) (Thoracic structure (body structure))**laterality**: [SNOMED CT: 7771000](http://snomed.info/id/7771000) (Left)**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -63,7 +63,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Extension** | **Uid** | **SopClass** | **Number** |
-| * |  | instance-example-uid | unknown: urn:oid:1.2.840.10008.5.1.4.1.1.2 (urn:oid:1.2.840.10008.5.1.4.1.1.2) | 31 |
+| * |  | instance-example-uid | IETF RFC 3986: urn:oid:1.2.840.10008.5.1.4.1.1.2 (urn:oid:1.2.840.10008.5.1.4.1.1.2) | 31 |
 
 
 
@@ -80,6 +80,18 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
     "valueString" : "Verdacht auf Karzinom"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+    }
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+    }
   }],
   "status" : "available",
   "modality" : [{
@@ -183,13 +195,11 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
     "numberOfInstances" : 195,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "51185008",
       "display" : "Thoracic structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "7771000",
       "display" : "Left"
     },

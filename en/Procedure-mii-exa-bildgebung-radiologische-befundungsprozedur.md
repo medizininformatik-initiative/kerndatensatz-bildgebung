@@ -1,8 +1,4 @@
-# MII Example Bildgebung ReadProcedure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Example Bildgebung ReadProcedure**
+# MII Example Bildgebung ReadProcedure - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Example Procedure: MII Example Bildgebung ReadProcedure
 
@@ -24,7 +20,7 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
 
 **performed**: 2024-07-19 12:03:30+0200
 
-**report**: [DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.org/packages/de.basisprofil.r4/DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund)
+**report**: [Diagnostic Report for 'Mammography report' for '->Erika Beispielpatientin Female, DoB: 1970-01-01'](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)
 
 
 
@@ -41,7 +37,6 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "363679005",
       "display" : "Imaging (procedure)"
     }]
@@ -49,7 +44,6 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "28191001",
       "display" : "Consultation and report by radiologist (procedure)"
     }]
@@ -59,7 +53,7 @@ Profile: [MII PR Bildgebung Radiologische Befundungsprozedur](StructureDefinitio
   },
   "performedDateTime" : "2024-07-19T12:03:30+02:00",
   "report" : [{
-    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-Befund"
+    "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
   }]
 }
 

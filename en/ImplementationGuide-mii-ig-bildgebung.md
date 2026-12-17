@@ -1,7 +1,4 @@
-# MII ImplementationGuide Resource - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **MII ImplementationGuide Resource**
+# MII ImplementationGuide Resource - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## MII ImplementationGuide Resource
 
@@ -29,6 +26,13 @@ This IG contains the following dependencies on other IGs.
 
 
 
+
+
+
+
+
+
+
 > **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatz-bildgebung/blob/main/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
 
 ### Global Profiles
@@ -43,12 +47,12 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Bildgebung_CapabilityStatement](CapabilityStatement-mii-cps-bildgebung-capabilitystatement.md), [MII_CS_Bildgebung_Instance_Image_Type](CodeSystem-mii-cs-bildgebung-instance-image-type.md)... Show 53 more, [MII_CS_Bildgebung_Scanning_Sequence](CodeSystem-mii-cs-bildgebung-scanning-sequence.md), [MII_CS_Bildgebung_Scanning_Sequence_Variant](CodeSystem-mii-cs-bildgebung-scanning-sequence-variant.md), [MII_CS_Bildgebung_Series_Type](CodeSystem-mii-cs-bildgebung-series-type.md), [MII_CS_Bildgebung_Transducer_Type](CodeSystem-mii-cs-bildgebung-transducer-type.md), [MII_EX_Bildgebung_Bildgebungsgrund](StructureDefinition-mii-ex-bildgebung-bildgebungsgrund.md), [MII_EX_Bildgebung_Gewicht](StructureDefinition-mii-ex-bildgebung-gewicht.md), [MII_EX_Bildgebung_Groesse](StructureDefinition-mii-ex-bildgebung-groesse.md), [MII_EX_Bildgebung_Instanz_Details](StructureDefinition-mii-ex-bildgebung-instanz-details.md), [MII_EX_Bildgebung_Kontrastmittel](StructureDefinition-mii-ex-bildgebung-kontrastmittel.md), [MII_EX_Bildgebung_Modalitaet_CT](StructureDefinition-mii-ex-bildgebung-modalitaet-ct.md), [MII_EX_Bildgebung_Modalitaet_MG_CR_DX](StructureDefinition-mii-ex-bildgebung-modalitaet-mg-cr-dx.md), [MII_EX_Bildgebung_Modalitaet_MR](StructureDefinition-mii-ex-bildgebung-modalitaet-mr.md), [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MII_EX_Bildgebung_Modalitaet_US](StructureDefinition-mii-ex-bildgebung-modalitaet-us.md), [MII_EX_Bildgebung_SOP_Instanz_UID](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md), [MII_EX_Bildgebung_Schichtdicke](StructureDefinition-mii-ex-bildgebung-serie-schichtdicke.md), [MII_EX_Bildgebung_Serie_UID](StructureDefinition-mii-ex-bildgebung-serie-uid.md), [MII_IG_Bildgebung](index.md), [MII_LM_Bildgebung](StructureDefinition-mii-lm-bildgebung.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md), [MII_PR_Bildgebung_Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md), [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md), [MII_PR_Bildgebung_Geraet](StructureDefinition-mii-pr-bildgebung-geraet.md), [MII_PR_Bildgebung_Koerperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md), [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md), [MII_PR_Bildgebung_Radiologische_Befundungsprozedur](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_SCT](ValueSet-mii-vs-bildgebung-diagnostic-report-code-sct.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md), [MII_VS_Bildgebung_Findings_SCT](ValueSet-mii-vs-bildgebung-findings-sct.md), [MII_VS_Bildgebung_ImagingProcedure_Code_SCT](ValueSet-mii-vs-bildgebung-imaging-procedure-code-sct.md), [MII_VS_Bildgebung_ImagingStudy_Series_View_Position](ValueSet-mii-vs-bildgebung-imagingStudy-series-view-position.md), [MII_VS_Bildgebung_Instance_Image_Type_CT](ValueSet-mii-vs-bildgebung-instance-image-type-ct.md), [MII_VS_Bildgebung_Instance_Image_Type_MR](ValueSet-mii-vs-bildgebung-instance-image-type-mr.md), [MII_VS_Bildgebung_Instance_Image_Type_NM](ValueSet-mii-vs-bildgebung-instance-image-type-nm.md), [MII_VS_Bildgebung_Instance_Image_Type_NM_Implementation](ValueSet-mii-vs-bildgebung-instance-image-type-nm-implementation.md), [MII_VS_Bildgebung_Instance_Image_Type_Patient_Examination](ValueSet-mii-vs-bildgebung-instance-image-type-patient-examination.md), [MII_VS_Bildgebung_Instance_Image_Type_Pixel_Data](ValueSet-mii-vs-bildgebung-instance-image-type-pixel-data.md), [MII_VS_Bildgebung_Instance_Image_Type_US](ValueSet-mii-vs-bildgebung-instance-image-type-us.md), [MII_VS_Bildgebung_Instance_Image_Type_US_Implemantation](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md), [MII_VS_Bildgebung_MR_Scanning_Sequence](ValueSet-mii-vs-bildgebung-mr-scanning-sequence.md), [MII_VS_Bildgebung_MR_Scanning_Sequence_Variant](ValueSet-mii-vs-bildgebung-mr-scanning-sequence-variant.md), [MII_VS_Bildgebung_Observation_Body_Site_SCT](ValueSet-mii-vs-bildgebung-observation-body-site-sct.md), [MII_VS_Bildgebung_PT_Series_Type_Spacial](ValueSet-mii-vs-bildgebung-pt-series-type-spacial.md), [MII_VS_Bildgebung_PT_Series_Type_Volumetric](ValueSet-mii-vs-bildgebung-pt-series-type-volumetric.md), [MII_VS_Bildgebung_ServiceRequest_Code_SCT](ValueSet-mii-vs-bildgebung-service-request-code-sct.md) and [MII_VS_Bildgebung_US_Transducer_Type](ValueSet-mii-vs-bildgebung-us-transducer-type.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Bildgebung_CapabilityStatement](CapabilityStatement-metadata.md), [MII_CS_Bildgebung_Instance_Image_Type](CodeSystem-mii-cs-bildgebung-instance-image-type.md)... Show 54 more, [MII_CS_Bildgebung_Scanning_Sequence](CodeSystem-mii-cs-bildgebung-scanning-sequence.md), [MII_CS_Bildgebung_Scanning_Sequence_Variant](CodeSystem-mii-cs-bildgebung-scanning-sequence-variant.md), [MII_CS_Bildgebung_Series_Type](CodeSystem-mii-cs-bildgebung-series-type.md), [MII_CS_Bildgebung_Transducer_Type](CodeSystem-mii-cs-bildgebung-transducer-type.md), [MII_EX_Bildgebung_Bildgebungsgrund](StructureDefinition-mii-ex-bildgebung-bildgebungsgrund.md), [MII_EX_Bildgebung_Gewicht](StructureDefinition-mii-ex-bildgebung-gewicht.md), [MII_EX_Bildgebung_Groesse](StructureDefinition-mii-ex-bildgebung-groesse.md), [MII_EX_Bildgebung_Instanz_Details](StructureDefinition-mii-ex-bildgebung-instanz-details.md), [MII_EX_Bildgebung_Kontrastmittel](StructureDefinition-mii-ex-bildgebung-kontrastmittel.md), [MII_EX_Bildgebung_Modalitaet_CT](StructureDefinition-mii-ex-bildgebung-modalitaet-ct.md), [MII_EX_Bildgebung_Modalitaet_MG_CR_DX](StructureDefinition-mii-ex-bildgebung-modalitaet-mg-cr-dx.md), [MII_EX_Bildgebung_Modalitaet_MR](StructureDefinition-mii-ex-bildgebung-modalitaet-mr.md), [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MII_EX_Bildgebung_Modalitaet_US](StructureDefinition-mii-ex-bildgebung-modalitaet-us.md), [MII_EX_Bildgebung_SOP_Instanz_UID](StructureDefinition-mii-ex-bildgebung-sop-instanz-uid.md), [MII_EX_Bildgebung_Schichtdicke](StructureDefinition-mii-ex-bildgebung-serie-schichtdicke.md), [MII_EX_Bildgebung_Serie_UID](StructureDefinition-mii-ex-bildgebung-series-uid.md), [MII_IG_Bildgebung](index.md), [MII_LM_Bildgebung](StructureDefinition-mii-lm-bildgebung.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md), [MII_PR_Bildgebung_Behandlungsempfehlung](StructureDefinition-mii-pr-bildgebung-behandlungsempfehlung.md), [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md), [MII_PR_Bildgebung_Geraet](StructureDefinition-mii-pr-bildgebung-geraet.md), [MII_PR_Bildgebung_Koerperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md), [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md), [MII_PR_Bildgebung_Radiologische_Befundungsprozedur](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_SCT](ValueSet-mii-vs-bildgebung-diagnostic-report-code-sct.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md), [MII_VS_Bildgebung_Findings_SCT](ValueSet-mii-vs-bildgebung-findings-sct.md), [MII_VS_Bildgebung_ImagingObservable_SCT](ValueSet-mii-vs-bildgebung-ImagingObservable-sct.md), [MII_VS_Bildgebung_ImagingProcedure_Code_SCT](ValueSet-mii-vs-bildgebung-imaging-procedure-code-sct.md), [MII_VS_Bildgebung_ImagingStudy_Series_View_Position](ValueSet-mii-vs-bildgebung-imagingStudy-series-view-position.md), [MII_VS_Bildgebung_Instance_Image_Type_CT](ValueSet-mii-vs-bildgebung-instance-image-type-ct.md), [MII_VS_Bildgebung_Instance_Image_Type_MR](ValueSet-mii-vs-bildgebung-instance-image-type-mr.md), [MII_VS_Bildgebung_Instance_Image_Type_NM](ValueSet-mii-vs-bildgebung-instance-image-type-nm.md), [MII_VS_Bildgebung_Instance_Image_Type_NM_Implementation](ValueSet-mii-vs-bildgebung-instance-image-type-nm-implementation.md), [MII_VS_Bildgebung_Instance_Image_Type_Patient_Examination](ValueSet-mii-vs-bildgebung-instance-image-type-patient-examination.md), [MII_VS_Bildgebung_Instance_Image_Type_Pixel_Data](ValueSet-mii-vs-bildgebung-instance-image-type-pixel-data.md), [MII_VS_Bildgebung_Instance_Image_Type_US](ValueSet-mii-vs-bildgebung-instance-image-type-us.md), [MII_VS_Bildgebung_Instance_Image_Type_US_Implementation](ValueSet-mii-vs-bildgebung-instance-image-type-us-implementation.md), [MII_VS_Bildgebung_MR_Scanning_Sequence](ValueSet-mii-vs-bildgebung-mr-scanning-sequence.md), [MII_VS_Bildgebung_MR_Scanning_Sequence_Variant](ValueSet-mii-vs-bildgebung-mr-scanning-sequence-variant.md), [MII_VS_Bildgebung_Observation_Body_Site_SCT](ValueSet-mii-vs-bildgebung-observation-body-site-sct.md), [MII_VS_Bildgebung_PT_Series_Type_Spacial](ValueSet-mii-vs-bildgebung-pt-series-type-spacial.md), [MII_VS_Bildgebung_PT_Series_Type_Volumetric](ValueSet-mii-vs-bildgebung-pt-series-type-volumetric.md), [MII_VS_Bildgebung_ServiceRequest_Code_SCT](ValueSet-mii-vs-bildgebung-service-request-code-sct.md) and [MII_VS_Bildgebung_US_Transducer_Type](ValueSet-mii-vs-bildgebung-us-transducer-type.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md)... Show 4 more, [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md) and [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md)... Show 6 more, [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe](MedicationAdministration-mii-exa-bildgebung-kontrastmittelgabe.md), [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md)
 
 
 * These codes are excerpted from Digital Imaging and Communications in Medicine (DICOM) Standard, Part 16: Content Mapping Resource, Copyright © 2011 by the National Electrical Manufacturers Association.
@@ -56,22 +60,32 @@ This publication includes IP covered under the following statements.
 * [DICOM Controlled Terminology Definitions](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)... Show 8 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md), [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md) and [MII_PR_Bildgebung_Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 
+* This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms & Conditions in https://www.whocc.no/use_of_atc_ddd/
+
+* [WHO ATC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-WC.html): [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
+
+
+* This artifact includes content from EDQM Standard Terms. EDQM Standard Terms are copyright European Directorate for the Quality of Medicines. Terms & Conditions in https://www.edqm.eu/en/standard-terms-database
+
+* : [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md)
+
+
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)... Show 8 more, [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
+* [LOINC](http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html): [Composition/mii-exa-bildgebung-semistrukt-befundbericht](Composition-mii-exa-bildgebung-semistrukt-befundbericht.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md)... Show 10 more, [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_PR_Bildgebung_Semistrukt_Befundbericht](StructureDefinition-mii-pr-bildgebung-semistrukt-befundbericht.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_LNC](ValueSet-mii-vs-bildgebung-diagnostic-report-code-lnc.md), [MII_VS_Bildgebung_Findings_LNC](ValueSet-mii-vs-bildgebung-findings-lnc.md), [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [BodyStructure/mii-exa-bildgebung-koerperstruktur](BodyStructure-mii-exa-bildgebung-koerperstruktur.md), [DiagnosticReport/mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)... Show 29 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md), [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md), [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md), [MII_PR_Bildgebung_Koerperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md), [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md), [MII_PR_Bildgebung_Radiologische_Befundungsprozedur](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_SCT](ValueSet-mii-vs-bildgebung-diagnostic-report-code-sct.md), [MII_VS_Bildgebung_Findings_SCT](ValueSet-mii-vs-bildgebung-findings-sct.md), [MII_VS_Bildgebung_ImagingProcedure_Code_SCT](ValueSet-mii-vs-bildgebung-imaging-procedure-code-sct.md), [MII_VS_Bildgebung_Observation_Body_Site_SCT](ValueSet-mii-vs-bildgebung-observation-body-site-sct.md), [MII_VS_Bildgebung_ServiceRequest_Code_SCT](ValueSet-mii-vs-bildgebung-service-request-code-sct.md), [Medication/mii-exa-bildgebung-kontrastmittel](Medication-mii-exa-bildgebung-kontrastmittel.md), [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md), [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md), [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md), [Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur](Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.md) and [ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung](ServiceRequest-mii-exa-bildgebung-anforderung-bildgebung.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [BodyStructure/mii-exa-bildgebung-koerperstruktur](BodyStructure-mii-exa-bildgebung-koerperstruktur.md), [DiagnosticReport/mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.md)... Show 30 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md), [MII_EX_Bildgebung_Modalitaet_NM](StructureDefinition-mii-ex-bildgebung-modalitaet-nm.md), [MII_EX_Bildgebung_Modalitaet_PT](StructureDefinition-mii-ex-bildgebung-modalitaet-pt.md), [MII_PR_Bildgebung_Anforderung_Bildgebung](StructureDefinition-mii-pr-bildgebung-anforderung-bildgebung.md), [MII_PR_Bildgebung_Bildgebungsprozedur](StructureDefinition-mii-pr-bildgebung-bildgebungsprozedur.md), [MII_PR_Bildgebung_Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md), [MII_PR_Bildgebung_Koerperstruktur](StructureDefinition-mii-pr-bildgebung-koerperstruktur.md), [MII_PR_Bildgebung_Kontrastmittelgabe](StructureDefinition-mii-pr-bildgebung-kontrastmittelgabe.md), [MII_PR_Bildgebung_Radiologische_Befundungsprozedur](StructureDefinition-mii-pr-bildgebung-radiologische-befundungsprozedur.md), [MII_PR_Bildgebung_Radiologische_Beobachtung](StructureDefinition-mii-pr-bildgebung-radiologische-beobachtung.md), [MII_PR_Bildgebung_Radiologische_Messung](StructureDefinition-mii-pr-bildgebung-radiologische-messung.md), [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md), [MII_VS_Bildgebung_Diagnostic_Report_Code_SCT](ValueSet-mii-vs-bildgebung-diagnostic-report-code-sct.md), [MII_VS_Bildgebung_Findings_SCT](ValueSet-mii-vs-bildgebung-findings-sct.md), [MII_VS_Bildgebung_ImagingObservable_SCT](ValueSet-mii-vs-bildgebung-ImagingObservable-sct.md), [MII_VS_Bildgebung_ImagingProcedure_Code_SCT](ValueSet-mii-vs-bildgebung-imaging-procedure-code-sct.md), [MII_VS_Bildgebung_Observation_Body_Site_SCT](ValueSet-mii-vs-bildgebung-observation-body-site-sct.md), [MII_VS_Bildgebung_ServiceRequest_Code_SCT](ValueSet-mii-vs-bildgebung-service-request-code-sct.md), [Medication/mii-exa-bildgebung-kontrastmittel](Medication-mii-exa-bildgebung-kontrastmittel.md), [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md), [Observation/mii-exa-bildgebung-radiologische-messung](Observation-mii-exa-bildgebung-radiologische-messung.md), [Procedure/mii-exa-bildgebung-bildgebungsprozedur](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md), [Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur](Procedure-mii-exa-bildgebung-radiologische-befundungsprozedur.md) and [ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung](ServiceRequest-mii-exa-bildgebung-anforderung-bildgebung.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Condition Clinical Status Codes](http://terminology.hl7.org/7.3.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-bildgebung-radiologische-diagnose](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html): [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
-* [diagnosticServiceSectionId](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0074.html): [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
-* [identifierType](http://terminology.hl7.org/7.3.0/CodeSystem-v2-0203.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)... Show 5 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
+* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-bildgebung-radiologische-diagnose](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [Observation/mii-exa-bildgebung-bodyheight](Observation-mii-exa-bildgebung-bodyheight.md), [Observation/mii-exa-bildgebung-bodyweight](Observation-mii-exa-bildgebung-bodyweight.md) and [Observation/mii-exa-bildgebung-radiologische-beobachtung](Observation-mii-exa-bildgebung-radiologische-beobachtung.md)
+* [diagnosticServiceSectionId](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0074.html): [MII_PR_Bildgebung_Radiologischer_Befund](StructureDefinition-mii-pr-bildgebung-radiologischer-befund.md)
+* [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-cr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-ct.md)... Show 5 more, [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-mr-series.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-nm.md), [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-pt.md) and [ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us](ImagingStudy-mii-exa-bildgebung-bildgebungsstudie-us.md)
 
 
 * Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
@@ -126,7 +140,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot.1"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -226,12 +240,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/ImplementationGuide/mii-ig-bildgebung",
-  "version" : "2027.0.0-ballot.1",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Bildgebung",
   "title" : "MII IG Kerndatensatz-Modul Bildgebung",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-15",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "_publisher" : {
     "extension" : [{
@@ -274,19 +288,19 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "de_medizininformatikinitiative_kerndatensatz_meta",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.meta",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_medikation",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.medikation",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "de_medizininformatikinitiative_kerndatensatz_base",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
     "packageId" : "de.medizininformatikinitiative.kerndatensatz.base",
-    "version" : "2027.0.0-ballot"
+    "version" : "2027.0.0"
   },
   {
     "id" : "fhir_dicom",
@@ -298,506 +312,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
-    "version" : "2.0.0"
+    "version" : "3.0.0-ballot"
   },
   {
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2024+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-bildgebung-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -805,7 +335,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1030,7 +560,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1041,11 +571,33 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1298,10 +850,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CapabilityStatement-mii-cps-bildgebung-capabilitystatement.html"
+        "valueUri" : "CapabilityStatement-metadata.html"
       }],
       "reference" : {
-        "reference" : "CapabilityStatement/mii-cps-bildgebung-capabilitystatement"
+        "reference" : "CapabilityStatement/metadata"
       },
       "name" : "MII CPS Bildgebung CapabilityStatement",
       "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Bildgebung der Medizininformatik Initiative zu implementieren.",
@@ -1410,10 +962,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-bildgebung-serie-uid.html"
+        "valueUri" : "StructureDefinition-mii-ex-bildgebung-series-uid.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-ex-bildgebung-serie-uid"
+        "reference" : "StructureDefinition/mii-ex-bildgebung-series-uid"
       },
       "name" : "MII EX Bildgebung Bildnummer",
       "description" : "Die Extension ermöglicht es, den Bildnummer aus dem entsprechenden DICOM Tag auf Studien-Ebene anzugeben.",
@@ -1624,6 +1176,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "BodyStructure/mii-exa-bildgebung-koerperstruktur"
       },
       "name" : "MII Example Bildgebung BodyStructure",
+      "description" : "Synthetische Beispiel-Ressource für eine BodyStructure",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-koerperstruktur"
     },
     {
@@ -1639,7 +1192,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "CarePlan/mii-exa-bildgebung-behandlungsempfehlung"
       },
       "name" : "MII Example Bildgebung Care Plan",
-      "description" : "The patient must receive vacuum biopsy",
+      "description" : "Synthetische Beispiel-Ressource für eine Behandlungsempfehlung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-behandlungsempfehlung"
     },
     {
@@ -1655,6 +1208,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Composition/mii-exa-bildgebung-semistrukt-befundbericht"
       },
       "name" : "MII Example Bildgebung Composition",
+      "description" : "Synthetische Beispiel-Ressource für eine Composition (Teil eines semistrukturierten Befundberichts)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-semistrukt-befundbericht"
     },
     {
@@ -1670,6 +1224,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Condition/mii-exa-bildgebung-radiologische-diagnose"
       },
       "name" : "MII Example Bildgebung Condition",
+      "description" : "Synthetische Beispiel-Ressource für eine Diagnose",
       "exampleBoolean" : true
     },
     {
@@ -1685,6 +1240,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Device/mii-exa-bildgebung-geraet"
       },
       "name" : "MII Example Bildgebung Device",
+      "description" : "Synthetische Beispiel-Ressource für ein Device (z.B. MRT-Gerät)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-geraet"
     },
     {
@@ -1700,6 +1256,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "DiagnosticReport/mii-exa-bildgebung-radiologischer-befund"
       },
       "name" : "MII Example Bildgebung Diagnostic Report",
+      "description" : "Synthetische Beispiel-Ressource für einen Befundbericht",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologischer-befund"
     },
     {
@@ -1715,6 +1272,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Encounter/mii-exa-bildgebung-radiologischer-fall"
       },
       "name" : "MII Example Bildgebung Fall",
+      "description" : "Synthetische Beispiel-Ressource für einen Fall zur Bildgebung",
       "exampleBoolean" : true
     },
     {
@@ -1730,6 +1288,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Procedure/mii-exa-bildgebung-bildgebungsprozedur"
       },
       "name" : "MII Example Bildgebung Imaging Procedure",
+      "description" : "Synthetische Beispiel-Ressource für eine Bildgebungsprozedur",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsprozedur"
     },
     {
@@ -1745,7 +1304,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-cr"
       },
       "name" : "MII Example Bildgebung Imaging Study CR",
-      "description" : "Thorax auf Station;",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CR",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1761,7 +1320,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-ct"
       },
       "name" : "MII Example Bildgebung Imaging Study CT",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität CT",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1777,7 +1336,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr"
       },
       "name" : "MII Example Bildgebung Imaging Study MR",
-      "description" : "Knie DOT",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (mit Instanzlevel)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1793,7 +1352,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-mr-series"
       },
       "name" : "MII Example Bildgebung Imaging Study MR Serie",
-      "description" : "Knie DOT",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität MR (nur bis Serien-Level)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1809,7 +1368,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-nm"
       },
       "name" : "MII Example Bildgebung Imaging Study NM",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität NM",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1825,7 +1384,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-pt"
       },
       "name" : "MII Example Bildgebung Imaging Study PT",
-      "description" : "whole body aquisition",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität PT",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1841,7 +1400,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ImagingStudy/mii-exa-bildgebung-bildgebungsstudie-us"
       },
       "name" : "MII Example Bildgebung Imaging Study US",
-      "description" : "Abdomen Ober- und Unterbauch",
+      "description" : "Synthetische Bespiel-Ressource für eine Imagingstudy - Modalität US",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-bildgebungsstudie"
     },
     {
@@ -1857,6 +1416,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Medication/mii-exa-bildgebung-kontrastmittel"
       },
       "name" : "MII Example Bildgebung Kontrastmittel",
+      "description" : "Synthetische Beispiel-Ressource für eine Medication (radiologisches Kontrastmittel)",
       "exampleBoolean" : true
     },
     {
@@ -1872,7 +1432,40 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "MedicationAdministration/mii-exa-bildgebung-kontrastmittelgabe"
       },
       "name" : "MII Example Bildgebung Kontrastmittelgabe",
+      "description" : "Synthetische Beispiel-Ressource für eine MedicationAdministration (radiologische Kontrastmittelgabe)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-kontrastmittelgabe"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-bildgebung-bodyheight.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+      },
+      "name" : "MII Example Bildgebung Körpergewicht",
+      "description" : "Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-bildgebung-bodyweight.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+      },
+      "name" : "MII Example Bildgebung Körpergewicht",
+      "description" : "Synthetische Beispiel-Ressource für eine Observation für das Körpergewicht",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1919,6 +1512,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Observation/mii-exa-bildgebung-radiologische-beobachtung"
       },
       "name" : "MII Example Bildgebung Radiologische Beobachtung",
+      "description" : "Synthetische Beispiel-Ressource für eine Beobachtung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-beobachtung"
     },
     {
@@ -1934,6 +1528,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Observation/mii-exa-bildgebung-radiologische-messung"
       },
       "name" : "MII Example Bildgebung Radiologische Messung",
+      "description" : "Synthetische Beispiel-Ressource für eine radiologische Messung",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-messung"
     },
     {
@@ -1949,6 +1544,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Procedure/mii-exa-bildgebung-radiologische-befundungsprozedur"
       },
       "name" : "MII Example Bildgebung ReadProcedure",
+      "description" : "Synthetische Beispiel-Ressource für eine Befundungsprozedur",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-radiologische-befundungsprozedur"
     },
     {
@@ -1964,6 +1560,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ServiceRequest/mii-exa-bildgebung-anforderung-bildgebung"
       },
       "name" : "MII Example Bildgebung Service Request",
+      "description" : "Synthetische Beispiel-Ressource für einen ServiceRequest",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-pr-bildgebung-anforderung-bildgebung"
     },
     {
@@ -2139,7 +1736,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-pr-bildgebung-radiologische-messung"
       },
       "name" : "MII PR Bildgebung Radiologische Messung",
-      "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messungen abzubilden und den Befundbericht zu ergänzen.",
+      "description" : "Dieses Profil beschreibt eine Messung in der radiologischer Bildgebung. Es bietet die Möglichkeit strukturiert Messwerte zu einer Messung abzubilden und den Befundbericht zu ergänzen.",
       "exampleBoolean" : false
     },
     {
@@ -2235,6 +1832,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-bildgebung-findings-sct"
       },
       "name" : "MII VS Bildgebung Findings SCT",
+      "description" : "Import the ValueSet for Diagnostic Reports and Service Request",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-bildgebung-ImagingObservable-sct.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-bildgebung-ImagingObservable-sct"
+      },
+      "name" : "MII VS Bildgebung Imaging observable SCT",
       "description" : "Import the ValueSet for Diagnostic Reports and Service Request",
       "exampleBoolean" : false
     },
@@ -2474,8 +2087,8 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "ValueSet/mii-vs-bildgebung-instance-image-type-us-implementation"
       },
-      "name" : "MII VS Bildgebung Instance Image Type US Implemantation",
-      "description" : "Import the ValueSet for Instance Image Type US Implemantation",
+      "name" : "MII VS Bildgebung Instance Image Type US Implementation",
+      "description" : "Import the ValueSet for Instance Image Type US Implementation",
       "exampleBoolean" : false
     },
     {
@@ -2526,10 +2139,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -2547,10 +2156,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -2569,10 +2174,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -2590,10 +2191,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -2612,10 +2209,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -2635,10 +2228,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -2657,10 +2246,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -2679,10 +2264,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "_title" : {
@@ -2701,10 +2282,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -2723,10 +2300,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -2745,10 +2318,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -2767,10 +2336,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -2789,10 +2354,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -2811,10 +2372,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -2833,10 +2390,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -2855,10 +2408,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -2877,10 +2426,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -2899,10 +2444,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-bildgebung.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-bildgebung.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -2921,10 +2462,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -2997,7 +2534,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

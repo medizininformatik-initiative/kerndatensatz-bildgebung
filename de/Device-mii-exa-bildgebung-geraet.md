@@ -1,8 +1,4 @@
-# MII Example Bildgebung Device - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Device**
+# MII Example Bildgebung Device - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel Device: MII Example Bildgebung Device
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Bildgebung Gerät](StructureDefinition-mii-pr-bildgebung-geraet.md)
+Profil: [MII PR Bildgebung Gerät](StructureDefinition-mii-pr-bildgebung-geraet.md)
 
 **manufacturer**: Siemens
 

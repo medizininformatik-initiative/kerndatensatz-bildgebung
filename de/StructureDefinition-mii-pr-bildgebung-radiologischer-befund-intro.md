@@ -22,4 +22,4 @@ Die Zuordnung der Datensatz-Elemente zu diesem Profil ist im [Logischen Modell B
 
 Beispiel einer DiagnosticReport-Ressource
 
-[DiagnosticReport-mii-exa-bildgebung-radiologischer-Befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-Befund.html)
+[DiagnosticReport-mii-exa-bildgebung-radiologischer-befund](DiagnosticReport-mii-exa-bildgebung-radiologischer-befund.html)

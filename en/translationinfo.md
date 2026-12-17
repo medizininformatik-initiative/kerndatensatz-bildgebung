@@ -1,13 +1,10 @@
-# Translation Information - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Table of Contents**](toc.md)
-* **Translation Information**
+# Translation Information - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Translation Information
 
 This guide is written in **English** (the default language); **German** is the translation. English is therefore both the base rendering of the guide and the `/en/` rendering; use the language switcher at the top right to move between `/en/` and `/de/`. Every effort has been made to ensure accurate translations. In the event of discrepancies between the translations, please provide feedback and suggest improvements.
 
-#### Partially Translated Content
+### Partially Translated Content
 
 Please note that some content is currently available in German only:
 

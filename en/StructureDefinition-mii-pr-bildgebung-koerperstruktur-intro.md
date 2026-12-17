@@ -1,4 +1,3 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-pr-bildgebung-koerperstruktur-intro.md (de) -->
 This BodyStructure resource is used to represent, in coded form, the body structure that is assessed in an Observation resource. It is subdivided into morphology, location and position within the body. However, the code system underlying locationQualifier in R4 is not yet sufficiently granular to express an exact position.
 
 ---

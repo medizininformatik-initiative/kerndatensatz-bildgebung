@@ -1,16 +1,16 @@
-<!-- TODO:REVIEW machine translation of source page StructureDefinition-mii-ex-bildgebung-modalitaet-us-intro.md (de) -->
 The US (ultrasound) extension enables the capture of relevant DICOM tags in order to draw conclusions about how the images were acquired.
 The information about the properties of the transducer and the ultrasound color is available in the corresponding DICOM tags.
 Note: the codes for the transducer type MUST be written with an underscore between the words, even if they do not necessarily appear that way in the header!
 
 Relevant DICOM tags:
 
-* Transducer type (Transducer Type, [0018,6031])
-* Transducer frequency (Transducer Frequency, [0018,6011] --> [0018,6030]) in kHz
-* Pulse repetition frequency (Pulse Repetition Frequency, [0018,6011] --> [0018,6032]) in Hz
-* Ultrasound color (Ultrasound Color Data Present, [0028,0014])
+- Transducer type (Transducer Type, [0018,6031])
+- Transducer frequency (Transducer Frequency, [0018,6011] --> [0018,6030]) in kHz
+- Pulse repetition frequency (Pulse Repetition Frequency, [0018,6011] --> [0018,6032]) in Hz
+- Ultrasound color (Ultrasound Color Data Present, [0028,0014])
 
 ---
+
 **Examples**
 
 <div class="ig-highlight" markdown="1">

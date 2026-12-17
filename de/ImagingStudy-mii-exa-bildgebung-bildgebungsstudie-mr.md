@@ -1,8 +1,4 @@
-# MII Example Bildgebung Imaging Study MR - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0-ballot.1
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Example Bildgebung Imaging Study MR**
+# MII Example Bildgebung Imaging Study MR - MII IG Kerndatensatz-Modul Bildgebung v2027.0.0
 
 ## Beispiel ImagingStudy: MII Example Bildgebung Imaging Study MR
 
@@ -12,9 +8,13 @@
 
 -------
 
-Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
+Profil: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildgebung-bildgebungsstudie.md)
 
 **MII EX Bildgebung Bildgebungsgrund**: Verdacht auf Kreuzbandruptur
+
+**MII EX Bildgebung Körpergewicht**: [Observation Body weight](Observation-mii-exa-bildgebung-bodyweight.md)
+
+**MII EX Bildgebung Körpergröße**: [Observation Body height](Observation-mii-exa-bildgebung-bodyheight.md)
 
 **status**: Available
 
@@ -32,7 +32,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 
 **procedureReference**: [Procedure Screening mammography of bilateral breasts (procedure)](Procedure-mii-exa-bildgebung-bildgebungsprozedur.md)
 
-**reasonReference**: [Condition ](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
+**reasonReference**: [Condition Liver lesion](Condition-mii-exa-bildgebung-radiologische-diagnose.md)
 
 **description**: Knie DOT
 
@@ -49,7 +49,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 > **MII EX Bildgebung Kontrastmittel**
 * contrastBolus: false
 
-**uid**: series-example-uid**number**: 9**modality**: [DICOM: MR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-MR) (Magnetic Resonance)**description**: pd_tse_sag**numberOfInstances**: 28**bodySite**: [SNOMED CT: 72696002](http://snomed.info/id/72696002) (Knee region structure (body structure)) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**laterality**: [SNOMED CT: 24028007](http://snomed.info/id/24028007) (Right) (version = http://snomed.info/sct/900000000000207008/version/20260701 )**started**: 2024-07-19 12:03:30+0200
+**uid**: series-example-uid**number**: 9**modality**: [DICOM: MR](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-MR) (Magnetic Resonance)**description**: pd_tse_sag**numberOfInstances**: 28**bodySite**: [SNOMED CT: 72696002](http://snomed.info/id/72696002) (Knee region structure (body structure))**laterality**: [SNOMED CT: 24028007](http://snomed.info/id/24028007) (Right)**started**: 2024-07-19 12:03:30+0200
 
 ### Performers
 
@@ -63,7 +63,7 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Extension** | **Uid** | **SopClass** | **Number** |
-| * |  | instance-example-uid | unknown: urn:oid:1.2.840.10008.5.1.4.1.1.4 (urn:oid:1.2.840.10008.5.1.4.1.1.4) | 28 |
+| * |  | instance-example-uid | IETF RFC 3986: urn:oid:1.2.840.10008.5.1.4.1.1.4 (urn:oid:1.2.840.10008.5.1.4.1.1.4) | 28 |
 
 
 
@@ -80,6 +80,18 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
   "extension" : [{
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund",
     "valueString" : "Verdacht auf Kreuzbandruptur"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyweight"
+    }
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse",
+    "valueReference" : {
+      "reference" : "Observation/mii-exa-bildgebung-bodyheight"
+    }
   }],
   "status" : "available",
   "modality" : [{
@@ -195,13 +207,11 @@ Profile: [MII PR Bildgebung Bildgebungsstudie](StructureDefinition-mii-pr-bildge
     "numberOfInstances" : 28,
     "bodySite" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "72696002",
       "display" : "Knee region structure (body structure)"
     },
     "laterality" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "24028007",
       "display" : "Right"
     },
