@@ -220,7 +220,7 @@ jobs:
       # No-op without ZTS-only dependencies.
       # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
       - name: Install ZTS-only FHIR packages
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc # mii-kds-module-template dev @ 2026-11-13 (#56)
         with:
           accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
           packages: ${{ vars.ZTS_PACKAGES }}
